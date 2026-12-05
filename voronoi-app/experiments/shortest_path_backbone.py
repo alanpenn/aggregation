@@ -11,6 +11,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from voronoi_app.syntax_colours import SyntaxScale
 from matplotlib.collections import LineCollection
 from shapely.ops import unary_union
 from shapely.strtree import STRtree
@@ -89,12 +90,13 @@ def save_figures(directory, opened, buildings, labels, graph, backbone, maps, ca
     lines = [(points[item["start"]], points[item["end"]]) for item in backbone]
     counts = [item["usage"] for item in backbone]
     if lines:
-        collection = LineCollection(lines, cmap="plasma",
+        scale = SyntaxScale(counts)
+        collection = LineCollection(lines, cmap=scale.cmap, norm=scale.norm,
                                     linewidths=[.5 + 3 * math.sqrt(c / max_usage) for c in counts],
                                     zorder=3)
         collection.set_array(counts)
         ax.add_collection(collection)
-        fig.colorbar(collection, ax=ax, label="Sampled journeys using edge")
+        scale.colorbar(fig, ax, "Sampled journeys using edge")
     ax.set(xlim=settings[0], ylim=settings[1], title="Obstacle-supported shortest-path backbone")
     fig.tight_layout()
     save_figure(fig, directory / "tangent-backbone.png")

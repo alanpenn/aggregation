@@ -13,6 +13,7 @@ from statistics import mean, median, quantiles
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from voronoi_app.syntax_colours import SyntaxScale
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.collections import LineCollection, PolyCollection
 from shapely.geometry import LineString, MultiPoint, Point, box
@@ -242,9 +243,10 @@ def plots(output, vertices, lines, controls, trials):
                 ax.add_collection(LineCollection([intervals[i] for i in ids], colors="#256f99",
                                                  linewidths=1.15, alpha=.74))
             if values is not None:
-                scatter = ax.scatter(*zip(*points), c=values, s=[6 + 2.5*v["raw"] for v in vertices],
-                                     cmap="plasma", edgecolors="#30343b", linewidths=.2, zorder=3)
-                fig.colorbar(scatter, ax=ax, shrink=.65)
+                scale = SyntaxScale(values)
+                ax.scatter(*zip(*points), c=[scale.rgba(v) for v in values], s=[6 + 2.5*v["raw"] for v in vertices],
+                           edgecolors="#30343b", linewidths=.2, zorder=3)
+                scale.colorbar(fig, ax, "Vertex significance score", shrink=.65)
             if focus:
                 relevant = {v["id"] for v in vertices if set(focus).intersection(v["supporting_ids"])}
                 ranks = {v: i+1 for i, v in enumerate(selected["vertex_ranking"])}

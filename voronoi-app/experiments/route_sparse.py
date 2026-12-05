@@ -119,7 +119,7 @@ def export(directory):
     matplotlib.use("Agg")
     from matplotlib import pyplot as plt
     from matplotlib.collections import LineCollection
-    from matplotlib.colors import Normalize
+    from voronoi_app.syntax_colours import SyntaxScale
     from shapely import from_wkb
 
     if (directory / "comparison.csv").exists():
@@ -202,13 +202,14 @@ def export(directory):
                             ha="center", va="center", zorder=4)
             lines = sorted(count, key=lambda i: (count[i], i))
             segments = [interval(candidates[i]) for i in lines]
-            lc = LineCollection(segments, cmap="viridis", norm=Normalize(0, 1),
+            scale = SyntaxScale([], value_range=(0, 1))
+            lc = LineCollection(segments, cmap=scale.cmap, norm=scale.norm,
                                 array=[count[i] / len(sparse) for i in lines], linewidths=1.2, zorder=3)
             ax.add_collection(lc)
             ax.autoscale()
             ax.set(aspect="equal", title=f"{case} · {len(sparse)} sparse Pareto maps")
             ax.axis("off")
-            figure.colorbar(lc, ax=ax, label="Fraction of sparse maps retaining line", shrink=.6)
+            scale.colorbar(figure, ax, "Fraction of sparse maps retaining line", shrink=.6)
             with (directory / f"{case}-survival.png").open("xb") as stream:
                 figure.savefig(stream, format="png", dpi=180)
             plt.close(figure)

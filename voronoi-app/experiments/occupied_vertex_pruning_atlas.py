@@ -5,6 +5,7 @@ from statistics import mean
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from voronoi_app.syntax_colours import SyntaxScale
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.collections import LineCollection, PolyCollection
 from matplotlib.lines import Line2D
@@ -46,9 +47,10 @@ def atlas(directory=OUTPUT):
                                                  colors=colors[kind], linewidths=.55, alpha=alpha, zorder=2))
                 handles.append(Line2D([],[],label=f"{kind} ({len(ids):,})",color=colors[kind]))
             if show_vertices:
-                scatter = ax.scatter(*zip(*coordinates),c=degrees,s=[10+3*n for n in degrees],
-                                     cmap="viridis",edgecolors="#2b3335",linewidths=.3,zorder=4)
-                fig.colorbar(scatter,ax=ax,shrink=.68,label="Certified tangents at vertex")
+                scale = SyntaxScale(degrees)
+                ax.scatter(*zip(*coordinates),c=[scale.rgba(v) for v in degrees],s=[10+3*n for n in degrees],
+                           edgecolors="#2b3335",linewidths=.3,zorder=4)
+                scale.colorbar(fig,ax,"Certified tangents at vertex",shrink=.68)
                 for v in highest:
                     i=v["id"]
                     ax.annotate(f"v{i}",coordinates[i],xytext=(4,5),textcoords="offset points",fontsize=7,zorder=6)

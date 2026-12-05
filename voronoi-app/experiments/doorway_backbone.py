@@ -14,6 +14,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from voronoi_app.syntax_colours import SyntaxScale
 from matplotlib.collections import LineCollection
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import dijkstra
@@ -308,12 +309,13 @@ def figures(directory, opened, buildings, labels, graph, doors, edges, spatial, 
 
     maximum = max((e["usage"] for e in edges), default=1)
     fig, ax = base("Doorway shortest-path obstacle-supported segments")
+    scale = SyntaxScale(e["usage"] for e in edges)
     collection = LineCollection([(points[e["start"]], points[e["end"]]) for e in edges],
-                                cmap="plasma",
+                                cmap=scale.cmap, norm=scale.norm,
                                 linewidths=[.5 + 3 * math.sqrt(e["usage"] / maximum) for e in edges])
     collection.set_array([e["usage"] for e in edges])
     ax.add_collection(collection)
-    fig.colorbar(collection, ax=ax, label="Unordered journeys using segment")
+    scale.colorbar(fig, ax, "Unordered journeys using segment")
     fig.tight_layout()
     save_figure(fig, directory / "03-doorway-tangents.png")
 

@@ -666,3 +666,33 @@ C-H inventory. With the shared inputs available, it verifies the source
 lineage, exact incidence and structural certificate and displays 596 maximal
 polygons, 1,534 candidates and the 31-line C-H map. See the [work Mac
 handover](WORK_MAC_HANDOVER.md) for the data root and checksums.
+
+## Space syntax colours
+
+Configurational value maps use one shared numerical colour spectrum. Its
+normalised anchors are blue (0), cyan (0.25), green (0.50), yellow (0.75),
+orange (0.875), and red (1). The palette interpolates between them. Each map
+labels its colour bar with the measure and numerical scale. Undefined values
+are neutral grey. A constant dataset maps to the green midpoint and its bar
+labels only the observed value.
+
+For live settlement comparisons, set the same numerical bounds in Streamlit's
+**Map colour scale** panel for each run of the same measure. The automatically
+scaled view uses the finite observed minimum and maximum. Terrain elevation
+and categorical overlays use their own legends.
+
+Redraw the saved Flat 40 atlas into a fresh directory using the shared inputs
+from [the work Mac handover](WORK_MAC_HANDOVER.md):
+
+```sh
+base=diagnostics/strict-generalisation
+PYTHONPATH=src:. MPLBACKEND=Agg .venv/bin/python -m experiments.flat40_configuration_atlas \
+  --manifest "$AGGREGATION_DATA_ROOT/migration-sha256-2026-11-24.json" \
+  --source "$base/flat40-configurational-analysis-1" \
+  --output "$base/flat40-configurational-spectrum-1" --shared-scale
+```
+
+`--shared-scale` uses common bounds across axial-map variants separately for
+axial, topological segment and angular segment measures. Omit it for per-map
+bounds. The redraw copies numerical JSON and exports vector PDF, plus PNG and
+SVG views of the primary axial, segment and convex maps.

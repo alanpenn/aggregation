@@ -14,8 +14,7 @@ import sys
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.collections import LineCollection, PolyCollection
-from matplotlib.colors import Normalize
-from matplotlib.cm import ScalarMappable
+from voronoi_app.syntax_colours import SyntaxScale
 import networkx as nx
 import numpy as np
 from shapely import from_wkb
@@ -197,12 +196,11 @@ def atlas(path, datasets, domain, buildings):
                 fig, axes = plt.subplots(1, len(panels), figsize=(5.2 * len(panels), 5.7), squeeze=False,
                                          layout="constrained")
                 values = [row[metric] for name in names for row in datasets[name][1].values() if row[metric] is not None]
-                norm = Normalize(min(values), max(values))
-                mapper = ScalarMappable(norm=norm, cmap="viridis")
+                mapper = SyntaxScale(values)
                 for index, (ax, name) in enumerate(zip(axes[0], panels)):
                     graph, rows = datasets[name]
                     geoms = [coordinates(graph.nodes[node]["points"]) for node in graph]
-                    colours = [mapper.to_rgba(rows[node][metric]) if rows[node][metric] is not None else "#aaaaaa"
+                    colours = [mapper.rgba(rows[node][metric])
                                for node in graph]
                     ax.add_collection(PolyCollection(buildings, facecolors="#e2dfdc", edgecolors="#aaa39e",
                                                      linewidths=.35))
@@ -223,7 +221,7 @@ def atlas(path, datasets, domain, buildings):
                     ax.set(xlim=(x0, x1), ylim=(y0, y1), aspect="equal", title=name)
                     ax.set_axis_off()
                 fig.suptitle(f"Flat 40 · {family} · {metric.replace('_', ' ').title()}")
-                fig.colorbar(mapper, ax=list(axes[0]), shrink=.55, orientation="horizontal")
+                mapper.colorbar(fig, list(axes[0]), metric.replace("_", " ").title(), shrink=.55, orientation="horizontal")
                 pdf.savefig(fig)
                 plt.close(fig)
             fig, axes = plt.subplots(2, 3, figsize=(12, 7), layout="constrained")

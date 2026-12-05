@@ -54,6 +54,15 @@ def test_exact_region_coverage_excludes_boundary_only_contact():
     assert region_coverage(lines, {4: box(0, 0, 2, 2)}) == [set(), {4}]
 
 
+def test_exact_region_coverage_excludes_corner_only_contact():
+    third = Fraction(1, 3)
+    region = box(0, 0, 2, 2)
+    corner_touch = candidate(0, (-third, third), (third, -third))
+    interior_crossing = candidate(1, (-1, 1), (3, -1))
+    covers = region_coverage([corner_touch, interior_crossing], {7: region})
+    assert covers == [set(), {7}]
+
+
 def test_exact_graph_distinguishes_rounded_coincident_endpoints():
     tiny = Fraction(1, 10**30)
     lines = [candidate(0, (0, 0), (1, 0)),

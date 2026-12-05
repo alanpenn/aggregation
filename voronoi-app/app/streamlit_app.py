@@ -630,6 +630,16 @@ with st.sidebar:
         key="measure_select"
     )
     
+    colour_range = None
+    with st.expander("Map colour scale"):
+        if st.checkbox("Use a fixed numerical range", key="fixed_syntax_colour_range"):
+            low = st.number_input("Colour scale minimum", value=0.0, key="syntax_colour_min")
+            high = st.number_input("Colour scale maximum", value=1.0, key="syntax_colour_max")
+            if low <= high:
+                colour_range = (low, high)
+            else:
+                st.warning("The colour scale minimum must be at or below the maximum.")
+
     # Measure parameters
     measure = registry.get_measure(selected_measure)
     measure_params = {}
@@ -824,7 +834,8 @@ if run_clicked:
         
         with col1:
             st.subheader(f"Aggregation + {selected_representation.replace('_', ' ').title()}")
-            display_figure(fig_aggregation(result))
+            display_figure(fig_aggregation(result, measure=selected_measure, value_range=colour_range),
+                           alt=f"Settlement coloured by {selected_measure.replace('_', ' ')}")
         
         with col2:
             st.subheader("Digital Elevation Model")

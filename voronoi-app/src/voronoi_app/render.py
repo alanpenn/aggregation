@@ -1,9 +1,9 @@
-import matplotlib.cm as cm
 import matplotlib.pyplot as plt
 import numpy as np
 from shapely.geometry import Polygon, box
 
 from .engine import SimulationResult
+from .syntax_colours import SyntaxScale, masked_values
 
 UNASSIGNED_OPEN_COLOR = "#f2e4bc"
 
@@ -75,37 +75,33 @@ def _finite_voronoi_regions(voronoi, canvas_size):
     return regions
 
 
-def fig_aggregation(result: SimulationResult):
+def fig_aggregation(result: SimulationResult, *, measure=None, value_range=None):
     """Render aggregation results. Supports both Voronoi and Cartesian grids."""
     voronoi = result.voronoi
     canvas_size = result.config.canvas_size
     grid = getattr(result, 'grid', None)
     grid_type = grid.metadata.get("grid_type", "voronoi") if grid else "voronoi"
 
-    mean_depth = result.mean_depth
-    if mean_depth:
-        norm = plt.Normalize(min(mean_depth.values()), max(mean_depth.values()))
-    else:
-        norm = plt.Normalize(0, 1)
-    cmap = cm.jet.reversed()
-
+    values = result.mean_depth if measure is None else result.analysis_results.get(measure, {})
+    scale = SyntaxScale(values.values(), value_range=value_range)
     fig, ax = plt.subplots(figsize=(10, 10))
 
     # Choose rendering based on grid type
     if voronoi is not None:
         # Voronoi rendering (original)
-        _render_voronoi_aggregation(ax, result, voronoi, cmap, norm, mean_depth, canvas_size)
+        _render_voronoi_aggregation(ax, result, voronoi, scale, values, canvas_size)
     elif grid_type == "cartesian" and grid is not None:
         # Cartesian grid rendering
-        _render_cartesian_aggregation(ax, result, grid, cmap, norm, mean_depth, canvas_size)
+        _render_cartesian_aggregation(ax, result, grid, scale, values, canvas_size)
     else:
         # Fallback: render points and edges
-        _render_graph_aggregation(ax, result, grid, cmap, norm, mean_depth, canvas_size)
+        _render_graph_aggregation(ax, result, grid, scale, values, canvas_size)
 
     ax.set_xlim(0, canvas_size)
     ax.set_ylim(0, canvas_size)
     ax.set_aspect("equal")
     ax.set_title("Aggregation with Visibility Graph")
+    scale.colorbar(fig, ax, (measure or "mean_depth").replace("_", " ").capitalize(), shrink=.76)
     from matplotlib.patches import Patch
     ax.legend(handles=[Patch(facecolor=UNASSIGNED_OPEN_COLOR, edgecolor="gray",
                              label="Unassigned open (traversable)")],
@@ -115,7 +111,7 @@ def fig_aggregation(result: SimulationResult):
     return fig
 
 
-def _render_voronoi_aggregation(ax, result, voronoi, cmap, norm, mean_depth, canvas_size):
+def _render_voronoi_aggregation(ax, result, voronoi, scale, values, canvas_size):
     """Render aggregation using Voronoi diagram."""
     regions = _finite_voronoi_regions(voronoi, canvas_size)
     for region_index in set(regions) - set(result.buildings) - set(result.open_spaces):
@@ -138,7 +134,7 @@ def _render_voronoi_aggregation(ax, result, voronoi, cmap, norm, mean_depth, can
             continue
         if len(polygon) >= 3:
             x, y = zip(*polygon)
-            color = cmap(norm(mean_depth.get(region_index, 0)))
+            color = scale.rgba(values.get(region_index))
             ax.fill(x, y, color=color)
 
     for line in result.los_lines:
@@ -178,7 +174,7 @@ def _render_voronoi_aggregation(ax, result, voronoi, cmap, norm, mean_depth, can
                 ax.plot(x, y, color="black", linewidth=1.5)
 
 
-def _render_cartesian_aggregation(ax, result, grid, cmap, norm, mean_depth, canvas_size):
+def _render_cartesian_aggregation(ax, result, grid, scale, values, canvas_size):
     """Render aggregation on Cartesian grid as cell colors."""
     # Create grid cells around each node
     nodes = np.array(grid.nodes)
@@ -196,7 +192,7 @@ def _render_cartesian_aggregation(ax, result, grid, cmap, norm, mean_depth, canv
             label = result.building_labels.get(idx, "?")
             ax.text(x, y, str(label), color="white", ha="center", va="center", fontsize=8)
         elif idx in result.open_spaces:
-            color = cmap(norm(mean_depth.get(idx, 0)))
+            color = scale.rgba(values.get(idx))
             rect = plt.Rectangle((cell_x, cell_y), cell_size, cell_size, 
                                   facecolor=color, edgecolor="gray", linewidth=0.5)
             ax.add_patch(rect)
@@ -217,7 +213,7 @@ def _render_cartesian_aggregation(ax, result, grid, cmap, norm, mean_depth, canv
             pass
 
 
-def _render_graph_aggregation(ax, result, grid, cmap, norm, mean_depth, canvas_size):
+def _render_graph_aggregation(ax, result, grid, scale, values, canvas_size):
     """Render aggregation as graph with node coloring."""
     if grid is None:
         return
@@ -240,7 +236,7 @@ def _render_graph_aggregation(ax, result, grid, cmap, norm, mean_depth, canvas_s
             label = result.building_labels.get(idx, "?")
             ax.text(x + 1, y + 1, str(label), fontsize=8, color="black")
         elif idx in result.open_spaces:
-            color = cmap(norm(mean_depth.get(idx, 0)))
+            color = scale.rgba(values.get(idx))
             ax.plot(x, y, 'o', color=color, markersize=8)
         else:
             ax.plot(x, y, 'o', color=UNASSIGNED_OPEN_COLOR, markersize=8)
@@ -333,11 +329,10 @@ def fig_certified_axial_map(open_polygons, occupied_polygons, paired_open_cells,
     return fig
 
 
-def fig_entrance_axial_map(polygons, building_labels, analysis):
+def fig_entrance_axial_map(polygons, building_labels, analysis, *, value_range=None):
     """Show selected lines on an axial mean-depth scale with labelled buildings."""
     from matplotlib.backends.backend_agg import FigureCanvasAgg
     from matplotlib.collections import LineCollection
-    from matplotlib.colors import Normalize
     from matplotlib.figure import Figure
     from matplotlib.lines import Line2D
 
@@ -357,19 +352,15 @@ def fig_entrance_axial_map(polygons, building_labels, analysis):
                     fontsize=7, ha="center", va="center", zorder=5)
 
     lines = analysis["lines"]
-    depths = [analysis["axial_depths"][line.line_id] for line in lines]
-    low, high = min(depths), max(depths)
-    norm = Normalize(low, high) if low != high else Normalize(low - 0.5, high + 0.5)
+    depths = [analysis["axial_depths"].get(line.line_id) for line in lines]
+    scale = SyntaxScale(depths, value_range=value_range)
     collection = LineCollection(
         [[tuple(map(float, line.start)), tuple(map(float, line.end))] for line in lines],
-        cmap="RdYlBu", norm=norm, linewidths=1.35, zorder=3,
+        cmap=scale.cmap, norm=scale.norm, linewidths=1.35, zorder=3,
     )
-    collection.set_array(depths)
+    collection.set_array(masked_values(depths))
     ax.add_collection(collection)
-    colorbar = fig.colorbar(collection, ax=ax, shrink=0.76)
-    colorbar.set_label("Axial mean depth (line changes)")
-    if low == high:
-        colorbar.set_ticks([low])
+    scale.colorbar(fig, ax, "Axial mean depth (line changes)", shrink=.76)
     entrances = [tuple(map(float, point)) for point in analysis["entrances"]]
     if entrances:
         ax.scatter(*zip(*entrances), color="#302049", edgecolor="white",
@@ -473,10 +464,10 @@ def fig_angular_comparison(result, polygons, candidates, greedy_ids, angular, sa
                      for i in range(len(samples))]
     means = [sum(values) / len(values) if values else np.nan for values in sample_depths]
     vmax = max((value for value in means if np.isfinite(value)), default=0) or 1
-    points = ax.scatter([point[0] for point in samples], [point[1] for point in samples],
-                        c=means, cmap="inferno", vmin=0, vmax=vmax,
-                        s=45, edgecolor="white", zorder=5)
-    fig.colorbar(points, ax=ax, label="Mean angular depth from sample")
+    scale = SyntaxScale(means, value_range=(0, vmax) if any(np.isfinite(means)) else None)
+    ax.scatter([point[0] for point in samples], [point[1] for point in samples],
+               c=[scale.rgba(v) for v in means], s=45, edgecolor="white", zorder=5)
+    scale.colorbar(fig, ax, "Mean angular depth from sample")
     ax.legend(handles=[
         Line2D([0], [0], color="#ca5343", label="Greedy only"),
         Line2D([0], [0], color="#007d58", label="Angular only"),

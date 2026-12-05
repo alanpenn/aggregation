@@ -6,8 +6,7 @@ from itertools import combinations
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.collections import LineCollection, PolyCollection
-from matplotlib.colors import Normalize
-from matplotlib.cm import ScalarMappable
+from voronoi_app.syntax_colours import SyntaxScale
 import numpy as np
 
 from experiments.flat40_configurational import coordinates
@@ -36,9 +35,7 @@ def base(ax, case, title):
 
 
 def mapper(values):
-    low, high = min(values), max(values)
-    return ScalarMappable(norm=Normalize(low, high if high > low else low + 1), cmap="viridis")
-
+    return SyntaxScale(values)
 
 def text_page(pdf, title, paragraphs):
     fig = plt.figure(figsize=(12, 8), layout="constrained")
@@ -91,10 +88,10 @@ def terrain_maps(pdf, cases, matched, terrain):
                 base(ax, cases[key], name(key))
                 graph, rows = terrain[key][kind]
                 ax.add_collection(LineCollection([coordinates(graph.nodes[i]["points"]) for i in graph],
-                                                 colors=[scale.to_rgba(rows[i][metric]) for i in graph],
+                                                 colors=[scale.rgba(rows[i][metric]) for i in graph],
                                                  linewidths=1.25, zorder=4))
             fig.suptitle(f"Matched seed 40 · {LABELS[kind]} · {metric.title()}")
-            fig.colorbar(scale, ax=list(axes.flat), shrink=.6, orientation="horizontal")
+            scale.colorbar(fig, list(axes.flat), metric.title(), shrink=.6, orientation="horizontal")
             finish(pdf, fig)
 
 
@@ -105,17 +102,17 @@ def convex_maps(pdf, case, convex, spatial):
     centres = np.asarray([np.mean(vertices, axis=0) for vertices in geoms])
     for (a, b, c), metric in zip(axes, ("integration", "choice")):
         scale = mapper([row[metric] for row in rows.values()])
-        colours = [scale.to_rgba(rows[i][metric]) for i in graph]
+        colours = [scale.rgba(rows[i][metric]) for i in graph]
         base(a, case, f"{metric.title()} footprints")
         base(b, case, f"{metric.title()} polygon scores")
         base(c, case, f"{metric.title()} sampled overlay")
         a.add_collection(PolyCollection(geoms, facecolors=colours, edgecolors=colours,
                                         alpha=.14, linewidths=.35, zorder=4))
         b.scatter(*centres.T, c=colours, s=8, zorder=4)
-        points = [r for r in spatial["samples"] if r["scores"]["convex"][metric] is not None]
+        points = spatial["samples"]
         c.scatter(*np.asarray([r["point"] for r in points], dtype=float).T,
-                  c=[scale.to_rgba(r["scores"]["convex"][metric]) for r in points], marker="s", s=9, zorder=4)
-        fig.colorbar(scale, ax=[a,b,c], shrink=.65, orientation="horizontal")
+                  c=[scale.rgba(r["scores"]["convex"][metric]) for r in points], marker="s", s=9, zorder=4)
+        scale.colorbar(fig, [a,b,c], metric.title(), shrink=.65, orientation="horizontal")
     fig.suptitle("Flat 40 · Certified maximal convex spaces · comparable covers unavailable elsewhere")
     finish(pdf, fig)
 
@@ -153,12 +150,12 @@ def spatial_page(pdf, case, spatial):
     fig, axes = plt.subplots(2, 3, figsize=(12, 9), layout="constrained")
     for panel, metric in zip(axes, ("integration", "choice")):
         for ax, kind in zip(panel, ("axial", "segment", "convex")):
-            data = [r for r in spatial["samples"] if r["scores"][kind][metric] is not None]
+            data = spatial["samples"]
             scale = mapper([r["scores"][kind][metric] for r in data])
             base(ax, case, f"{kind.title()} {metric}")
             ax.scatter(*np.asarray([r["point"] for r in data], dtype=float).T, s=10, marker="s",
-                       c=[scale.to_rgba(r["scores"][kind][metric]) for r in data], zorder=4)
-            fig.colorbar(scale, ax=ax, shrink=.8, orientation="horizontal")
+                       c=[scale.rgba(r["scores"][kind][metric]) for r in data], zorder=4)
+            scale.colorbar(fig, ax, metric.title(), shrink=.8, orientation="horizontal")
     fig.suptitle("Flat 40 · Common sampled locations, representation-specific colour scales")
     finish(pdf, fig)
 
