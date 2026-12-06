@@ -1,0 +1,15 @@
+{
+  "python.analysis.exclude": [
+    "**/diagnostics/**",
+    "**/fine-access-checkpoints/**",
+    "**/figures/**",
+    "**/archive/**",
+    "**/archives/**",
+    "**/backups/**",
+    "**/.pytest_cache/**",
+    "**/__pycache__/**",
+    "**/extended-terrain-1/source/**",
+    "**/facewise-1/source/**"
+  ],
+  "python.analysis.diagnosticMode": "openFilesOnly"
+}
