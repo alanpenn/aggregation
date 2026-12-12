@@ -1,0 +1,27 @@
+{
+ "terrain": "hill",
+ "seed": 40,
+ "generator": "experiments.live_maximal_cover.advance_cover (ExternalCommittedCrawler + Replay; same algorithm as Flat 40 596 cover)",
+ "cover_path": "work/hill40-cover/a30e073331c3b3d636d325e22ee1fec0b15858c0b67b5e90fc27629e011a44b2/cover.json",
+ "cover_sha256": "651d6592fa2d1334df36683c047cce6132ecab6f7d436ed3d139fbdcbc848c57",
+ "enumeration_complete": true,
+ "distinct_regions": 592,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "coverage_percent": 100.0,
+ "uncovered_area": "0",
+ "maximum_overlap": 58,
+ "rejected_transitions": 3061056,
+ "seconds": 4208.9,
+ "frozen_inputs": {
+  "analysis": "b2bcc6d4c0bd4cbcbd8a9998d64ff277",
+  "candidates": "fd8f4b7725de42488f544a13c3a23e70",
+  "physical_screen": "441c668a466e41e284ca57db946ad912",
+  "selection": "5672b663ddbd4f12984675aac349aab5",
+  "settlement": "d788c865abf545f1a3cbfb3bf017d905",
+  "topology": "b3d98a11259a423b9730a9ccde2503b1"
+ },
+ "candidate_pool_sha256": "e26158d0a2b65cd5e4d25a61f4c91da40726b2222dfc711de3d59422715b5039",
+ "settlement_geometry_sha256": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+ "note": "The generated exact cover (592 proved_global regions) is the canonical F1 target for Hill 40."
+}

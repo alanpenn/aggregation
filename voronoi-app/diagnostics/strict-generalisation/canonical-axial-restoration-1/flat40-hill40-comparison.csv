@@ -1,0 +1,14 @@
+metric,flat40_canonical_exact596,hill40_approximate_float270,hill40_canonical_exact592
+region_model,exact_proved_global,float_anchor_approximate,exact_proved_global
+regions,596,270,592
+candidates,1534,1492,1492
+doors,100,100,100
+required_winding_rank,24,17,17
+starting_lines_approx_cover,-,45,-
+canonical_line_count_best_found,28,(approx 44-45; non-canonical),32
+topologically_optimised_line_count,28 (same-cardinality),45 (same-cardinality),32
+md_internal_start,2.2989,-,2.8105
+md_internal_optimised,2.2989 (best 2.2778 over 380 maps),-,2.5847
+md_doorway_start,1.0697 (28-line base),"0.974 (45-line base, approx)",1.2168
+md_doorway_optimised,1.0620 (best over 380),"0.787 (1-for-1, approx)",1.1214
+F1_F5_all_pass,True,True (under its own 270-region model),True

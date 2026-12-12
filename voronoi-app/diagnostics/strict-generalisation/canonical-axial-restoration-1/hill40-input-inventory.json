@@ -1,0 +1,98 @@
+{
+ "terrain": "hill",
+ "seed": 40,
+ "case": "hill-40",
+ "provenance": {
+  "journal_sha256": "d9b0100767d0359b263f786ce0996e60d0be9bf5074d0b0b5db0e311f3f6d993",
+  "records": {
+   "analysis": "b2bcc6d4c0bd4cbcbd8a9998d64ff277",
+   "candidates": "fd8f4b7725de42488f544a13c3a23e70",
+   "physical_screen": "441c668a466e41e284ca57db946ad912",
+   "selection": "5672b663ddbd4f12984675aac349aab5",
+   "settlement": "d788c865abf545f1a3cbfb3bf017d905",
+   "topology": "b3d98a11259a423b9730a9ccde2503b1"
+  },
+  "aggregation_strategy": "slope_preference_facewise_v1",
+  "terrain_provider": "hill",
+  "seed": 40
+ },
+ "settlement": {
+  "polygons_wkb_sha256": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+  "cells": 484
+ },
+ "topology": {
+  "required_circulation_rank": 17,
+  "occupied_blocks": 17,
+  "internal_blocks": 17,
+  "main_open_cells": 384
+ },
+ "candidates": {
+  "pool_size": 1492,
+  "pool_raw_fingerprint": "9beb1a2e8c0a4d41a570cb7241506418900455632e05d8c71d539270070d3758",
+  "regions_wkb_count": 270,
+  "regions_model": "float_regions_wkb (approx, non-canonical) \u2014 no maximality certificates",
+  "pool_summary": {
+   "candidates": 1492,
+   "components": 1,
+   "exact_clearance_passes": 1492,
+   "interior_regions_covered": 270,
+   "intersecting_candidate_pairs": 78184,
+   "regions": 270,
+   "uncovered_visibility_regions": [],
+   "visibility_regions_covered": 270
+  }
+ },
+ "exact_proved_global_cover": null,
+ "scanned_region_artifacts": [
+  {
+   "path": "research/flat40/maximal-regions.json",
+   "bytes": 2121900,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/live-maximal-cover/445852b3fa4761d5a2b72dfa2dd4d463afd5e57d6b2755b1ef7519dca35ea33e/cover.json",
+   "bytes": 18278,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/live-maximal-cover/4077a919c399bb1f96607780e45bf00ea04259ddd634e50c398b81ff2bd7b2d7/cover.json",
+   "bytes": 13347,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/strict-generalisation/flat40-convex-cover-visual-inspection-1/uncovered-292-regions.json",
+   "bytes": 4555,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/strict-generalisation/flat40-complete-directed-convex-1/regions.json",
+   "bytes": 14084513,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/strict-generalisation/directed-face-convex-flat40-1/regions.json",
+   "bytes": 8873342,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/strict-generalisation/flat40-oriented-face-cover-1/oriented-cover.json",
+   "bytes": 8493261,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/strict-generalisation/flat40-exhaustive-convex-1/regions.json",
+   "bytes": 169377711,
+   "proved_global_head": false
+  },
+  {
+   "path": "diagnostics/strict-generalisation/flat40-committed-extension-1/regions.json",
+   "bytes": 5298892,
+   "proved_global_head": false
+  }
+ ],
+ "hill_region_artifacts": [],
+ "coverage_incidence": "present only for regions_wkb in candidates record",
+ "question": "Does a complete matching EXACT proved_global cover exist for hill-40?",
+ "verdict": "NO exact proved_global maximal cover found for hill-40 anywhere in research/, diagnostics/, or the aggregation archive. Only float regions_wkb (non-canonical) is present. Exact cover must be generated.",
+ "seconds": 3.7
+}

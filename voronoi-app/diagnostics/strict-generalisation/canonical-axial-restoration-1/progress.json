@@ -1,0 +1,39 @@
+{
+  "workspace": "canonical-axial-restoration-1",
+  "branch": "shortest-path-tangent-backbone",
+  "commit": "ddeef460e8807034b860133546548ba5a7221cdd",
+  "checkpoints": {
+    "checkpoint_1_certification": {
+      "status": "complete",
+      "flat40_exact596_reproduced": true,
+      "flat40_28line_certified": true,
+      "f2_gap_closed": true,
+      "region_loader_guarded": true,
+      "regression_tests": {"passed": 12, "total": 12}
+    },
+    "checkpoint_2_geometry": {
+      "status": "complete",
+      "exact_cover_pre_existing": false,
+      "generated": true,
+      "hill40_exact_regions": 592,
+      "coverage_percent": 100.0,
+      "unresolved": 0,
+      "nonmaximal": 0,
+      "candidate_pool_compatible": true
+    },
+    "checkpoint_3_selection": {
+      "status": "complete",
+      "hill40_best_found_lines": 32,
+      "deletion_minimal": true,
+      "f1_f5_all_pass": true,
+      "optimality": "best-found (no global lower bound certified)",
+      "topology_optimised_lines": 32,
+      "md_doorway_start": 1.2167676767676767,
+      "md_doorway_optimised": 1.1214141414141414
+    }
+  },
+  "not_advanced": [
+    "no six-terrain batch",
+    "angular optimisation excluded (separate downstream stage)"
+  ]
+}

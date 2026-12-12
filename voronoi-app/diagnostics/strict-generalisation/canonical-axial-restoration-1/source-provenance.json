@@ -1,0 +1,62 @@
+{
+  "repository_root": "/Users/ucft654/Developer/first-project/voronoi-app",
+  "git_branch": "shortest-path-tangent-backbone",
+  "git_commit": "ddeef460e8807034b860133546548ba5a7221cdd",
+  "production_source_changes": {
+    "count": 0,
+    "note": "No src/ or experiments/ file was modified. The F2 certification gap, region-model identity and the Hill 40 pipeline were addressed entirely within this diagnostics workspace (scripts/certifier.py, scripts/canonical_core_restored.py, scripts/hill40_restoration.py, ...). Existing modules were reused unchanged."
+  },
+  "modules_reused_unchanged": {
+    "src/voronoi_app/exact_axial.py": "candidate_graph, region_coverage, _segment_graph, ExactCandidateSet",
+    "src/voronoi_app/exact_enumeration.py": "exact_pool_from_dict (frozen candidate pool)",
+    "src/voronoi_app/angular.py": "LineClearance.permits_exact (F5), _crosses_prepared (F1)",
+    "src/voronoi_app/region_incidence_angular.py": "halfplanes, positive_interior (F2)",
+    "src/voronoi_app/experimental_circulation_topology.py": "evaluate_circulation_lines (F4)",
+    "src/voronoi_app/dynamic_winding.py": "CycleSignatures.rank (exact F4 prefilter)",
+    "src/voronoi_app/strict_generalisation.py": "extract_doors",
+    "src/voronoi_app/batch_methods.py": "_domain, _settlement, derive_topology",
+    "experiments/live_maximal_cover.py": "exact maximal convex cover generation (Flat 40 596 lineage)",
+    "experiments/external_committed_crawler.py": "ExternalCommittedCrawler",
+    "experiments/flat40_oriented_crawler.py": "Replay",
+    "experiments/kilo/_common.py": "load_inputs (Flat 40 frozen bundle)",
+    "experiments/kilo/canonical_core.py": "certify (retained unchanged for comparison)",
+    "experiments/kilo/config_aware_core.py": "AuthProblem F2 semantics (reference)",
+    "diagnostics/strict-generalisation/axial-topological-pareto-1/topological_evaluator.py": "topological evaluator conventions (adapted to exact problem in scripts/topological_eval.py)"
+  },
+  "frozen_inputs": {
+    "flat40": {
+      "bundle": "experiments.kilo._common.load_inputs (extended-terrain-1 records; POOL_SHA verified)",
+      "maximal_regions": "research/flat40/maximal-regions.json",
+      "candidate_pool_sha256": "78eb65a158a7c72f1eee2aa66f40ac373298e3edcab6cfbb4f6febe1454621d8",
+      "regions": 596,
+      "candidates": 1534,
+      "doors": 100,
+      "required_winding_rank": 24
+    },
+    "hill40": {
+      "source": "aggregation-data/strict-generalisation/cross-terrain-constructive-1/inputs.json[hill-40] -> facewise-1 records",
+      "settlement_record": "d788c865abf545f1a3cbfb3bf017d905",
+      "topology_record": "b3d98a11259a423b9730a9ccde2503b1",
+      "candidates_record": "fd8f4b7725de42488f544a13c3a23e70",
+      "journal_sha256": "d9b0100767d0359b263f786ce0996e60d0be9bf5074d0b0b5db0e311f3f6d993",
+      "candidates": 1492,
+      "doors": 100,
+      "required_winding_rank": 17,
+      "settlement_regenerated": false
+    }
+  },
+  "new_exact_cover_hill40": {
+    "generator": "scripts/hill40_cover_generate.py (SessionReplay over ExternalCommittedCrawler + Replay)",
+    "checkpoint": "work/hill40-cover/a30e073331c3b3d636d325e22ee1fec0b15858c0b67b5e90fc27629e011a44b2/",
+    "regions": 592,
+    "proved_global": true,
+    "coverage": 100.0,
+    "unresolved": 0,
+    "nonmaximal": 0
+  },
+  "historical_certificates_preserved": [
+    "diagnostics/strict-generalisation/axial-28-solution-landscape-1/inventory.json",
+    "diagnostics/strict-generalisation/canonical-axial-pipeline-audit-1/",
+    "diagnostics/strict-generalisation/axial-circulation-lower-bound-1/inventory.json"
+  ]
+}

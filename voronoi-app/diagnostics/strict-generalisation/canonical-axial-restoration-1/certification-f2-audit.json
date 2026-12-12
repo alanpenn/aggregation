@@ -1,0 +1,38 @@
+{
+ "audit": "F2 certification gap closure",
+ "before": {
+  "function": "experiments.kilo.canonical_core.certify",
+  "checks": [
+   "F1",
+   "F3",
+   "F4",
+   "F5"
+  ],
+  "omits": "F2 (doorway coverage)"
+ },
+ "authoritative": {
+  "interface": "diagnostics/strict-generalisation/canonical-axial-restoration-1/scripts/certifier.evaluate",
+  "version": "canonical-f1f5-certifier-1.0.0",
+  "checks": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5"
+  ],
+  "reports_each_constraint_separately": true,
+  "fingerprints": [
+   "settlement_geometry",
+   "candidate_pool",
+   "exact_convex_region_set",
+   "doorway_set"
+  ],
+  "rank_reporting": {
+   "required_winding_rank": true,
+   "measured_winding_rank": true
+  },
+  "settings_reported": true
+ },
+ "historical_preserved_unchanged": "experiments.kilo.canonical_core.certify untouched; historical certificates (axial-28-solution-landscape-1/inventory.json) readable",
+ "demonstrated": "see certification-regression-results.json -- F2-only phantom-door selection passes legacy certify (F1,F3,F4,F5) but fails the full certificate"
+}

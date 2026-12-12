@@ -1,0 +1,20 @@
+{
+ "cover_key": "a30e073331c3b3d636d325e22ee1fec0b15858c0b67b5e90fc27629e011a44b2",
+ "cover_sha256": "651d6592fa2d1334df36683c047cce6132ecab6f7d436ed3d139fbdcbc848c57",
+ "enumeration_complete": true,
+ "distinct": 592,
+ "certified_regions": 592,
+ "coverage_percent": 100.0,
+ "uncovered_area": -2.7284841053187847e-12,
+ "maximum_overlap": 58,
+ "rejected_transitions": 3061056,
+ "n_records": 592,
+ "nonconvex": [],
+ "outside_domain": [],
+ "duplicates": [],
+ "strict_subsets": [],
+ "failed_maximality": [],
+ "unresolved_maximality": [],
+ "domain_coverage_fraction": 1.0000000000000004,
+ "complete": true
+}

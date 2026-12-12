@@ -1,0 +1,23 @@
+{
+ "suites": {
+  "test_certifier.py": {
+   "flat40_28_passes_all_f1_f5": "PASS",
+   "f2_only_failure_blocks_certificate": "PASS (controlled phantom-door fixture: F2 False only)",
+   "f1_failure_detected": "PASS",
+   "f3_disconnection_detected": "PASS",
+   "f4_insufficient_rank_detected": "PASS",
+   "f5_penetration_detected": "PASS",
+   "legacy_reader_still_works": "PASS",
+   "historical_legacy_certify_omits_f2": "PASS"
+  },
+  "test_region_loader.py": {
+   "exact_loader_accepts_flat40_canonical": "PASS",
+   "exact_loader_rejects_nonmaximal_region": "PASS",
+   "canonical_terrain_problem_without_exact_cover_fails": "PASS",
+   "float_loader_is_flagged_noncanonical": "PASS"
+  }
+ },
+ "total_passed": 12,
+ "total": 12,
+ "run_command": ".venv/bin/python -m pytest diagnostics/strict-generalisation/canonical-axial-restoration-1/tests -q"
+}

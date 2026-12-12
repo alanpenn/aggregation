@@ -1,0 +1,270 @@
+[2026-12-11 09:20:31] flat40: problem regions=596 candidates=1534 doors=100 required_rank=24 missing_regions=0
+[2026-12-11 09:20:31] flat40: historical pool sha=78eb65a158a7c72f  computed=101b92728679c452  match=False
+[2026-12-11 09:20:31] flat40: historical region_count=596 computed=596
+[2026-12-11 09:20:31] flat40: REF28 == historical 28 ids: True
+[2026-12-11 09:20:31] flat40: REF28 certificate: feasible=False verdicts={'F1': True, 'F2': False, 'F3': True, 'F4': True, 'F5': True} rank=24/24 regions=596/596 doors=85/100
+[2026-12-11 09:20:31] flat40: coverage-only greedy 16 lines feasible=False verdicts={'F1': True, 'F2': False, 'F3': False, 'F4': False, 'F5': True}
+[2026-12-11 09:28:07] flat40: problem regions=596 candidates=1534 doors=100 required_rank=24 missing_regions=0
+[2026-12-11 09:28:07] flat40: historical pool sha=78eb65a158a7c72f  computed=101b92728679c452  match=False
+[2026-12-11 09:28:07] flat40: historical region_count=596 computed=596
+[2026-12-11 09:28:07] flat40: REF28 == historical 28 ids: True
+[2026-12-11 09:28:07] flat40: REF28 certificate: feasible=True verdicts={'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': True} rank=24/24 regions=596/596 doors=100/100
+[2026-12-11 09:28:07] flat40: coverage-only greedy 16 lines feasible=False verdicts={'F1': True, 'F2': True, 'F3': False, 'F4': False, 'F5': True}
+[2026-12-11 09:30:59] hill40-inventory: cands=1492 regions_wkb=270 rank=17 exact_cover=NONE
+[2026-12-11 10:56:28] flat40: problem regions=596 candidates=1534 doors=100 required_rank=24 missing_regions=0
+[2026-12-11 10:56:28] flat40: historical pool sha=78eb65a158a7c72f  computed=78eb65a158a7c72f  match=True
+[2026-12-11 10:56:28] flat40: historical region_count=596 computed=596
+[2026-12-11 10:56:28] flat40: REF28 == historical 28 ids: True
+[2026-12-11 10:56:28] flat40: REF28 certificate: feasible=True verdicts={'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': True} rank=24/24 regions=596/596 doors=100/100
+[2026-12-11 10:56:28] flat40: coverage-only greedy 16 lines feasible=False verdicts={'F1': True, 'F2': True, 'F3': False, 'F4': False, 'F5': True}
+[2026-12-11 13:01:18] hill: loaded exact cover a30e073331c3b3d636d325e22ee1fec0b15858c0b67b5e90fc27629e011a44b2 distinct=592 regions=592 coverage=100.0 unresolved=0 nonmaximal=0 max_overlap=58
+[2026-12-11 13:01:19] hill: cover verification complete=True nonconvex=0 outside=0 dups=0 subsets=0 cover_frac=1.000000
+[2026-12-11 13:02:23] hill: loaded exact cover a30e073331c3b3d636d325e22ee1fec0b15858c0b67b5e90fc27629e011a44b2 distinct=592 regions=592 coverage=100.0 unresolved=0 nonmaximal=0 max_overlap=58
+[2026-12-11 13:02:24] hill: cover verification complete=True nonconvex=0 outside=0 dups=0 subsets=0 cover_frac=1.000000
+[2026-12-11 13:03:17] hill: problem regions=592 candidates=1492 doors=100 required_rank=17 missing_regions=0 served_by_any=100
+[2026-12-11 13:03:17] hill: greedy seed lines=19 covered=592/592 served=100/100
+[2026-12-11 13:03:20] hill: after repair+connect lines=33 verdict={'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': True}
+[2026-12-11 13:04:34] hill: after deletion lines=32
+[2026-12-11 13:05:03] hill: two-for-one tested=60000 lines=32
+[2026-12-11 13:05:58] hill: after deletion lines=32
+[2026-12-11 13:06:00] hill: stage A final lines=32 feasible=True (162.4s)
+[2026-12-11 13:06:00] hill: stage A topology md_internal=2.8105 md_doorway=1.2168
+[2026-12-11 13:43:57] hill: stage B exchanges tested=60000 accepted=15 md 1.2168 -> 1.1446 (2277.6s)
+[2026-12-11 13:43:59] hill: stage B final cardinality=32 feasible=True md_doorway=1.1446 md_internal=2.6633
+[2026-12-11 13:46:09] hill: problem regions=592 candidates=1492 doors=100 required_rank=17 missing=0 served_any=100
+[2026-12-11 13:46:09] hill: greedy seed lines=19
+[2026-12-11 13:46:10] hill: rank repair lines=33 rank=17/17
+[2026-12-11 13:46:11] hill: connect lines=33 components=1
+[2026-12-11 13:46:18] hill: after deletion lines=32
+[2026-12-11 13:46:22] hill: two-for-one tested=60000 lines=32
+[2026-12-11 13:46:26] hill: after re-deletion lines=32
+[2026-12-11 13:46:27] hill: stage A final lines=32 feasible=True (17.9s)
+[2026-12-11 13:47:59] hill: stage A topology md_internal=2.8105 md_doorway=1.2168 deletion_minimal=True
+[2026-12-11 14:47:28] hill: problem regions=592 candidates=1492 doors=100 required_rank=17 missing=0 served_any=100
+[2026-12-11 14:47:29] hill: greedy seed lines=19
+[2026-12-11 14:47:30] hill: rank repair lines=33 rank=17/17
+[2026-12-11 14:47:30] hill: connect lines=33 components=1
+[2026-12-11 14:47:37] hill: after deletion lines=32
+[2026-12-11 14:47:43] hill: two-for-one tested=80000 lines=32
+[2026-12-11 14:47:46] hill: after re-deletion lines=32
+[2026-12-11 14:47:48] hill: stage A final lines=32 feasible=True (19.2s)
+[2026-12-11 14:49:20] hill: stage A topology md_internal=2.8105 md_doorway=1.2168 deletion_minimal=True
+[2026-12-11 15:35:31] hill: problem regions=592 candidates=1492 doors=100 required_rank=17 missing=0 served_any=100
+[2026-12-11 15:37:12] hill: problem regions=592 candidates=1492 doors=100 required_rank=17 missing=0 served_any=100
+[2026-12-11 15:37:12] hill: greedy seed lines=19
+[2026-12-11 15:37:13] hill: rank repair lines=33 rank=17/17
+[2026-12-11 15:37:13] hill: connect lines=33 components=1
+[2026-12-11 15:37:21] hill: after deletion lines=32
+[2026-12-11 15:37:27] hill: two-for-one tested=80000 lines=32
+[2026-12-11 15:37:30] hill: after re-deletion lines=32
+[2026-12-11 15:37:31] hill: stage A final lines=32 feasible=True (19.2s)
+stage B accept 5->285 md=1.2166 tested=275
+stage B accept 55->633 md=1.2127 tested=2350
+stage B accept 85->236 md=1.1925 tested=4038
+stage B accept 96->396 md=1.1911 tested=5882
+stage B accept 169->200 md=1.1786 tested=7539
+stage B accept 188->1037 md=1.1756 tested=10010
+stage B accept 191->964 md=1.1743 tested=12409
+stage B accept 200->1028 md=1.1592 tested=14872
+stage B accept 55->674 md=1.2129 tested=3
+stage B tested=23 accepted=1 md 1.2168->1.2129 (3.3s)
+stage B accept 5->285 md=1.2166 tested=275
+stage B accept 55->633 md=1.2127 tested=2350
+stage B accept 85->236 md=1.1925 tested=4038
+stage B accept 96->396 md=1.1911 tested=5882
+stage B accept 169->200 md=1.1786 tested=7539
+stage B accept 188->1037 md=1.1756 tested=10010
+stage B accept 191->964 md=1.1743 tested=12409
+stage B accept 200->1028 md=1.1592 tested=14872
+stage B accept 234->1486 md=1.1590 tested=20707
+stage B tested=46720 accepted=0 md 0.0000->0.0000 passes=1 (99.0s)
+stage B tested=46720 accepted=0 md 0.0000->0.0000 passes=1 (100.5s)
+stage B accept 5->6 md=0.0000 tested=6
+stage B accept 5->285 md=1.2166 tested=275
+stage B accept 55->633 md=1.2127 tested=2350
+stage B accept 85->236 md=1.1925 tested=2578
+stage B accept 96->396 md=1.1911 tested=2962
+stage B accept 169->200 md=1.1786 tested=3159
+stage B accept 188->1037 md=1.1756 tested=4170
+stage B accept 191->964 md=1.1743 tested=5109
+stage B accept 234->1486 md=1.1741 tested=9484
+stage B accept 351->1028 md=1.1531 tested=10488
+stage B accept 378->1382 md=1.1475 tested=13301
+stage B accept 408->421 md=1.1448 tested=13713
+stage B accept 794->146 md=1.1392 tested=22619
+stage B accept 898->1070 md=1.1366 tested=26585
+stage B accept 1364->1362 md=1.1354 tested=35220
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 55->633 md=1.2127 tested=2058
+stage B accept 85->1342 md=1.1925 tested=2111
+stage B accept 96->1417 md=1.1899 tested=2375
+stage B accept 169->1028 md=1.1618 tested=2751
+stage B accept 188->1039 md=1.1602 tested=3049
+stage B accept 191->1195 md=1.1594 tested=3591
+stage B accept 234->1486 md=1.1592 tested=6512
+stage B accept 351->1490 md=1.1570 tested=6515
+stage B accept 378->1382 md=1.1527 tested=8174
+stage B accept 408->1049 md=1.1499 tested=8190
+stage B accept 794->639 md=1.1442 tested=17227
+stage B accept 898->1072 md=1.1416 tested=20235
+stage B accept 946->1439 md=1.1414 tested=21709
+stage B accept 1141->1075 md=1.1313 tested=22449
+stage B accept 1308->1263 md=1.1311 tested=24142
+stage B accept 1364->1362 md=1.1297 tested=24788
+stage B accept 1419->1400 md=1.1273 tested=24814
+stage B accept 18->564 md=1.1218 tested=24832
+stage B accept 639->591 md=1.1214 tested=38323
+stage B accept 1039->1037 md=1.1202 tested=47385
+stage B accept 1075->1077 md=1.1200 tested=51045
+stage B accept 1382->1479 md=1.1186 tested=58398
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 55->633 md=1.2127 tested=2058
+stage B accept 85->1342 md=1.1925 tested=2111
+stage B accept 96->1417 md=1.1899 tested=2375
+stage B accept 169->1028 md=1.1618 tested=2751
+stage B accept 188->1039 md=1.1602 tested=3049
+stage B accept 191->1195 md=1.1594 tested=3591
+stage B accept 234->1486 md=1.1592 tested=6512
+stage B accept 351->1490 md=1.1570 tested=6515
+stage B accept 378->1382 md=1.1527 tested=8174
+stage B accept 408->1049 md=1.1499 tested=8190
+stage B accept 794->639 md=1.1442 tested=17227
+stage B accept 898->1072 md=1.1416 tested=20235
+stage B accept 946->1439 md=1.1414 tested=21709
+stage B accept 1141->1075 md=1.1313 tested=22449
+stage B accept 1308->1263 md=1.1311 tested=24142
+stage B accept 1364->1362 md=1.1297 tested=24788
+stage B accept 1419->1400 md=1.1273 tested=24814
+stage B accept 18->564 md=1.1218 tested=24832
+stage B tested=30000 accepted=19 md 1.2168->1.1218 (61.6s)
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 55->633 md=1.2127 tested=2058
+stage B accept 85->1342 md=1.1925 tested=2111
+stage B accept 96->1417 md=1.1899 tested=2375
+stage B accept 169->1028 md=1.1618 tested=2751
+stage B accept 188->1039 md=1.1602 tested=3049
+stage B accept 191->1195 md=1.1594 tested=3591
+stage B accept 234->1486 md=1.1592 tested=6512
+stage B accept 351->1490 md=1.1570 tested=6515
+stage B accept 378->1382 md=1.1527 tested=8174
+stage B accept 408->1049 md=1.1499 tested=8190
+stage B accept 794->639 md=1.1442 tested=17227
+stage B accept 898->1072 md=1.1416 tested=20235
+stage B accept 946->1439 md=1.1414 tested=21709
+stage B accept 1141->1075 md=1.1313 tested=22449
+stage B accept 1308->1263 md=1.1311 tested=24142
+stage B accept 1364->1362 md=1.1297 tested=24788
+stage B accept 1419->1400 md=1.1273 tested=24814
+stage B accept 18->564 md=1.1218 tested=24832
+stage B accept 639->591 md=1.1214 tested=38323
+stage B accept 1039->1037 md=1.1202 tested=47385
+stage B accept 1075->1077 md=1.1200 tested=51045
+stage B accept 1382->1479 md=1.1186 tested=58398
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 55->633 md=1.2127 tested=2058
+stage B accept 85->1342 md=1.1925 tested=2111
+stage B accept 96->1417 md=1.1899 tested=2375
+stage B accept 169->1028 md=1.1618 tested=2751
+stage B accept 188->1039 md=1.1602 tested=3049
+stage B accept 191->1195 md=1.1594 tested=3591
+stage B accept 234->1486 md=1.1592 tested=6512
+stage B accept 351->1490 md=1.1570 tested=6515
+stage B accept 378->1382 md=1.1527 tested=8174
+stage B accept 408->1049 md=1.1499 tested=8190
+stage B accept 794->639 md=1.1442 tested=17227
+stage B accept 898->1072 md=1.1416 tested=20235
+stage B accept 946->1439 md=1.1414 tested=21709
+stage B accept 1141->1075 md=1.1313 tested=22449
+stage B accept 1308->1263 md=1.1311 tested=24142
+stage B accept 1364->1362 md=1.1297 tested=24788
+stage B accept 1419->1400 md=1.1273 tested=24814
+stage B accept 18->564 md=1.1218 tested=24832
+stage B accept 639->591 md=1.1214 tested=38323
+stage B accept 1039->1037 md=1.1202 tested=47385
+stage B accept 1075->1077 md=1.1200 tested=51045
+stage B accept 1382->1479 md=1.1186 tested=58398
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 55->633 md=1.2127 tested=2058
+stage B accept 85->1342 md=1.1925 tested=2111
+stage B accept 96->1417 md=1.1899 tested=2375
+stage B accept 169->1028 md=1.1618 tested=2751
+stage B accept 188->1039 md=1.1602 tested=3049
+stage B accept 191->1195 md=1.1594 tested=3591
+stage B accept 234->1486 md=1.1592 tested=6512
+stage B accept 351->1490 md=1.1570 tested=6515
+stage B accept 378->1382 md=1.1527 tested=8174
+stage B accept 408->1049 md=1.1499 tested=8190
+stage B accept 794->639 md=1.1442 tested=17227
+stage B accept 898->1072 md=1.1416 tested=20235
+stage B accept 946->1439 md=1.1414 tested=21709
+stage B accept 1141->1075 md=1.1313 tested=22449
+stage B accept 1308->1263 md=1.1311 tested=24142
+stage B accept 1364->1362 md=1.1297 tested=24788
+stage B accept 1419->1400 md=1.1273 tested=24814
+stage B accept 18->564 md=1.1218 tested=24832
+stage B accept 639->591 md=1.1214 tested=38323
+stage B accept 1039->1037 md=1.1202 tested=47385
+stage B accept 1075->1077 md=1.1200 tested=51045
+stage B accept 1382->1479 md=1.1186 tested=58398
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 55->633 md=1.2127 tested=2058
+stage B accept 85->1342 md=1.1925 tested=2111
+stage B accept 96->1417 md=1.1899 tested=2375
+stage B accept 169->1028 md=1.1618 tested=2751
+stage B accept 188->1039 md=1.1602 tested=3049
+stage B accept 191->1195 md=1.1594 tested=3591
+stage B accept 234->1486 md=1.1592 tested=6512
+stage B accept 351->1490 md=1.1570 tested=6515
+stage B accept 378->1382 md=1.1527 tested=8174
+stage B accept 408->1049 md=1.1499 tested=8190
+stage B accept 794->639 md=1.1442 tested=17227
+stage B accept 898->1072 md=1.1416 tested=20235
+stage B accept 946->1439 md=1.1414 tested=21709
+stage B accept 1141->1075 md=1.1313 tested=22449
+stage B accept 1308->1263 md=1.1311 tested=24142
+stage B accept 1364->1362 md=1.1297 tested=24788
+stage B accept 1419->1400 md=1.1273 tested=24814
+stage B accept 18->564 md=1.1218 tested=24832
+stage B accept 639->591 md=1.1214 tested=38323
+stage B accept 1039->1037 md=1.1202 tested=47385
+stage B accept 1075->1077 md=1.1200 tested=51045
+stage B accept 1382->1479 md=1.1186 tested=58398
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 5->615 md=1.2166 tested=118
+stage B accept 55->633 md=1.2127 tested=2058
+stage B accept 85->1342 md=1.1925 tested=2111
+stage B accept 96->1417 md=1.1899 tested=2375
+stage B accept 169->1028 md=1.1618 tested=2751
+stage B accept 188->1039 md=1.1602 tested=3049
+stage B accept 191->1195 md=1.1594 tested=3591
+stage B accept 234->1486 md=1.1592 tested=6512
+stage B accept 351->1490 md=1.1570 tested=6515
+stage B accept 378->1382 md=1.1527 tested=8174
+stage B accept 408->1049 md=1.1499 tested=8190
+stage B accept 794->639 md=1.1442 tested=17227
+stage B accept 898->1072 md=1.1416 tested=20235
+stage B accept 946->1439 md=1.1414 tested=21709
+stage B accept 1141->1075 md=1.1313 tested=22449
+stage B accept 1308->1263 md=1.1311 tested=24142
+stage B accept 1364->1362 md=1.1297 tested=24788
+stage B accept 1419->1400 md=1.1273 tested=24814
+stage B tested=24814 accepted=18 md 1.2168->1.1273 (58.7s)
+stage B done sel=32 acc=18
+certB feasible=True
+FINAL B cardinality=32 feasible=True md_doorway=1.1273 md_internal=2.6371
+stage B accept 18->564 md=1.1218 tested=18
+stage B accept 639->591 md=1.1214 tested=13509
+stage B tested=20000 accepted=2 md 1.1273->1.1214 (36.2s)
+continued round tested=20000 md=1.1214
+stage B tested=20000 accepted=0 md 1.1214->1.1214 (40.7s)
+continued round tested=40000 md=1.1214
+stage B accept 18->564 md=1.1218 tested=18
+stage B accept 639->591 md=1.1214 tested=13509
+stage B tested=20000 accepted=2 md 1.1273->1.1214 (37.0s)
+continued round tested=20000 md=1.1214
+stage B tested=20000 accepted=0 md 1.1214->1.1214 (40.8s)
+continued round tested=40000 md=1.1214
+CONTINUED FINAL cardinality=32 feasible=True md_doorway=1.1214 md_internal=2.5847
+stage B tested=20000 accepted=0 md 1.1214->1.1214 (39.5s)
+continued2: no improvement at round (60000)
+CONTINUED2 FINAL cardinality=32 feasible=True md_doorway=1.1214 md_internal=2.5847

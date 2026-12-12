@@ -1,0 +1,24 @@
+{
+ "audit": "convex-region loader identity",
+ "legacy_loader": {
+  "function": "experiments.kilo.canonical_core.case_problem",
+  "loads": "candidates['regions_wkb'] (float anchor-approximate, deduped by wkb_hex)",
+  "flat40_regions_via_this_path": 292,
+  "verdict": "non-canonical; retained unchanged for historical replay"
+ },
+ "restored_loader": {
+  "module": "diagnostics/strict-generalisation/canonical-axial-restoration-1/scripts/canonical_core_restored.py",
+  "exact_loader": "load_exact_maximal_regions(path) -> requires proved_global maximality (maximality.enlargement null / status proved_global)",
+  "float_loader_retained": "load_float_regions_wkb (model=float_anchor_approximate, non-canonical, replay only)",
+  "canonical_constructor": "canonical_flat40_problem / canonical_hill40_problem -> _require_exact(model==exact_proved_global)",
+  "silent_fallback_forbidden": true,
+  "identity_checks": [
+   "region_model",
+   "region_set_fingerprint",
+   "settlement_geometry_fingerprint",
+   "candidate_pool_sha",
+   "domain/obstacle data"
+  ]
+ },
+ "evidence": "tests/test_region_loader.py (4 tests): exact accepted; non-maximal region rejected; terrain without exact cover raises CanonicalInputError; float flagged non-canonical"
+}

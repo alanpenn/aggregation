@@ -1,0 +1,99 @@
+{
+  "specification": "canonical-axial-pipeline",
+  "version": "1.0.0",
+  "frozen_at": "2026-12-11",
+  "branch": "shortest-path-tangent-backbone",
+  "commit": "ddeef460e8807034b860133546548ba5a7221cdd",
+  "research_protection": {
+    "no_regeneration_of_settlement_or_candidates": true,
+    "angular_optimisation_excluded": true,
+    "historical_certificates_preserved": true,
+    "no_commit_or_push": true
+  },
+  "pipeline_stages": [
+    "SettlementGeometry",
+    "ExactMaximalConvexCover",
+    "ExactMaximalAxialCandidatePool",
+    "CanonicalF1F5Problem",
+    "MinimumCardinalitySelector",
+    "FullCanonicalCertificate",
+    "FixedCardinalityTopologicalOptimiser",
+    "CanonicalAxialMap"
+  ],
+  "definitions": {
+    "accessible_domain": "polygonal domain (frame minus occupied building interiors); boundary contact admissible",
+    "admissible_maximal_axial_line": "obstacle-clear (LineClearance.permits_exact; boundary contact allowed) and maximally extended between mutual tangent supports; ID = stable index into frozen pool",
+    "maximal_convex_region": "exactly-convex closed sub-polygon of the accessible domain with proved_global maximality (facet certificate: no enlargement stays inside the domain)",
+    "region_model": {
+      "exact_proved_global": {
+        "artefact_flat40": "research/flat40/maximal-regions.json",
+        "maximality": "proved_global with facet_certificate; maximality.enlargement null",
+        "authoritative": true
+      },
+      "float_anchor_approximate": {
+        "source": "src/voronoi_app/convex_coverage.py convex_regions() -> regions_wkb",
+        "maximality": "anchor-maximal within component; not proved_global",
+        "authoritative": false,
+        "canonical_use": "forbidden (replay only)"
+      }
+    }
+  },
+  "constraints": {
+    "F1": {
+      "name": "maximal convex-space coverage",
+      "definition": "every exact proved_global maximal convex region is crossed with positive-length interior intersection",
+      "function": "voronoi_app.exact_axial.region_coverage",
+      "source": "src/voronoi_app/exact_axial.py",
+      "predicate": "voronoi_app.angular._crosses_prepared"
+    },
+    "F2": {
+      "name": "doorway coverage",
+      "definition": "every required doorway has at least one selected line that positively traverses an incident convex region (boundary-robust incidence)",
+      "function": "experiments/kilo/config_aware_core.AuthProblem._cand_doors + visible_doors",
+      "predicate": "voronoi_app.region_incidence_angular.positive_interior",
+      "source": "experiments/kilo/config_aware_core.py; voronoi_app/region_incidence_angular.py"
+    },
+    "F3": {
+      "name": "connected circulation",
+      "definition": "the selected lines form one connected embedded segment-graph",
+      "function": "voronoi_app.exact_axial._segment_graph (number_connected_components == 1)",
+      "source": "src/voronoi_app/exact_axial.py"
+    },
+    "F4": {
+      "name": "complete independent circulation rings",
+      "definition": "exact GF(2) winding rank of the selected network equals the number of non-boundary occupied blocks (required rank), with no line crossing effective occupied space; certified by evaluate_circulation_lines (CycleSignatures as exact prefilter)",
+      "function": "voronoi_app.experimental_circulation_topology.evaluate_circulation_lines",
+      "prefilter": "voronoi_app.dynamic_winding.CycleSignatures.rank",
+      "source": "src/voronoi_app/experimental_circulation_topology.py; src/voronoi_app/dynamic_winding.py"
+    },
+    "F5": {
+      "name": "building clearance",
+      "definition": "no selected axial line penetrates the interior of an occupied building",
+      "function": "voronoi_app.angular.LineClearance.permits_exact",
+      "source": "src/voronoi_app/angular.py"
+    }
+  },
+  "certification_of_record": {
+    "interface": "diagnostics/strict-generalisation/canonical-axial-restoration-1/scripts/certifier.evaluate",
+    "version": "canonical-f1f5-certifier-1.0.0",
+    "reports_each_constraint_separately": true,
+    "supersedes": "experiments/kilo/canonical_core.certify (F1,F3,F4,F5 only; omits F2) -- retained unchanged for historical readers",
+    "also_agrees_with": "experiments/kilo/config_aware_select.Sel.feasible (authoritative F1-F5)"
+  },
+  "objectives": {
+    "stage_A": "minimise |S| subject to F1-F5 (best-found unless a matching lower bound exists)",
+    "stage_B": "minimise fixed-doorway global topological mean depth over 4,950 unordered doorway pairs at fixed cardinality, preserving F1-F5",
+    "angular": "separate downstream research stage; must NOT influence canonical selection"
+  },
+  "metrics": {
+    "internal_axial_mean_depth": "mean ordered shortest distance over selected axial-line intersection graph (candidate_graph finite edges)",
+    "fixed_doorway_global_mean_depth": "mean shortest line-change depth over 4,950 unordered doorway pairs; door attaches at zero cost to any selected line with positive-interior incidence",
+    "doorway_attachment_convention": "established cand_doors (reused; not recomputed)"
+  },
+  "provenance": {
+    "frozen_bundle": "experiments.kilo._common.load_inputs (hashes verified against POOL_SHA)",
+    "flat40_regions": "research/flat40/maximal-regions.json",
+    "candidate_pool_sha_flat40": "78eb65a158a7c72f1eee2aa66f40ac373298e3edcab6cfbb4f6febe1454621d8",
+    "exact_cover_generator": "experiments.live_maximal_cover via experiments.external_committed_crawler.ExternalCommittedCrawler + experiments.flat40_oriented_crawler.Replay"
+  }
+}

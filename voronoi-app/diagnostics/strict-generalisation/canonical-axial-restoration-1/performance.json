@@ -1,0 +1,9 @@
+{
+ "flat40_regression_seconds": 58.6,
+ "hill40_cover_generation_seconds": 4208.9,
+ "hill40_problem_build_seconds": 53.3,
+ "hill40_stage_a_seconds": 19.2,
+ "hill40_stage_b_passes_tested": 40000,
+ "peak_rss_mib_cover": 318,
+ "not_advanced": "no six-terrain batch; angular optimisation excluded"
+}
