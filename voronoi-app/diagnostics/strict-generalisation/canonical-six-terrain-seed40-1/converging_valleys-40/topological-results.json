@@ -1,0 +1,224 @@
+{
+ "terrain": "converging_valleys-40",
+ "start": {
+  "cardinality": 18,
+  "topology": {
+   "n_lines": 18,
+   "md_internal": 2.7320261437908497,
+   "md_doorway": 0.9856565656565657,
+   "md_doorway_median": 1,
+   "md_doorway_max": 5,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1965,
+    "1": 1761,
+    "2": 661,
+    "3": 480,
+    "4": 59,
+    "5": 24
+   },
+   "mean_axial_degree": 3.5555555555555554,
+   "graph_diameter": 6,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1965,
+   "zero_depth_proportion": 0.396969696969697
+  }
+ },
+ "optimised": {
+  "selection": [
+   41,
+   160,
+   322,
+   370,
+   381,
+   393,
+   418,
+   555,
+   597,
+   613,
+   707,
+   797,
+   848,
+   992,
+   1022,
+   1045,
+   1053,
+   1138
+  ],
+  "cardinality": 18,
+  "topology": {
+   "n_lines": 18,
+   "md_internal": 2.5294117647058822,
+   "md_doorway": 0.804040404040404,
+   "md_doorway_median": 1,
+   "md_doorway_max": 5,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 2182,
+    "1": 1800,
+    "2": 753,
+    "3": 188,
+    "4": 25,
+    "5": 2
+   },
+   "mean_axial_degree": 3.7777777777777777,
+   "graph_diameter": 6,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 2182,
+   "zero_depth_proportion": 0.4408080808080808
+  },
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    41,
+    160,
+    322,
+    370,
+    381,
+    393,
+    418,
+    555,
+    597,
+    613,
+    707,
+    797,
+    848,
+    992,
+    1022,
+    1045,
+    1053,
+    1138
+   ],
+   "n_selected": 18,
+   "fingerprints": {
+    "settlement_geometry": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "candidate_pool": "e3e23dcd09aa3b505e111a2e1d65a779de784049cc4e2c85ab2bae89d6a6ef17",
+    "exact_convex_region_set": "e0d28e76a1737372178b1da78bf1fba1d9476a6ab47c985d44727465135c5cd4",
+    "doorway_set": "fd075af222f59f366aad1d30c48a9b6a900a5bce9f0b9a4d0115dbfce3fc4fb9"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 548,
+   "regions_covered": 548,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 6,
+   "measured_winding_rank": 6,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  }
+ },
+ "exchanges_accepted": [
+  {
+   "out": 7,
+   "in": 381,
+   "md": 0.984444
+  },
+  {
+   "out": 75,
+   "in": 883,
+   "md": 0.935152
+  },
+  {
+   "out": 162,
+   "in": 848,
+   "md": 0.908687
+  },
+  {
+   "out": 244,
+   "in": 1217,
+   "md": 0.900202
+  },
+  {
+   "out": 406,
+   "in": 613,
+   "md": 0.898182
+  },
+  {
+   "out": 945,
+   "in": 1045,
+   "md": 0.896162
+  },
+  {
+   "out": 951,
+   "in": 992,
+   "md": 0.891717
+  },
+  {
+   "out": 883,
+   "in": 1138,
+   "md": 0.890505
+  },
+  {
+   "out": 992,
+   "in": 956,
+   "md": 0.862626
+  },
+  {
+   "out": 1217,
+   "in": 992,
+   "md": 0.858182
+  },
+  {
+   "out": 956,
+   "in": 555,
+   "md": 0.80404
+  }
+ ],
+ "budget_b": 80000,
+ "md_doorway_improvement": 0.181616,
+ "md_doorway_improvement_pct": 18.43,
+ "lines_out": [
+  7,
+  75,
+  162,
+  244,
+  406,
+  945,
+  951
+ ],
+ "lines_in": [
+  381,
+  555,
+  613,
+  848,
+  992,
+  1045,
+  1138
+ ],
+ "lines_kept": [
+  41,
+  160,
+  322,
+  370,
+  393,
+  418,
+  597,
+  707,
+  797,
+  1022,
+  1053
+ ]
+}

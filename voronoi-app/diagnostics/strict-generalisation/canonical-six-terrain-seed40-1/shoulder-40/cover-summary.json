@@ -1,0 +1,15 @@
+{
+ "terrain": "shoulder-40",
+ "key": "d8c7a92ac2256ef7b5496219971d23372684bbd2f8bd3a115d778dde2bcb1f77",
+ "enumeration_complete": true,
+ "distinct": 587,
+ "rejected_transitions": 2327249,
+ "ready": true,
+ "n_regions": 587,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "coverage": 100.0,
+ "maximum_overlap": 45,
+ "uncovered_area": "0",
+ "records_dir": "extended-terrain-1"
+}

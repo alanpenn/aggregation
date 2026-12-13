@@ -1,0 +1,5 @@
+terrain,cover_distinct,cover_coverage,rejected_transitions,problem_build_s,stage_a_s,stage_a_lines,stage_b_tested,stage_b_lines,stage_b_md_improvement_pct
+ridge-40,569,100.0,3067593,61.7,11.4,24,80000,24,9.33
+shoulder-40,587,100.0,2327249,58.4,11.2,26,80000,26,24.05
+converging_valleys-40,548,100.0,2095788,51.0,15.3,18,80000,18,18.43
+twin_peaks-40,,,,,,,80000,,

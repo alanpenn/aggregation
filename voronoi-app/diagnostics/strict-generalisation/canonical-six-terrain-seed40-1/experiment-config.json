@@ -1,0 +1,24 @@
+{
+ "experiment": "canonical-six-terrain-seed40-1",
+ "seed": 40,
+ "terrains": [
+  "ridge-40",
+  "shoulder-40",
+  "converging_valleys-40",
+  "twin_peaks-40"
+ ],
+ "reference_terrains": [
+  "flat-40",
+  "hill-40"
+ ],
+ "region_model": "exact_proved_global (proved_global facet certificates)",
+ "cover_generator": "experiments.live_maximal_cover via ExternalCommittedCrawler + Replay (SessionReplay, checkpointed per batch)",
+ "certifier": "canonical-f1f5-certifier-1.0.0 (certifier.evaluate)",
+ "selection": "greedy -> rank repair (1/2-line) -> connect -> deletion under exact F1-F5 -> bounded two-for-one -> re-deletion",
+ "topology": "fixed-cardinality 1-for-1 exchanges minimising fixed-doorway mean depth (4,950 pairs)",
+ "angular": "EXCLUDED (no R4true, no angular objective)",
+ "selection_budgets": {
+  "two_for_one": 80000,
+  "stage_b": 80000
+ }
+}

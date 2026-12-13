@@ -1,0 +1,15 @@
+{
+ "terrain": "converging_valleys-40",
+ "key": "83d55b451d6603c957eaad2d987f755989c4f2858ef93a1f59f787e48813c304",
+ "enumeration_complete": true,
+ "distinct": 548,
+ "rejected_transitions": 2095788,
+ "ready": true,
+ "n_regions": 548,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "coverage": 100.0,
+ "maximum_overlap": 54,
+ "uncovered_area": "0",
+ "records_dir": "facewise-1"
+}

@@ -1,0 +1,15 @@
+{
+ "terrain": "twin_peaks-40",
+ "key": "3da785655c57193e05a19da1a9cd8c2b61fc153bd022614c5228cf4c9dde975f",
+ "enumeration_complete": true,
+ "distinct": 559,
+ "rejected_transitions": 3757727,
+ "ready": true,
+ "n_regions": 559,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "coverage": 100.0,
+ "maximum_overlap": 51,
+ "uncovered_area": "0",
+ "records_dir": "extended-terrain-1"
+}

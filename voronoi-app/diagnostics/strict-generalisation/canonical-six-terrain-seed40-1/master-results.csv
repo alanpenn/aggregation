@@ -1,0 +1,7 @@
+terrain,exact_regions,candidates,required_rank,compact_lines,lines_per_region,lines_per_candidate,rank_over_lines,md_doorway_before,md_doorway_after,improvement_pct,feasible,cardinality_status,source
+flat-40,596,1534,24,28,0.047,0.0183,0.8571,,,,True,certified feasible (19<=N*<=28); not proven minimum,canonical-axial-restoration-1/flat40-regression.json
+hill-40,592,1492,17,32,0.0541,0.0214,0.5312,1.2167676767676767,1.1214141414141414,7.84,True,best-found; deletion-minimal,canonical-axial-restoration-1/hill40-*.json
+ridge-40,569,1614,12,24,0.0422,0.0149,0.5,1.15010101010101,1.0428282828282829,9.33,True,best-found; deletion-minimal,canonical-six-terrain-seed40-1/ridge-40/
+shoulder-40,587,1562,11,26,0.0443,0.0166,0.4231,1.2254545454545454,0.9307070707070707,24.05,True,best-found; deletion-minimal,canonical-six-terrain-seed40-1/shoulder-40/
+converging_valleys-40,548,1273,6,18,0.0328,0.0141,0.3333,0.9856565656565657,0.804040404040404,18.43,True,best-found; deletion-minimal,canonical-six-terrain-seed40-1/converging_valleys-40/
+twin_peaks-40,559,1469,10,23,0.0411,0.0157,0.4348,0.9488888888888889,0.7517171717171717,20.78,True,best-found; deletion-minimal,canonical-six-terrain-seed40-1/twin_peaks-40/

@@ -1,0 +1,192 @@
+{
+ "flat-40": {
+  "regions": 596,
+  "candidates": 1534,
+  "rank": 24,
+  "compact_lines": 28,
+  "md_before": null,
+  "md_after": null,
+  "feasible": true,
+  "card_status": "certified feasible (19<=N*<=28); not proven minimum",
+  "source": "canonical-axial-restoration-1/flat40-regression.json"
+ },
+ "hill-40": {
+  "regions": 592,
+  "candidates": 1492,
+  "rank": 17,
+  "compact_lines": 32,
+  "md_before": 1.2167676767676767,
+  "md_after": 1.1214141414141414,
+  "feasible": true,
+  "card_status": "best-found; deletion-minimal",
+  "source": "canonical-axial-restoration-1/hill40-*.json"
+ },
+ "ridge-40": {
+  "regions": 569,
+  "candidates": 1614,
+  "rank": 12,
+  "compact_lines": 24,
+  "md_before": 1.15010101010101,
+  "md_after": 1.0428282828282829,
+  "feasible": true,
+  "card_status": "best-found; deletion-minimal",
+  "source": "canonical-six-terrain-seed40-1/ridge-40/",
+  "search": {
+   "greedy_seed": 16,
+   "deletion_removed": 1,
+   "two_for_one_tested": 80000,
+   "two_for_one_accepted": 1,
+   "re_deletion_removed": 0,
+   "seconds": 11.4
+  },
+  "improvement_pct": 9.33,
+  "topology_after": {
+   "n_lines": 24,
+   "md_internal": 2.6630434782608696,
+   "md_doorway": 1.0428282828282829,
+   "md_doorway_median": 1,
+   "md_doorway_max": 5,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 2006,
+    "1": 1347,
+    "2": 1118,
+    "3": 343,
+    "4": 130,
+    "5": 6
+   },
+   "mean_axial_degree": 4.833333333333333,
+   "graph_diameter": 7,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 2006,
+   "zero_depth_proportion": 0.40525252525252525
+  }
+ },
+ "shoulder-40": {
+  "regions": 587,
+  "candidates": 1562,
+  "rank": 11,
+  "compact_lines": 26,
+  "md_before": 1.2254545454545454,
+  "md_after": 0.9307070707070707,
+  "feasible": true,
+  "card_status": "best-found; deletion-minimal",
+  "source": "canonical-six-terrain-seed40-1/shoulder-40/",
+  "search": {
+   "greedy_seed": 18,
+   "deletion_removed": 0,
+   "two_for_one_tested": 80000,
+   "two_for_one_accepted": 0,
+   "re_deletion_removed": 0,
+   "seconds": 11.2
+  },
+  "improvement_pct": 24.05,
+  "topology_after": {
+   "n_lines": 26,
+   "md_internal": 2.5415384615384617,
+   "md_doorway": 0.9307070707070707,
+   "md_doorway_median": 1,
+   "md_doorway_max": 3,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1917,
+    "1": 1755,
+    "2": 982,
+    "3": 296
+   },
+   "mean_axial_degree": 4.6923076923076925,
+   "graph_diameter": 6,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1917,
+   "zero_depth_proportion": 0.38727272727272727
+  }
+ },
+ "converging_valleys-40": {
+  "regions": 548,
+  "candidates": 1273,
+  "rank": 6,
+  "compact_lines": 18,
+  "md_before": 0.9856565656565657,
+  "md_after": 0.804040404040404,
+  "feasible": true,
+  "card_status": "best-found; deletion-minimal",
+  "source": "canonical-six-terrain-seed40-1/converging_valleys-40/",
+  "search": {
+   "greedy_seed": 13,
+   "deletion_removed": 1,
+   "two_for_one_tested": 80000,
+   "two_for_one_accepted": 1,
+   "re_deletion_removed": 0,
+   "seconds": 15.3
+  },
+  "improvement_pct": 18.43,
+  "topology_after": {
+   "n_lines": 18,
+   "md_internal": 2.5294117647058822,
+   "md_doorway": 0.804040404040404,
+   "md_doorway_median": 1,
+   "md_doorway_max": 5,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 2182,
+    "1": 1800,
+    "2": 753,
+    "3": 188,
+    "4": 25,
+    "5": 2
+   },
+   "mean_axial_degree": 3.7777777777777777,
+   "graph_diameter": 6,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 2182,
+   "zero_depth_proportion": 0.4408080808080808
+  }
+ },
+ "twin_peaks-40": {
+  "regions": 559,
+  "candidates": 1469,
+  "rank": 10,
+  "compact_lines": 23,
+  "md_before": 0.9488888888888889,
+  "md_after": 0.7517171717171717,
+  "feasible": true,
+  "card_status": "best-found; deletion-minimal",
+  "source": "canonical-six-terrain-seed40-1/twin_peaks-40/",
+  "search": {
+   "greedy_seed": 17,
+   "deletion_removed": 0,
+   "two_for_one_tested": 80000,
+   "two_for_one_accepted": 0,
+   "re_deletion_removed": 0,
+   "seconds": 10.9
+  },
+  "improvement_pct": 20.78,
+  "topology_after": {
+   "n_lines": 23,
+   "md_internal": 2.150197628458498,
+   "md_doorway": 0.7517171717171717,
+   "md_doorway_median": 1,
+   "md_doorway_max": 3,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 2134,
+    "1": 1976,
+    "2": 775,
+    "3": 65
+   },
+   "mean_axial_degree": 5.217391304347826,
+   "graph_diameter": 4,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 2134,
+   "zero_depth_proportion": 0.4311111111111111
+  }
+ }
+}

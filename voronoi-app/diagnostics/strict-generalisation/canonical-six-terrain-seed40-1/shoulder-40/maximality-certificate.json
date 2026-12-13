@@ -1,0 +1,12 @@
+{
+ "n_records": 587,
+ "nonconvex": [],
+ "outside_domain": [],
+ "duplicates": [],
+ "strict_subsets": [],
+ "failed_maximality": [],
+ "unresolved_maximality": [],
+ "domain_coverage_fraction": 1.0000000000000016,
+ "uncovered_area": -1.1823431123048067e-11,
+ "complete": true
+}

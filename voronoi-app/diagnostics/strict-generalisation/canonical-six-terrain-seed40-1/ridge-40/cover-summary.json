@@ -1,0 +1,15 @@
+{
+ "terrain": "ridge-40",
+ "key": "b030d1ac8ac773e0eae5fda7bc99b111f4d63b743aa141aca31f77fa29c884c1",
+ "enumeration_complete": true,
+ "distinct": 569,
+ "rejected_transitions": 3067593,
+ "ready": true,
+ "n_regions": 569,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "coverage": 100.0,
+ "maximum_overlap": 49,
+ "uncovered_area": "0",
+ "records_dir": "extended-terrain-1"
+}

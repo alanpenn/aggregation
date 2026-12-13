@@ -1,0 +1,84 @@
+{
+ "terrains": {
+  "ridge-40": {
+   "cover_regions": 569,
+   "coverage": 100.0,
+   "rejected_transitions": 3067593,
+   "enumeration_complete": true,
+   "ready": true,
+   "build_seconds": 61.7,
+   "cardinality": 24,
+   "search": {
+    "greedy_seed": 16,
+    "deletion_removed": 1,
+    "two_for_one_tested": 80000,
+    "two_for_one_accepted": 1,
+    "re_deletion_removed": 0,
+    "seconds": 11.4
+   },
+   "md_before": 1.15010101010101,
+   "md_after": 1.0428282828282829,
+   "improvement_pct": 9.33
+  },
+  "shoulder-40": {
+   "cover_regions": 587,
+   "coverage": 100.0,
+   "rejected_transitions": 2327249,
+   "enumeration_complete": true,
+   "ready": true,
+   "build_seconds": 58.4,
+   "cardinality": 26,
+   "search": {
+    "greedy_seed": 18,
+    "deletion_removed": 0,
+    "two_for_one_tested": 80000,
+    "two_for_one_accepted": 0,
+    "re_deletion_removed": 0,
+    "seconds": 11.2
+   },
+   "md_before": 1.2254545454545454,
+   "md_after": 0.9307070707070707,
+   "improvement_pct": 24.05
+  },
+  "converging_valleys-40": {
+   "cover_regions": 548,
+   "coverage": 100.0,
+   "rejected_transitions": 2095788,
+   "enumeration_complete": true,
+   "ready": true,
+   "build_seconds": 51.0,
+   "cardinality": 18,
+   "search": {
+    "greedy_seed": 13,
+    "deletion_removed": 1,
+    "two_for_one_tested": 80000,
+    "two_for_one_accepted": 1,
+    "re_deletion_removed": 0,
+    "seconds": 15.3
+   },
+   "md_before": 0.9856565656565657,
+   "md_after": 0.804040404040404,
+   "improvement_pct": 18.43
+  },
+  "twin_peaks-40": {
+   "cover_regions": 559,
+   "coverage": 100.0,
+   "rejected_transitions": 3757727,
+   "enumeration_complete": true,
+   "ready": true,
+   "build_seconds": 59.7,
+   "cardinality": 23,
+   "search": {
+    "greedy_seed": 17,
+    "deletion_removed": 0,
+    "two_for_one_tested": 80000,
+    "two_for_one_accepted": 0,
+    "re_deletion_removed": 0,
+    "seconds": 10.9
+   },
+   "md_before": 0.9488888888888889,
+   "md_after": 0.7517171717171717,
+   "improvement_pct": 20.78
+  }
+ }
+}

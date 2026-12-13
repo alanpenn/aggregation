@@ -1,0 +1,5 @@
+terrain,approx_regions,exact_regions,approx_lines,canonical_lines,approx_rank,canonical_rank,canonical_md_before,canonical_md_after,canonical_improvement_pct
+ridge-40,255,569,45,24,12,12,1.15010101010101,1.0428282828282829,9.33
+shoulder-40,265,587,32,26,11,11,1.2254545454545454,0.9307070707070707,24.05
+converging_valleys-40,205,548,23,18,6,6,0.9856565656565657,0.804040404040404,18.43
+twin_peaks-40,258,559,41,23,10,10,0.9488888888888889,0.7517171717171717,20.78

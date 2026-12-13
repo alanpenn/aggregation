@@ -1,0 +1,17 @@
+{
+ "preservation_commit": "d0bdd0a8dd5d9a4369ee14771f7380740518b2f5",
+ "experiment_parent_commit": "d0bdd0a8dd5d9a4369ee14771f7380740518b2f5",
+ "flat40": {
+  "regions": 596,
+  "candidates": 1534,
+  "selected_28_feasible": true,
+  "maximal_regions_sha256": "b0eb7f7aa5b28d1a3a4187624494650bed3c27059b5375b5598e780392c710ad"
+ },
+ "hill40": {
+  "regions": 592,
+  "selected_32_best_found": true,
+  "md_before": 1.2167676767676767,
+  "md_after": 1.1214141414141414
+ },
+ "restoration_tests": "12/12 passed at experiment start (canonical-axial-restoration-1/tests)"
+}

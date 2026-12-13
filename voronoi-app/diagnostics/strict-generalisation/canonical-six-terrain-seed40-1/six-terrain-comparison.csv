@@ -1,0 +1,7 @@
+terrain,exact_regions,candidates,required_rank,compact_lines,optimised_depth,cardinality_status
+flat-40,596,1534,24,28,n/a (reference),certified feasible (19<=N*<=28); not proven minimum
+hill-40,592,1492,17,32,1.1214141414141414,best-found; deletion-minimal
+ridge-40,569,1614,12,24,1.0428282828282829,best-found; deletion-minimal
+shoulder-40,587,1562,11,26,0.9307070707070707,best-found; deletion-minimal
+converging_valleys-40,548,1273,6,18,0.804040404040404,best-found; deletion-minimal
+twin_peaks-40,559,1469,10,23,0.7517171717171717,best-found; deletion-minimal

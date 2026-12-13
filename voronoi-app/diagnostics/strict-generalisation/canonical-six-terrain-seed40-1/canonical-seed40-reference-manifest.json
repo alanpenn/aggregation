@@ -1,0 +1,731 @@
+{
+ "manifest": "canonical-seed40-reference-manifest",
+ "version": "1.0.0",
+ "created": "2026-12-13",
+ "source_commit": "d0bdd0a8dd5d9a4369ee14771f7380740518b2f5",
+ "repository": {
+  "url": "https://github.com/alanpenn/aggregation",
+  "branch": "shortest-path-tangent-backbone"
+ },
+ "seed": 40,
+ "stages": {
+  "A_canonical_geometric_construction": "exact proved_global maximal convex spaces, admissible maximal axial candidates, complete F1-F5 constraints",
+  "B_canonical_topological_optimisation": "best-found compact line selection then same-cardinality global topological mean-depth minimisation",
+  "C_subsequent_angular_enrichment": "separate downstream research; NOT part of the frozen canonical minimum-line map"
+ },
+ "validator": {
+  "name": "certifier.evaluate",
+  "version": "canonical-f1f5-certifier-1.0.0"
+ },
+ "terrains": {
+  "flat-40": {
+   "terrain": "flat-40",
+   "seed": 40,
+   "frozen_settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "exact_maximal_convex_region_count": 596,
+   "exact_maximal_region_dataset": {
+    "path": "research/flat40/maximal-regions.json",
+    "sha256": "b0eb7f7aa5b28d1a3a4187624494650bed3c27059b5375b5598e780392c710ad",
+    "proved_global": true
+   },
+   "maximality_certificate": {
+    "path": "embedded in research/flat40/maximal-regions.json",
+    "sha256": "unavailable"
+   },
+   "candidate_pool": {
+    "count": 1534,
+    "fingerprint": "78eb65a158a7c72f1eee2aa66f40ac373298e3edcab6cfbb4f6febe1454621d8"
+   },
+   "doorway_set_fingerprint": "a9897dd7988b3210ea4124a0ec768a14cc6be1f9c4a6cc85f2803fe2cadaa50c",
+   "required_winding_rank": 24,
+   "exact_convex_region_set_fingerprint": "f4ad10a24315d33cb7957cf5a1d1aa65557ab58fa5febcd7e84b4b60af1959c5",
+   "compact_map": {
+    "selected_line_count": 28,
+    "selected_candidate_ids": [
+     293,
+     364,
+     420,
+     492,
+     510,
+     595,
+     640,
+     714,
+     764,
+     781,
+     824,
+     844,
+     866,
+     979,
+     991,
+     1064,
+     1080,
+     1137,
+     1195,
+     1226,
+     1244,
+     1257,
+     1278,
+     1369,
+     1410,
+     1435,
+     1470,
+     1532
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/flat40-regression.json",
+    "certificate_sha256": "7b51e89299c7b95605b7c028cb716eba7af690d6d964748183b73dc1f32f3372",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 24,
+    "deletion_minimal": "unavailable"
+   },
+   "topologically_optimised_map": {
+    "selected_line_count": "unavailable (reference 28-line map is the compact reference)",
+    "selected_candidate_ids": "unavailable",
+    "certificate_path": "unavailable",
+    "certificate_sha256": "unavailable",
+    "verdicts": "unavailable",
+    "feasible": "unavailable",
+    "measured_winding_rank": "unavailable"
+   },
+   "topological_mean_depth": {
+    "initial": "unavailable",
+    "optimised": "unavailable",
+    "improvement_pct": "unavailable",
+    "internal_initial": "unavailable",
+    "internal_optimised": "unavailable"
+   },
+   "optimisation_status": "certified feasible reference (19<=N*<=28); topological depth not recorded as canonical reference",
+   "validator": {
+    "name": "certifier.evaluate",
+    "version": "canonical-f1f5-certifier-1.0.0"
+   },
+   "replay_verification": {
+    "path": "covered by canonical-axial-restoration-1/tests",
+    "sha256": "unavailable"
+   },
+   "figures_dir": "diagnostics/strict-generalisation/canonical-axial-restoration-1/figures",
+   "cardinality_status": "certified feasible; 19 <= N* <= 28"
+  },
+  "hill-40": {
+   "terrain": "hill-40",
+   "seed": 40,
+   "frozen_settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "exact_maximal_convex_region_count": 592,
+   "exact_maximal_region_dataset": {
+    "path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/work/hill40-cover/a30e073331c3b3d636d325e22ee1fec0b15858c0b67b5e90fc27629e011a44b2/cover.json",
+    "sha256": "651d6592fa2d1334df36683c047cce6132ecab6f7d436ed3d139fbdcbc848c57",
+    "proved_global": true
+   },
+   "maximality_certificate": {
+    "path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/hill40-maximality-certificate.json",
+    "sha256": "7364f77d65dfcc592c9064e2079ee5d60afbbfc40ab6a4c021e4c1717da6da0a"
+   },
+   "candidate_pool": {
+    "count": 1492,
+    "fingerprint": "e26158d0a2b65cd5e4d25a61f4c91da40726b2222dfc711de3d59422715b5039"
+   },
+   "doorway_set_fingerprint": "13db55a97d90bd368b86fd72ae01ae506b3d6f44cc944cc0d316e9d8fd16ef79",
+   "required_winding_rank": 17,
+   "exact_convex_region_set_fingerprint": "57c64a46280c49c78127ecdffe99472d481898eb849fb94b7674f0c6657f5ef6",
+   "compact_map": {
+    "selected_line_count": 32,
+    "selected_candidate_ids": [
+     5,
+     18,
+     55,
+     85,
+     96,
+     169,
+     188,
+     191,
+     206,
+     207,
+     234,
+     351,
+     376,
+     378,
+     408,
+     420,
+     435,
+     471,
+     543,
+     732,
+     777,
+     794,
+     828,
+     873,
+     898,
+     921,
+     946,
+     1141,
+     1288,
+     1308,
+     1364,
+     1419
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/hill40-selection-results.json",
+    "certificate_sha256": "85db1c16639766f898d48643582d1768f97fd34f5a885bfddb1c0614dc8178de",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 17,
+    "deletion_minimal": true
+   },
+   "topologically_optimised_map": {
+    "selected_line_count": 32,
+    "selected_candidate_ids": [
+     206,
+     207,
+     376,
+     420,
+     435,
+     471,
+     543,
+     564,
+     591,
+     615,
+     633,
+     732,
+     777,
+     828,
+     873,
+     921,
+     1028,
+     1039,
+     1049,
+     1072,
+     1075,
+     1195,
+     1263,
+     1288,
+     1342,
+     1362,
+     1382,
+     1400,
+     1417,
+     1439,
+     1486,
+     1490
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/hill40-topological-results.json",
+    "certificate_sha256": "aa7868fec6883801f02010e29f39b277f4091f5d9c13a57c53cd3dbfac66ea32",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 17
+   },
+   "topological_mean_depth": {
+    "initial": 1.2167676767676767,
+    "optimised": 1.1214141414141414,
+    "improvement_pct": 7.84,
+    "internal_initial": 2.810483870967742,
+    "internal_optimised": 2.5846774193548385
+   },
+   "optimisation_status": "best-found; deletion-minimal",
+   "validator": {
+    "name": "certifier.evaluate",
+    "version": "canonical-f1f5-certifier-1.0.0"
+   },
+   "replay_verification": {
+    "path": "covered by canonical-axial-restoration-1/tests",
+    "sha256": "unavailable"
+   },
+   "figures_dir": "diagnostics/strict-generalisation/canonical-axial-restoration-1/figures",
+   "cardinality_status": "best-found; deletion-minimal"
+  },
+  "ridge-40": {
+   "terrain": "ridge-40",
+   "seed": 40,
+   "frozen_settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "exact_maximal_convex_region_count": 569,
+   "exact_maximal_region_dataset": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/ridge-40/work/cover/b030d1ac8ac773e0eae5fda7bc99b111f4d63b743aa141aca31f77fa29c884c1/cover.json",
+    "sha256": "8e80c020c157ad883f4df77e1340baaad247258e0619cc3404ce4bdd35931654",
+    "coverage_percent": 100.0,
+    "unresolved": 0,
+    "nonmaximal": 0
+   },
+   "maximality_certificate": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/ridge-40/maximality-certificate.json",
+    "sha256": "69e27f9409e5bb441f839d0f4dc6a516d0003ea22075fe7e2a3cb3e633a14dbb"
+   },
+   "candidate_pool": {
+    "count": 1614,
+    "fingerprint": "c18cddfb1cd5387598aeea22456fec967ca4d266edc2a70d5b90c604b88fd050"
+   },
+   "doorway_set_fingerprint": "ea5a0567e884a5c6710c53b4cb1da4be63f6b3640abc49a008ba05cf97fce148",
+   "required_winding_rank": 12,
+   "exact_convex_region_set_fingerprint": "e2bee12944c0df52ce4214b8b07bf8cd9a6772cfcea3fa46257a5a9b8bdbb942",
+   "compact_map": {
+    "selected_line_count": 24,
+    "selected_candidate_ids": [
+     2,
+     22,
+     39,
+     50,
+     80,
+     125,
+     348,
+     427,
+     430,
+     441,
+     545,
+     584,
+     592,
+     594,
+     621,
+     678,
+     802,
+     825,
+     1003,
+     1157,
+     1231,
+     1276,
+     1400,
+     1417
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/ridge-40/selection-results.json",
+    "certificate_sha256": "64ad97ce12e85895f6e1d97c79c4a6c3d4f3f6b79b24113ed8be5b7d62e1dc46",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 12,
+    "deletion_minimal": true
+   },
+   "topologically_optimised_map": {
+    "selected_line_count": 24,
+    "selected_candidate_ids": [
+     22,
+     39,
+     422,
+     430,
+     441,
+     457,
+     545,
+     553,
+     557,
+     565,
+     584,
+     592,
+     594,
+     621,
+     672,
+     794,
+     802,
+     1201,
+     1231,
+     1276,
+     1300,
+     1308,
+     1400,
+     1417
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/ridge-40/topological-results.json",
+    "certificate_sha256": "bc816b8d677def24559556cc11264c16c02418d5cebec91365d33a46b7ae7e41",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 12
+   },
+   "topological_mean_depth": {
+    "initial": 1.15010101010101,
+    "optimised": 1.0428282828282829,
+    "improvement_pct": 9.33,
+    "internal_initial": 2.7355072463768115,
+    "internal_optimised": 2.6630434782608696
+   },
+   "optimisation_status": "best-found; deletion-minimal; locally exchange-minimal (bounded)",
+   "validator": {
+    "name": "certifier.evaluate",
+    "version": "canonical-f1f5-certifier-1.0.0"
+   },
+   "replay_verification": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/ridge-40/replay-verification.json",
+    "sha256": "3a271cb0b0f40d1dfa85c0c72c6632b4069c85d39385bec909e7e99b3af4e641"
+   },
+   "figures_dir": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/ridge-40/figures"
+  },
+  "shoulder-40": {
+   "terrain": "shoulder-40",
+   "seed": 40,
+   "frozen_settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "exact_maximal_convex_region_count": 587,
+   "exact_maximal_region_dataset": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/shoulder-40/work/cover/d8c7a92ac2256ef7b5496219971d23372684bbd2f8bd3a115d778dde2bcb1f77/cover.json",
+    "sha256": "5bc2633357a4bb0ffd10372440f93ad015d228fad303ae84f99d294a4fe0c7d4",
+    "coverage_percent": 100.0,
+    "unresolved": 0,
+    "nonmaximal": 0
+   },
+   "maximality_certificate": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/shoulder-40/maximality-certificate.json",
+    "sha256": "bfd6d284d32b53e93fd701825d93f8bd4c24c69fcd89aa3a776440f95f5a42b1"
+   },
+   "candidate_pool": {
+    "count": 1562,
+    "fingerprint": "0530eee260a5efe85d6fab1463318fcdaebbb548cc9390eca8bee8f574291832"
+   },
+   "doorway_set_fingerprint": "e7a12cf41164d0e19c2a49c3ef85c68f01c72bd5081b5f9cc5a47d8e6e494be0",
+   "required_winding_rank": 11,
+   "exact_convex_region_set_fingerprint": "a556603f49e34a21115b5d882b111e61289a2578f9388f90cea05a6141c5c617",
+   "compact_map": {
+    "selected_line_count": 26,
+    "selected_candidate_ids": [
+     4,
+     57,
+     77,
+     97,
+     107,
+     116,
+     130,
+     158,
+     386,
+     420,
+     521,
+     530,
+     590,
+     681,
+     691,
+     783,
+     790,
+     801,
+     971,
+     975,
+     989,
+     1034,
+     1101,
+     1321,
+     1424,
+     1554
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/shoulder-40/selection-results.json",
+    "certificate_sha256": "e3b4f62f45b5ed678962d58985db3f8b19e88e0f5165483e035d512595f752e3",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 11,
+    "deletion_minimal": true
+   },
+   "topologically_optimised_map": {
+    "selected_line_count": 26,
+    "selected_candidate_ids": [
+     4,
+     16,
+     57,
+     386,
+     419,
+     452,
+     486,
+     518,
+     536,
+     590,
+     681,
+     691,
+     767,
+     783,
+     801,
+     839,
+     844,
+     958,
+     971,
+     989,
+     1034,
+     1051,
+     1102,
+     1321,
+     1424,
+     1554
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/shoulder-40/topological-results.json",
+    "certificate_sha256": "a9000e622141d42e3a9d03c8e3c8e70eb576ff67d33d3d36f193bf2f6f580c7d",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 11
+   },
+   "topological_mean_depth": {
+    "initial": 1.2254545454545454,
+    "optimised": 0.9307070707070707,
+    "improvement_pct": 24.05,
+    "internal_initial": 2.9876923076923076,
+    "internal_optimised": 2.5415384615384617
+   },
+   "optimisation_status": "best-found; deletion-minimal; locally exchange-minimal (bounded)",
+   "validator": {
+    "name": "certifier.evaluate",
+    "version": "canonical-f1f5-certifier-1.0.0"
+   },
+   "replay_verification": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/shoulder-40/replay-verification.json",
+    "sha256": "17b72983f57d77e43c698c88227bbf17bdfac8554c815947e1e71aa7823b58a4"
+   },
+   "figures_dir": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/shoulder-40/figures"
+  },
+  "converging_valleys-40": {
+   "terrain": "converging_valleys-40",
+   "seed": 40,
+   "frozen_settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "exact_maximal_convex_region_count": 548,
+   "exact_maximal_region_dataset": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/converging_valleys-40/work/cover/83d55b451d6603c957eaad2d987f755989c4f2858ef93a1f59f787e48813c304/cover.json",
+    "sha256": "275410db2609487bf0a94d541a2ce7f1c789cd59abee50a67297f335b947fd9d",
+    "coverage_percent": 100.0,
+    "unresolved": 0,
+    "nonmaximal": 0
+   },
+   "maximality_certificate": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/converging_valleys-40/maximality-certificate.json",
+    "sha256": "f3f5731e7fd8996be3aec8ad33db3cb3c29a231795fdaab4f098c25f9ba06bbb"
+   },
+   "candidate_pool": {
+    "count": 1273,
+    "fingerprint": "e3e23dcd09aa3b505e111a2e1d65a779de784049cc4e2c85ab2bae89d6a6ef17"
+   },
+   "doorway_set_fingerprint": "fd075af222f59f366aad1d30c48a9b6a900a5bce9f0b9a4d0115dbfce3fc4fb9",
+   "required_winding_rank": 6,
+   "exact_convex_region_set_fingerprint": "e0d28e76a1737372178b1da78bf1fba1d9476a6ab47c985d44727465135c5cd4",
+   "compact_map": {
+    "selected_line_count": 18,
+    "selected_candidate_ids": [
+     7,
+     41,
+     75,
+     160,
+     162,
+     244,
+     322,
+     370,
+     393,
+     406,
+     418,
+     597,
+     707,
+     797,
+     945,
+     951,
+     1022,
+     1053
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/converging_valleys-40/selection-results.json",
+    "certificate_sha256": "6a29b5b0d053930d2058ac047f3b74ae7faa8fe8c8631892ffc3d189b146d227",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 6,
+    "deletion_minimal": true
+   },
+   "topologically_optimised_map": {
+    "selected_line_count": 18,
+    "selected_candidate_ids": [
+     41,
+     160,
+     322,
+     370,
+     381,
+     393,
+     418,
+     555,
+     597,
+     613,
+     707,
+     797,
+     848,
+     992,
+     1022,
+     1045,
+     1053,
+     1138
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/converging_valleys-40/topological-results.json",
+    "certificate_sha256": "281c1d68229ccf69632b1a77ecc9c47f5a59e914361588bcb217b46364c504bf",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 6
+   },
+   "topological_mean_depth": {
+    "initial": 0.9856565656565657,
+    "optimised": 0.804040404040404,
+    "improvement_pct": 18.43,
+    "internal_initial": 2.7320261437908497,
+    "internal_optimised": 2.5294117647058822
+   },
+   "optimisation_status": "best-found; deletion-minimal; locally exchange-minimal (bounded)",
+   "validator": {
+    "name": "certifier.evaluate",
+    "version": "canonical-f1f5-certifier-1.0.0"
+   },
+   "replay_verification": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/converging_valleys-40/replay-verification.json",
+    "sha256": "43dfb3a500347d118c2989f8391686d0c520876dedeaa5962118fdcf9a119c1f"
+   },
+   "figures_dir": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/converging_valleys-40/figures"
+  },
+  "twin_peaks-40": {
+   "terrain": "twin_peaks-40",
+   "seed": 40,
+   "frozen_settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "exact_maximal_convex_region_count": 559,
+   "exact_maximal_region_dataset": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/twin_peaks-40/work/cover/3da785655c57193e05a19da1a9cd8c2b61fc153bd022614c5228cf4c9dde975f/cover.json",
+    "sha256": "b248c84357fd7d398737324bf089d2a21fe9e4624a6f6ba64d2a1e78a37d91cf",
+    "coverage_percent": 100.0,
+    "unresolved": 0,
+    "nonmaximal": 0
+   },
+   "maximality_certificate": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/twin_peaks-40/maximality-certificate.json",
+    "sha256": "443d608a8fc0a643a623a06acbae81dbad1dfd265180a6ce6d9919527e715ab2"
+   },
+   "candidate_pool": {
+    "count": 1469,
+    "fingerprint": "ef815a7168249bc58120c477962cccc995b5534693616a9c6168a5840ceb485c"
+   },
+   "doorway_set_fingerprint": "0de6b8658c1a78b2f89cbb4c5bbbff4b0117eb140b7022ef00d3f450531dea81",
+   "required_winding_rank": 10,
+   "exact_convex_region_set_fingerprint": "ac5ff5ce568347c6987663cdd68b06c48bb55d7056c5954f5addd61c0805d52e",
+   "compact_map": {
+    "selected_line_count": 23,
+    "selected_candidate_ids": [
+     17,
+     93,
+     272,
+     298,
+     300,
+     446,
+     479,
+     506,
+     521,
+     536,
+     568,
+     874,
+     905,
+     970,
+     1007,
+     1089,
+     1122,
+     1168,
+     1179,
+     1240,
+     1361,
+     1424,
+     1466
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/twin_peaks-40/selection-results.json",
+    "certificate_sha256": "b2911d3fcfaaf6a4adf9ed63e49074420780bb119b6a9039ed8fea64ccca8c57",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 10,
+    "deletion_minimal": true
+   },
+   "topologically_optimised_map": {
+    "selected_line_count": 23,
+    "selected_candidate_ids": [
+     298,
+     446,
+     479,
+     507,
+     536,
+     568,
+     678,
+     680,
+     874,
+     959,
+     970,
+     1007,
+     1048,
+     1122,
+     1175,
+     1178,
+     1251,
+     1252,
+     1322,
+     1357,
+     1361,
+     1424,
+     1467
+    ],
+    "certificate_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/twin_peaks-40/topological-results.json",
+    "certificate_sha256": "0e0e8da0e0f55489696e9cbdddb2b7bec841323c99b567015ca562cc9b3f3e0c",
+    "verdicts": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true
+    },
+    "feasible": true,
+    "measured_winding_rank": 10
+   },
+   "topological_mean_depth": {
+    "initial": 0.9488888888888889,
+    "optimised": 0.7517171717171717,
+    "improvement_pct": 20.78,
+    "internal_initial": 2.505928853754941,
+    "internal_optimised": 2.150197628458498
+   },
+   "optimisation_status": "best-found; deletion-minimal; locally exchange-minimal (bounded)",
+   "validator": {
+    "name": "certifier.evaluate",
+    "version": "canonical-f1f5-certifier-1.0.0"
+   },
+   "replay_verification": {
+    "path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/twin_peaks-40/replay-verification.json",
+    "sha256": "3f88b87658d3f4744df1e15c2658ec62dd52ed22f7a43bff8fbc5bb5c5c693d3"
+   },
+   "figures_dir": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/twin_peaks-40/figures"
+  }
+ }
+}

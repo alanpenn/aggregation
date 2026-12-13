@@ -1,0 +1,203 @@
+{
+ "targets": {
+  "ridge-40": {
+   "terrain": "ridge-40",
+   "records_dir": "extended-terrain-1",
+   "record_ids": {
+    "analysis": "2c6505da8dce4ca5a92645590d3d95b6",
+    "candidates": "1aa46138e7f4410c899aab580d99395c",
+    "physical_screen": "e1d6599efe64417fbe08f4296045b198",
+    "selection": "795084486e714d519310309aac1a8e96",
+    "settlement": "0203c40950704b8eb7c03c31f7190171",
+    "topology": "1799dbd92b854b87b4a6c487e8b272af"
+   },
+   "journal_sha256": "0142a00f16d39290fd63f845cecb1c56c03f178e94fc3c70250f3832880b6b1b",
+   "configuration": {
+    "terrain_provider": "ridge",
+    "seed": 40,
+    "aggregation_strategy": "slope_preference_facewise_v1",
+    "grid_generator": "voronoi",
+    "canvas_size": 100.0,
+    "grid_params": {
+     "jitter_ratio": 1.0,
+     "num_points": 500
+    },
+    "terrain_params": {
+     "orientation": "y",
+     "peak_height": 1.0,
+     "width": 12.5
+    }
+   },
+   "settlement": {
+    "polygons_wkb_sha256": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "cells": 484,
+    "doors": 100
+   },
+   "topology": {
+    "required_circulation_rank": 12,
+    "occupied_blocks": 13,
+    "internal_blocks": 12,
+    "main_open_cells": 384
+   },
+   "candidates": {
+    "pool_size": 1614,
+    "pool_fingerprint": "c18cddfb1cd5387598aeea22456fec967ca4d266edc2a70d5b90c604b88fd050",
+    "dedup_coords": 1614,
+    "duplicates": 0,
+    "regions_wkb_count": 255,
+    "regions_model": "float_regions_wkb (approx, non-canonical)",
+    "all_clear": true
+   },
+   "existing_exact_cover": null
+  },
+  "shoulder-40": {
+   "terrain": "shoulder-40",
+   "records_dir": "extended-terrain-1",
+   "record_ids": {
+    "analysis": "2df3aedeec15465b8f37e52a3bc17a0f",
+    "candidates": "522c94fcb2f44bbaa2180f4133038799",
+    "physical_screen": "1bee9828d31d41ac8349a263c7cb4d3d",
+    "selection": "6a448d9d6fd64024b21e1042a16d4f0a",
+    "settlement": "01c2f27ed8d1460e9f8f6883cc718975",
+    "topology": "ba09dd3a60c742558d4d4f411ca31ea0"
+   },
+   "journal_sha256": "39dc77788916b64dc7c4942a5ea21e39eadfee511a424cb21816b437672b7540",
+   "configuration": {
+    "terrain_provider": "shoulder",
+    "seed": 40,
+    "aggregation_strategy": "slope_preference_facewise_v1",
+    "grid_generator": "voronoi",
+    "canvas_size": 100.0,
+    "grid_params": {
+     "jitter_ratio": 1.0,
+     "num_points": 500
+    },
+    "terrain_params": {
+     "asymmetry": 0.7,
+     "peak_height": 1.0
+    }
+   },
+   "settlement": {
+    "polygons_wkb_sha256": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "cells": 484,
+    "doors": 100
+   },
+   "topology": {
+    "required_circulation_rank": 11,
+    "occupied_blocks": 12,
+    "internal_blocks": 11,
+    "main_open_cells": 384
+   },
+   "candidates": {
+    "pool_size": 1562,
+    "pool_fingerprint": "0530eee260a5efe85d6fab1463318fcdaebbb548cc9390eca8bee8f574291832",
+    "dedup_coords": 1562,
+    "duplicates": 0,
+    "regions_wkb_count": 265,
+    "regions_model": "float_regions_wkb (approx, non-canonical)",
+    "all_clear": true
+   },
+   "existing_exact_cover": null
+  },
+  "converging_valleys-40": {
+   "terrain": "converging_valleys-40",
+   "records_dir": "facewise-1",
+   "record_ids": {
+    "analysis": "a7c42be5ee5f495a97c4eef64cf58894",
+    "candidates": "04e9036e27064c44b2de878ba3a5030e",
+    "physical_screen": "edbdae8fe2804e6fab60a8211b042041",
+    "selection": "54ea3ba7608f451e9f55303eb41df01f",
+    "settlement": "e6c501be88484e85a693fb65daca7208",
+    "topology": "a5e9aa51b3d74972ae9323b7c0b8c1d5"
+   },
+   "journal_sha256": "09e765572e342e4e119a03c8c43638f62fbb5f42572acac8306941835781b9b0",
+   "configuration": {
+    "terrain_provider": "converging_valleys",
+    "seed": 40,
+    "aggregation_strategy": "slope_preference_facewise_v1",
+    "grid_generator": "voronoi",
+    "canvas_size": 100.0,
+    "grid_params": {
+     "jitter_ratio": 1.0,
+     "num_points": 500
+    },
+    "terrain_params": {
+     "depth": 1.0,
+     "valley_width": 0.1
+    }
+   },
+   "settlement": {
+    "polygons_wkb_sha256": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "cells": 484,
+    "doors": 100
+   },
+   "topology": {
+    "required_circulation_rank": 6,
+    "occupied_blocks": 7,
+    "internal_blocks": 6,
+    "main_open_cells": 200
+   },
+   "candidates": {
+    "pool_size": 1273,
+    "pool_fingerprint": "e3e23dcd09aa3b505e111a2e1d65a779de784049cc4e2c85ab2bae89d6a6ef17",
+    "dedup_coords": 1273,
+    "duplicates": 0,
+    "regions_wkb_count": 205,
+    "regions_model": "float_regions_wkb (approx, non-canonical)",
+    "all_clear": true
+   },
+   "existing_exact_cover": null
+  },
+  "twin_peaks-40": {
+   "terrain": "twin_peaks-40",
+   "records_dir": "extended-terrain-1",
+   "record_ids": {
+    "analysis": "a6f767bb095845589b56b6a7e1bc5970",
+    "candidates": "78a1282bc2ae471d977ed81b9a1940c6",
+    "physical_screen": "500a03ad9a5a40b2955913ef02782de1",
+    "selection": "262efb778b4844ea9f9901df435d1614",
+    "settlement": "5acc025a273648cf9dfa08aa867763d0",
+    "topology": "453126d50ae14554982d3dc2662a92c9"
+   },
+   "journal_sha256": "a07c7a79649a3454b41b0061ca4797116826bf3d05262fe074d5920f36743533",
+   "configuration": {
+    "terrain_provider": "twin_peaks",
+    "seed": 40,
+    "aggregation_strategy": "slope_preference_facewise_v1",
+    "grid_generator": "voronoi",
+    "canvas_size": 100.0,
+    "grid_params": {
+     "jitter_ratio": 1.0,
+     "num_points": 500
+    },
+    "terrain_params": {
+     "peak_height": 1.0,
+     "peak_separation": 40.0,
+     "saddle_height": 0.5
+    }
+   },
+   "settlement": {
+    "polygons_wkb_sha256": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "cells": 484,
+    "doors": 100
+   },
+   "topology": {
+    "required_circulation_rank": 10,
+    "occupied_blocks": 11,
+    "internal_blocks": 10,
+    "main_open_cells": 371
+   },
+   "candidates": {
+    "pool_size": 1469,
+    "pool_fingerprint": "ef815a7168249bc58120c477962cccc995b5534693616a9c6168a5840ceb485c",
+    "dedup_coords": 1469,
+    "duplicates": 0,
+    "regions_wkb_count": 258,
+    "regions_model": "float_regions_wkb (approx, non-canonical)",
+    "all_clear": true
+   },
+   "existing_exact_cover": null
+  }
+ },
+ "reference": {}
+}

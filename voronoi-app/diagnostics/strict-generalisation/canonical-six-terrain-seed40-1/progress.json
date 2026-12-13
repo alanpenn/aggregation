@@ -1,0 +1,43 @@
+{
+ "experiment": "canonical-six-terrain-seed40-1",
+ "terrains": {
+  "ridge-40": {
+   "completed_stages": [
+    "cover",
+    "maximality_verified",
+    "selection",
+    "topology",
+    "replay"
+   ]
+  },
+  "shoulder-40": {
+   "completed_stages": [
+    "cover",
+    "maximality_verified",
+    "selection",
+    "topology",
+    "replay"
+   ]
+  },
+  "converging_valleys-40": {
+   "completed_stages": [
+    "cover",
+    "maximality_verified",
+    "selection",
+    "topology",
+    "replay"
+   ]
+  },
+  "twin_peaks-40": {
+   "completed_stages": [
+    "cover",
+    "maximality_verified",
+    "selection",
+    "topology",
+    "replay"
+   ]
+  }
+ },
+ "status": "complete",
+ "no_commit_or_push": true
+}
