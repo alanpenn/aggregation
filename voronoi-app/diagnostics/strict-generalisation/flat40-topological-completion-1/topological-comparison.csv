@@ -1,0 +1,11 @@
+measure,historical_28,optimised_28
+line_count,28,28
+F1_F5,pass,pass
+winding_rank,24,24
+doorway_mean_depth,1.069697,1.023636
+internal_axial_mean_depth,2.298942,2.296296
+mean_axial_degree,5.142857,5.142857
+diameter,5,5
+max_doorway_pair_depth,4,4
+zero_depth_proportion,0.29697,0.313939
+improvement_pct_doorway,,4.306

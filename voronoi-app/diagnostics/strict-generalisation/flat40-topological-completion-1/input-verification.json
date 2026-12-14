@@ -1,0 +1,52 @@
+{
+ "flat40_region_dataset": {
+  "path": "research/flat40/maximal-regions.json",
+  "sha256": "b0eb7f7aa5b28d1a3a4187624494650bed3c27059b5375b5598e780392c710ad",
+  "manifest_sha256": "b0eb7f7aa5b28d1a3a4187624494650bed3c27059b5375b5598e780392c710ad",
+  "match": true
+ },
+ "candidate_pool": {
+  "fingerprint_manifest": "78eb65a158a7c72f1eee2aa66f40ac373298e3edcab6cfbb4f6febe1454621d8",
+  "count": 1534
+ },
+ "settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+ "doorway_set_fingerprint": "a9897dd7988b3210ea4124a0ec768a14cc6be1f9c4a6cc85f2803fe2cadaa50c",
+ "frozen_28line_map": {
+  "ids": [
+   293,
+   364,
+   420,
+   492,
+   510,
+   595,
+   640,
+   714,
+   764,
+   781,
+   824,
+   844,
+   866,
+   979,
+   991,
+   1064,
+   1080,
+   1137,
+   1195,
+   1226,
+   1244,
+   1257,
+   1278,
+   1369,
+   1410,
+   1435,
+   1470,
+   1532
+  ],
+  "certificate_sha256": "7b51e89299c7b95605b7c028cb716eba7af690d6d964748183b73dc1f32f3372",
+  "manifest_compact_sha256": "7b51e89299c7b95605b7c028cb716eba7af690d6d964748183b73dc1f32f3372"
+ },
+ "required_winding_rank": 24,
+ "regions_count": 596,
+ "candidates_count": 1534,
+ "all_hashes_verified": true
+}

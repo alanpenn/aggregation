@@ -1,0 +1,20 @@
+{
+ "pytest": {
+  "command": ".venv/bin/python -m pytest diagnostics/strict-generalisation/flat40-topological-completion-1/tests -q",
+  "passed": 6,
+  "total": 6
+ },
+ "checks": {
+  "historical_28_reproduced_and_recertified": true,
+  "initial_md_over_4950_pairs": true,
+  "same_cardinality_optimisation_done": true,
+  "final_28_lines": true,
+  "every_accepted_exchange_F1_F5": true,
+  "final_replays_and_recertifies": true,
+  "other_29_cases_unchanged": true,
+  "frozen_seed40_refs_byte_identical": true,
+  "derived_30case_dataset_produced": true,
+  "no_angular_criterion": true,
+  "no_commit_push": true
+ }
+}

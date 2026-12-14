@@ -1,0 +1,374 @@
+{
+  "manifest": "flat40-topological-completion-reference",
+  "version": "1.0.0",
+  "created": "2026-12-14",
+  "repository": {
+    "url": "https://github.com/alanpenn/aggregation",
+    "branch": "shortest-path-tangent-backbone",
+    "frozen_baseline_commit": "30cb6c4e9546566005505502f6e9b53ab374ca1f",
+    "parent_commit": "30cb6c4e9546566005505502f6e9b53ab374ca1f"
+  },
+  "distinction": {
+    "historical_canonical_map": "The frozen original 28-line selection (REF28) recorded in canonical-six-terrain-seed40-1 and certified by canonical-axial-restoration-1/flat40-regression.json. Unchanged by this experiment.",
+    "supplementary_topologically_optimised_map": "A NEW 28-line selection minimising fixed-doorway mean depth under bounded same-cardinality one-for-one exchanges (plus a bounded two-for-two pass that accepted none). It supplements, but does not replace, the historical reference. It is best-found, not globally optimal."
+  },
+  "historical_reference": {
+    "role": "historical canonical map (frozen)",
+    "selected_candidate_ids": [
+      293,
+      364,
+      420,
+      492,
+      510,
+      595,
+      640,
+      714,
+      764,
+      781,
+      824,
+      844,
+      866,
+      979,
+      991,
+      1064,
+      1080,
+      1137,
+      1195,
+      1226,
+      1244,
+      1257,
+      1278,
+      1369,
+      1410,
+      1435,
+      1470,
+      1532
+    ],
+    "selected_line_count": 28,
+    "frozen_certificate_path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/flat40-regression.json",
+    "frozen_certificate_sha256": "7b51e89299c7b95605b7c028cb716eba7af690d6d964748183b73dc1f32f3372",
+    "frozen_manifest_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/canonical-seed40-reference-manifest.json",
+    "frozen_manifest_sha256": "97d8282db3774fdafd44078625b54c1ebc5fc7aae0264970c32f90c682bfc5c6",
+    "verdicts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "feasible": true,
+    "required_winding_rank": 24,
+    "measured_winding_rank": 24
+  },
+  "geometry_fingerprints": {
+    "settlement_geometry": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "candidate_pool": "78eb65a158a7c72f1eee2aa66f40ac373298e3edcab6cfbb4f6febe1454621d8",
+    "exact_convex_region_set": "f4ad10a24315d33cb7957cf5a1d1aa65557ab58fa5febcd7e84b4b60af1959c5",
+    "doorway_set": "a9897dd7988b3210ea4124a0ec768a14cc6be1f9c4a6cc85f2803fe2cadaa50c"
+  },
+  "exact_regions": {
+    "path": "research/flat40/maximal-regions.json",
+    "sha256": "b0eb7f7aa5b28d1a3a4187624494650bed3c27059b5375b5598e780392c710ad",
+    "count": 596,
+    "proved_global": true
+  },
+  "candidate_pool_count": 1534,
+  "doorways_total": 100,
+  "doorway_pairs_unordered": 4950,
+  "supplementary_optimised_map": {
+    "role": "supplementary topologically optimised map (new)",
+    "selected_candidate_ids": [
+      293,
+      491,
+      510,
+      514,
+      595,
+      640,
+      714,
+      720,
+      781,
+      824,
+      844,
+      864,
+      979,
+      1012,
+      1064,
+      1137,
+      1147,
+      1195,
+      1226,
+      1244,
+      1256,
+      1278,
+      1405,
+      1436,
+      1453,
+      1470,
+      1504,
+      1532
+    ],
+    "selected_line_count": 28,
+    "lines_out": [
+      364,
+      420,
+      492,
+      764,
+      866,
+      991,
+      1080,
+      1257,
+      1369,
+      1410,
+      1435
+    ],
+    "lines_in": [
+      491,
+      514,
+      720,
+      864,
+      1012,
+      1147,
+      1256,
+      1405,
+      1436,
+      1453,
+      1504
+    ],
+    "distinct_identities_changed": 11,
+    "exchanges_accepted": 12,
+    "certificate_file": "optimised-certificate.json",
+    "full_certificate": {
+      "validator_version": "canonical-f1f5-certifier-1.0.0",
+      "n_selected": 28,
+      "doorways_total": 100,
+      "doorways_served": 100,
+      "regions_total": 596,
+      "regions_covered": 596,
+      "uncovered_regions": [],
+      "unserved_doorways": [],
+      "segment_components": 1,
+      "required_winding_rank": 24,
+      "measured_winding_rank": 24,
+      "lines_crossing_occupied": [],
+      "clearance_offenders": [],
+      "verdicts": {
+        "F1": true,
+        "F2": true,
+        "F3": true,
+        "F4": true,
+        "F5": true
+      },
+      "feasible": true
+    },
+    "topology": {
+      "md_doorway": 1.0236363636363637,
+      "md_internal": 2.2962962962962963,
+      "md_doorway_max": 4,
+      "md_doorway_median": 1,
+      "md_doorway_unreachable": 0,
+      "mean_axial_degree": 5.142857142857143,
+      "graph_diameter": 5,
+      "zero_depth_pairs": 1554,
+      "zero_depth_proportion": 0.31393939393939396,
+      "doorway_pair_distribution": {
+        "0": 1554,
+        "1": 1908,
+        "2": 1306,
+        "3": 181,
+        "4": 1
+      }
+    }
+  },
+  "topological_statistics": {
+    "before": {
+      "md_doorway": 1.0696969696969696,
+      "md_internal": 2.298941798941799,
+      "md_doorway_max": 4,
+      "mean_axial_degree": 5.142857142857143,
+      "graph_diameter": 5,
+      "zero_depth_pairs": 1470,
+      "zero_depth_proportion": 0.296969696969697,
+      "doorway_pair_distribution": {
+        "0": 1470,
+        "1": 1876,
+        "2": 1395,
+        "3": 207,
+        "4": 2
+      }
+    },
+    "after": {
+      "md_doorway": 1.0236363636363637,
+      "md_internal": 2.2962962962962963,
+      "md_doorway_max": 4,
+      "mean_axial_degree": 5.142857142857143,
+      "graph_diameter": 5,
+      "zero_depth_pairs": 1554,
+      "zero_depth_proportion": 0.31393939393939396,
+      "doorway_pair_distribution": {
+        "0": 1554,
+        "1": 1908,
+        "2": 1306,
+        "3": 181,
+        "4": 1
+      }
+    },
+    "improvement_pct_recomputed": 4.305949,
+    "improvement_formula": "100 * (md_before - md_after) / md_before using unrounded md values"
+  },
+  "attachment_convention": "door attaches at zero cost to any selected line with positive-interior incidence on an incident region (established cand_doors; 4950 unordered pairs)",
+  "search": {
+    "neighbourhoods": [
+      "bounded one-for-one same-cardinality exchanges",
+      "bounded two-for-two same-cardinality exchanges"
+    ],
+    "one_for_one_budget": 80000,
+    "two_for_two_budget": 80000,
+    "two_for_two_accepted": 0,
+    "source_procedure": "flat40-topological-completion-1/scripts/run_completion.py using frozen seed-40 terrain_run.stage_b (verbatim)",
+    "status": "best-found; locally stationary under the tested one-for-one and bounded two-for-two neighbourhoods; NOT globally optimal"
+  },
+  "exchange_history": [
+    {
+      "step": 1,
+      "kind": "one_for_one",
+      "out": 364,
+      "in": 1504,
+      "md_doorway_after": 1.069495
+    },
+    {
+      "step": 2,
+      "kind": "one_for_one",
+      "out": 492,
+      "in": 491,
+      "md_doorway_after": 1.066667
+    },
+    {
+      "step": 3,
+      "kind": "one_for_one",
+      "out": 764,
+      "in": 720,
+      "md_doorway_after": 1.065859
+    },
+    {
+      "step": 4,
+      "kind": "one_for_one",
+      "out": 866,
+      "in": 864,
+      "md_doorway_after": 1.061616
+    },
+    {
+      "step": 5,
+      "kind": "one_for_one",
+      "out": 991,
+      "in": 1012,
+      "md_doorway_after": 1.061212
+    },
+    {
+      "step": 6,
+      "kind": "one_for_one",
+      "out": 1080,
+      "in": 1147,
+      "md_doorway_after": 1.054747
+    },
+    {
+      "step": 7,
+      "kind": "one_for_one",
+      "out": 1257,
+      "in": 1221,
+      "md_doorway_after": 1.051515
+    },
+    {
+      "step": 8,
+      "kind": "one_for_one",
+      "out": 1369,
+      "in": 1405,
+      "md_doorway_after": 1.043838
+    },
+    {
+      "step": 9,
+      "kind": "one_for_one",
+      "out": 1410,
+      "in": 1453,
+      "md_doorway_after": 1.04303
+    },
+    {
+      "step": 10,
+      "kind": "one_for_one",
+      "out": 1435,
+      "in": 1436,
+      "md_doorway_after": 1.042828
+    },
+    {
+      "step": 11,
+      "kind": "one_for_one",
+      "out": 420,
+      "in": 514,
+      "md_doorway_after": 1.028485
+    },
+    {
+      "step": 12,
+      "kind": "one_for_one",
+      "out": 1221,
+      "in": 1256,
+      "md_doorway_after": 1.023636
+    }
+  ],
+  "versions": {
+    "optimiser": "frozen seed-40 terrain_run.stage_b (one-for-one, budget 80000) + bounded two-for-two pass (budget 80000); identical protocol to the other canonical cases; no separate version identifier",
+    "evaluator_topological": "canonical-axial-restoration-1/scripts/topological_eval.py (fixed-doorway over 4950 unordered pairs); same module as canonical-multiseed-30-1",
+    "evaluator_certifier": "certifier.evaluate canonical-f1f5-certifier-1.0.0",
+    "python": "3.12"
+  },
+  "replay": {
+    "verdict": "PASS",
+    "replay_ok": true,
+    "checks": {
+      "exactly_28_lines": true,
+      "F1_F5": {
+        "F1": true,
+        "F2": true,
+        "F3": true,
+        "F4": true,
+        "F5": true
+      },
+      "winding_rank": "24/24",
+      "fingerprints_match": true,
+      "mean_depth_reproduced": true
+    }
+  },
+  "files_sha256": {
+    "README.md": "010b706f991cdbf82e0cd87febcaf4c33692be907c4f56561493cb61f21120bd",
+    "method.md": "78a1f3d2575a1ad3cacfa7eb875283809a6809ec45045ebcffb50097ead6aba8",
+    "report.md": "d5d8bad4d9fe34eff2f85f07f2e4d1010aa6308d95651e4a14fab0f009cb9912",
+    "DATASET-README.md": "c28ae355605084a8bbf9120e115f5ff85ad8f6580d9a259e8b567f23eec4f155",
+    "baseline-topology.json": "af2ad2324ac19861a72979955a5c6fb7e08aa31f037c3b9c1a49775283c97c2d",
+    "optimised-selection.json": "18a923748d69e51298b28eaacb36819b279156e078dfe8c1ba9c7150b43faae4",
+    "optimised-certificate.json": "9bc659d0c9a4cfe12cd345155f20c6dc00ec0d46ded77568cc30c1faaf3bf546",
+    "exchange-history.csv": "bddbe1c4c0d42389fe8376597d2235351ab817fe17d16482ba8b2023c1c2c2e4",
+    "topological-comparison.csv": "1c3fafbedbed5917ac671c798284192c13a83f4a00e0e7ec0ebc0563b59ae07d",
+    "improvement.json": "dc7cf64456943b4a3e68b05560a82c1d1ddcc6761fcaeb24ed92343686418047",
+    "canonical-30-completed-topology.csv": "a1827cbc196317826ceff714541d1bbb18f3cb9c15d9cf28e19e4181e5891f42",
+    "canonical-30-completed-topology-manifest.json": "8f483492317789675f6fc039445e190bbd3f176c922e856063321fda074833ca",
+    "flat40-completion-provenance.json": "bb1d87ef804d88bfed893023770b18d9ecd989835076323a1bc1b790189044ff",
+    "input-verification.json": "d589827fa5348739f961fe946b68975c1c0a1904db765d27e4a66751ce64824c",
+    "regression-results.json": "55b249d1623e2cc7a9c10d1dc11db27b42eeacf15c8321a0f9e58dddf87eb13f",
+    "run.log": "fe476dafd02e6e19924887500221d64802c6e9120c407ec70d07716f0d55a0de",
+    "scripts/run_completion.py": "c8159a67245f54ed7523f4b45664f59f1020c2204ebac636f5e546639c33655b",
+    "scripts/build_dataset.py": "7c0ca096ed2bf9613678273eebaa4995c4af088026be71e18fd8540fde192403",
+    "scripts/make_figures.py": "f51b811ee5c7807d7c7e59775cf6fe9dbf9ee18dc2844ab1b653e1138f70b2ab",
+    "tests/test_flat40_completion.py": "d1bab5ad984b13002d9fb27c54d4614f29e7ceac141fcbf22e128f60eb91f2fd",
+    "figures/01_historical_28_line_map.png": "1951ed94918245e4cbfaa3fe39320d4c2509e716119baf213004580bfe53e548",
+    "figures/02_optimised_28_line_map.png": "5109ae2a326ef22fdbe86d8550012bd8bec37c05b35c384ecabdd8a07eb1dd5f",
+    "figures/03_replaced_lines_overlay.png": "067cfeb0e7e05fde264d55dc9600e361fc11375a53dce3034997c07f53f0d14e",
+    "figures/04_doorway_depth_distribution.png": "731aaa1fd2e83755578e92bec64a320f67e8c1f14d013816695632e6f7449bd0",
+    "figures/05_improvement_by_exchange.png": "d757219cf9465031999ff9f9e7a2f5b88d53657e2b2998dbb89934fcec763896",
+    "figures/06_conventional_vs_doorway_md.png": "144a14ea89a5330ede763d79c4ae821473c4edc40d018cc19d04f6bc438ec486"
+  },
+  "cardinality": {
+    "compact_lines": 28,
+    "optimised_lines": 28,
+    "historical_bound": "19 <= N* <= 28",
+    "note": "This experiment performed NO cardinality reduction; N* global minimality remains unproven."
+  },
+  "files_sha256_note": "self-referential manifest (flat40-topological-completion-reference.json) is excluded; every other committed file is listed"
+}

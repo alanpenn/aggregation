@@ -1,0 +1,117 @@
+{
+  "manifest": "canonical-30-completed-topology-manifest",
+  "dataset_designation": "Canonical 30-case completed-topology analytical dataset, version 1",
+  "version": "1.0.0",
+  "created": "2026-12-14",
+  "preferred_dataset": "canonical-30-completed-topology.csv",
+  "naming_note": "This is a DERIVED analytical dataset constructed after the original experiment. It is deliberately NOT called a 'canonical master'. The original unmodified dataset is canonical-multiseed-30-1/master-results.csv.",
+
+  "original_dataset": {
+    "path": "diagnostics/strict-generalisation/canonical-multiseed-30-1/master-results.csv",
+    "sha256": "8a1d57c7738fdc2ecd61ad9ec1ce6e987436c831bf9a84fe008639f1025998c2",
+    "n_records": 30,
+    "role": "frozen original; NOT replaced"
+  },
+  "completed_dataset": {
+    "path": "diagnostics/strict-generalisation/flat40-topological-completion-1/canonical-30-completed-topology.csv",
+    "sha256": "a1827cbc196317826ceff714541d1bbb18f3cb9c15d9cf28e19e4181e5891f42",
+    "n_records": 30,
+    "role": "preferred derived dataset for subsequent topological analysis"
+  },
+  "flat40_supplemental_reference": {
+    "manifest": "diagnostics/strict-generalisation/flat40-topological-completion-1/flat40-topological-completion-reference.json",
+    "experiment_dir": "diagnostics/strict-generalisation/flat40-topological-completion-1/"
+  },
+  "frozen_seed40_reference": {
+    "manifest": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/canonical-seed40-reference-manifest.json",
+    "manifest_sha256": "97d8282db3774fdafd44078625b54c1ebc5fc7aae0264970c32f90c682bfc5c6",
+    "synthesis_sha256": "97d8282db3774fdafd44078625b54c1ebc5fc7aae0264970c32f90c682bfc5c6"
+  },
+
+  "source_archives_and_dependencies": [
+    {
+      "description": "Flat 40 exact maximal convex regions (596)",
+      "repo_path": "research/flat40/maximal-regions.json",
+      "sha256": "b0eb7f7aa5b28d1a3a4187624494650bed3c27059b5375b5598e780392c710ad"
+    },
+    {
+      "description": "Frozen Flat 40 28-line certificate",
+      "repo_path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/flat40-regression.json",
+      "sha256": "7b51e89299c7b95605b7c028cb716eba7af690d6d964748183b73dc1f32f3372"
+    },
+    {
+      "description": "Original 30-case dataset",
+      "repo_path": "diagnostics/strict-generalisation/canonical-multiseed-30-1/master-results.csv",
+      "sha256": "8a1d57c7738fdc2ecd61ad9ec1ce6e987436c831bf9a84fe008639f1025998c2"
+    }
+  ],
+
+  "fields": {
+    "original_fields": ["terrain", "seed", "exact_regions", "candidates", "required_rank", "compact_lines", "lines_per_region", "rank_over_lines", "md_before", "md_after", "improvement_pct", "feasible", "source"],
+    "field_added": ["topology_status"],
+    "fields_updated_for_flat40": {
+      "md_before": {"from": "", "to": "1.069697"},
+      "md_after": {"from": "", "to": "1.023636"},
+      "improvement_pct": {"from": "", "to": "4.306"}
+    },
+    "records_with_updated_fields": ["flat-40"],
+    "other_29_records": "byte-identical to the original dataset across all original fields"
+  },
+
+  "software_versions": {
+    "optimiser": "frozen seed-40 terrain_run.stage_b (one-for-one budget 80000) + bounded two-for-two (budget 80000); no separate version (same protocol as other canonical cases)",
+    "topological_evaluator": "topological_eval (fixed-doorway over 4950 unordered pairs)",
+    "certifier": "certifier.evaluate canonical-f1f5-certifier-1.0.0",
+    "python": "3.12"
+  },
+  "derivation": {
+    "date": "2026-12-14",
+    "code_commit": "30cb6c4e9546566005505502f6e9b53ab374ca1f (base; preservation commit follows on shortest-path-tangent-backbone)",
+    "procedure": "flat40-topological-completion-1/scripts/build_dataset.py copies master-results.csv and fills ONLY the flat-40 topology fields"
+  },
+
+  "schema": {
+    "terrain": "string",
+    "seed": "integer",
+    "exact_regions": "integer",
+    "candidates": "integer",
+    "required_rank": "integer",
+    "compact_lines": "integer",
+    "lines_per_region": "float",
+    "rank_over_lines": "float",
+    "md_before": "float|empty",
+    "md_after": "float|empty",
+    "improvement_pct": "float|empty",
+    "feasible": "boolean",
+    "source": "string",
+    "topology_status": "string|null (only flat-40 carries 'post-hoc-completed (...)' in the CSV)"
+  },
+
+  "coverage": {
+    "all_compact_line_counts_valid": true,
+    "all_f1_f5_feasible": true,
+    "all_initial_doorway_mean_depth_present": true,
+    "all_optimised_doorway_mean_depth_present": true,
+    "improvement_defined_count": 25,
+    "improvement_undefined_count": 5,
+    "improvement_undefined_note": "The other five seed-40 cases (converging_valleys, hill, ridge, shoulder, twin_peaks) have md_before == md_after (compact and topologically optimised selections coincide), so improvement_pct is 0/0 and left empty. This is a pre-existing property of the original dataset, not a defect introduced by completion.",
+    "duplicate_terrain_seed_keys": 0,
+    "missing_values": "none in md_before/md_after; improvement_pct empty only for the 5 coincident seed-40 cases"
+  },
+
+  "verification": {
+    "original_vs_completed_diff_limited_to_flat40": true,
+    "records_changed_among_shared_fields": ["flat-40"],
+    "other_29_unchanged": true,
+    "recomputed_statistics": {
+      "n_cases": 30,
+      "md_after_mean": 1.0304214202633912,
+      "md_after_min": 0.4682098765432099,
+      "md_after_max": 2.053737373737374,
+      "improvement_pct_mean_defined_25": 14.67304,
+      "improvement_pct_min": 2.38,
+      "improvement_pct_max": 41.1
+    },
+    "reported_values_match": true
+  }
+}

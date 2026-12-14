@@ -1,0 +1,43 @@
+{
+ "dataset": "canonical-30-completed-topology",
+ "version": "1.0.0",
+ "created": "2026-12-14",
+ "derived_from": "diagnostics/strict-generalisation/canonical-multiseed-30-1/master-results.csv (frozen, unchanged)",
+ "frozen_seed40_manifest": "canonical-six-terrain-seed40-2026-12-12/canonical-six-terrain-seed40-1/canonical-seed40-reference-manifest.json (unchanged)",
+ "change": "Flat 40 topological mean depths and improvement filled from flat40-topological-completion-1 (post hoc completion). All other 29 cases byte-identical.",
+ "flat40": {
+  "md_before": 1.069697,
+  "md_after": 1.023636,
+  "improvement_pct": 4.306,
+  "compact_lines": 28,
+  "optimised_lines": 28,
+  "selector": "frozen seed-40 Stage-B one-for-one (+ bounded two-for-two; none accepted), same protocol/budget (80000) as other canonical cases",
+  "evaluator": "topological_eval (fixed-doorway over 4,950 pairs) + certifier.evaluate F1-F5",
+  "evaluator_version": "same module as canonical-multiseed-30-1 (no separate version)",
+  "disclosure": "Flat 40 uses the SAME selector and topological evaluator version as the other canonical cases; depths were simply absent from the frozen seed-40 reference and are completed here."
+ },
+ "other_29_unchanged": true,
+ "other_29_check": [],
+ "statistics": {
+  "n_cases": 30,
+  "md_after": {
+   "mean": 1.0304214202633912,
+   "min": 0.4682098765432099,
+   "max": 2.053737373737374,
+   "n": 30
+  },
+  "md_before": {
+   "mean": 1.2222206973618834,
+   "min": 0.47962962962962963,
+   "max": 2.311717171717172,
+   "n": 30
+  },
+  "improvement_pct": {
+   "mean": 14.67304,
+   "min": 2.38,
+   "max": 41.1,
+   "n": 25
+  }
+ },
+ "note": "Do not treat flat-40 as a different selector/evaluator; it is the same protocol. Frozen seed-40 certificate and manifest are untouched."
+}
