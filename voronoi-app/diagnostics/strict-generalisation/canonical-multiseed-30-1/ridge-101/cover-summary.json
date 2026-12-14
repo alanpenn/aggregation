@@ -1,0 +1,14 @@
+{
+ "terrain": "ridge",
+ "seed": 101,
+ "key": "d73bc268d783ebb41b2aae98db5872f99a94b8bdc113131bce3de10b54be24f0",
+ "enumeration_complete": true,
+ "regions": 539,
+ "coverage": 100.0,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "maximum_overlap": 43,
+ "rejected_transitions": 1921201,
+ "ready": true,
+ "provenance": "regenerated-from-frozen-config"
+}

@@ -1,0 +1,15 @@
+{
+ "check": "frozen generator determinism vs archived seed-42 records",
+ "frozen_commit": "30cb6c4e9546566005505502f6e9b53ab374ca1f",
+ "head_at_start": "30cb6c4e9546566005505502f6e9b53ab374ca1f",
+ "tree_identical_to_frozen_commit": true,
+ "method": "regenerate settlement/topology/exact-candidate-pool from frozen configuration; compare to archived seed-42 records byte-for-byte",
+ "results": {
+   "flat-42": {"settlement_identical": true, "topology_identical": true, "candidate_pool_fingerprint_identical": true, "pool_fp": "0d17d2a6a301"},
+   "ridge-42": {"settlement_identical": true, "topology_identical": true, "candidate_pool_fingerprint_identical": true, "pool_fp": "2f22932311c3"},
+   "converging_valleys-42": {"settlement_identical": true, "topology_identical": true, "candidate_pool_fingerprint_identical": true, "pool_fp": "cf78c757ecf3"}
+ },
+ "conclusion": "Frozen pipeline reproduces archived inputs byte-identically from the seed-parameterised configuration. Seeds 7/101/202 (absent from the archive) can therefore be generated reproducibly with the frozen algorithm; seed 42 uses archived records where present.",
+ "archive_seeds_available": [40,41,42,43,44,45],
+ "target_seeds": [7,42,101,202]
+}

@@ -1,0 +1,14 @@
+{
+ "terrain": "shoulder",
+ "seed": 7,
+ "key": "5523cda1ae5f136059d8f032c2a552e02df312e09f7c5b90e5d27fb0613f3682",
+ "enumeration_complete": true,
+ "regions": 523,
+ "coverage": 100.0,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "maximum_overlap": 47,
+ "rejected_transitions": 1518853,
+ "ready": true,
+ "provenance": "regenerated-from-frozen-config"
+}

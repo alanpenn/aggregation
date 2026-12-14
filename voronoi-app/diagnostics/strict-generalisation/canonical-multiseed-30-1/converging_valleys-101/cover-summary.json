@@ -1,0 +1,14 @@
+{
+ "terrain": "converging_valleys",
+ "seed": 101,
+ "key": "b2e317100951dad3373f975fc059649a89c9d7e4158ca2b9e8deea15246a0cf2",
+ "enumeration_complete": true,
+ "regions": 354,
+ "coverage": 100.0,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "maximum_overlap": 46,
+ "rejected_transitions": 1035882,
+ "ready": true,
+ "provenance": "regenerated-from-frozen-config"
+}

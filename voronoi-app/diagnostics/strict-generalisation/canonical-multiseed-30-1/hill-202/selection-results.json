@@ -1,0 +1,219 @@
+{
+ "terrain": "hill",
+ "seed": 202,
+ "stage": "A",
+ "inputs": {
+  "cover_key": "57f634448783eb968c43893802f4db0d235b455a702dc9cde637391af74308fc",
+  "provenance": {
+   "source": "regenerated-from-frozen-config",
+   "configuration": {
+    "aggregation_params": {
+     "building_slope_preference": 0.95,
+     "contour_preference": 0.95,
+     "max_dyads": 100,
+     "stagnation_limit": 1000
+    },
+    "aggregation_strategy": "slope_preference_facewise_v1",
+    "canvas_size": 100.0,
+    "grid_generator": "voronoi",
+    "grid_params": {
+     "jitter_ratio": 1.0,
+     "num_points": 500
+    },
+    "measure_params": {},
+    "metadata": {
+     "description": null,
+     "tags": [],
+     "timestamp": null,
+     "version": "1.0"
+    },
+    "representation": "cell_graph",
+    "seed": 202,
+    "space_syntax_measure": "mean_depth",
+    "terrain_params": {
+     "peak_height": 1.0
+    },
+    "terrain_provider": "hill",
+    "urban_form": {
+     "description": "Simple building-open-space dyad",
+     "elements": [
+      {
+       "description": "Single building unit",
+       "name": "building",
+       "parameters": {}
+      },
+      {
+       "description": "Public open space",
+       "name": "open_space",
+       "parameters": {}
+      }
+     ],
+     "metadata": {},
+     "name": "simple_dyad",
+     "version": "1.0"
+    },
+    "version": "1.0"
+   },
+   "persisted": "regenerated-inputs",
+   "terrain": "hill",
+   "seed": 202
+  }
+ },
+ "problem": {
+  "regions": 675,
+  "candidates": 1527,
+  "doors": 100,
+  "required_rank": 15,
+  "missing_regions": 0
+ },
+ "fps": {
+  "settlement_fp": "d813a37bbdd347bb71191438e08c14f6549e39a1814c89e6ff67d536aea6b692",
+  "candidate_fp": "ddb2d3b2604426b677cef1cb4aa66c0ae587d1ac8fd335140abb50e74cb045e5"
+ },
+ "selection": [
+  28,
+  54,
+  101,
+  141,
+  153,
+  162,
+  246,
+  287,
+  297,
+  309,
+  331,
+  399,
+  557,
+  641,
+  657,
+  746,
+  783,
+  795,
+  836,
+  844,
+  921,
+  985,
+  1042,
+  1146,
+  1249,
+  1307,
+  1311,
+  1335,
+  1348,
+  1463,
+  1465,
+  1514
+ ],
+ "cardinality": 32,
+ "search": {
+  "greedy_seed": 22,
+  "deletion_removed": 1,
+  "two_for_one_tested": 80000,
+  "two_for_one_accepted": 2,
+  "re_deletion_removed": 0,
+  "seconds": 43.4
+ },
+ "budgets": {
+  "two_for_one": 80000
+ },
+ "deletion_minimal": true,
+ "deletion_minimal_failures": [],
+ "certificate": {
+  "validator_version": "canonical-f1f5-certifier-1.0.0",
+  "selected_ids": [
+   28,
+   54,
+   101,
+   141,
+   153,
+   162,
+   246,
+   287,
+   297,
+   309,
+   331,
+   399,
+   557,
+   641,
+   657,
+   746,
+   783,
+   795,
+   836,
+   844,
+   921,
+   985,
+   1042,
+   1146,
+   1249,
+   1307,
+   1311,
+   1335,
+   1348,
+   1463,
+   1465,
+   1514
+  ],
+  "n_selected": 32,
+  "fingerprints": {
+   "settlement_geometry": "d813a37bbdd347bb71191438e08c14f6549e39a1814c89e6ff67d536aea6b692",
+   "candidate_pool": "ddb2d3b2604426b677cef1cb4aa66c0ae587d1ac8fd335140abb50e74cb045e5",
+   "exact_convex_region_set": "9e9be6ed3780298c4cbdf7bffee24a3904e383792ba5ac727fbf6d1236ab24fb",
+   "doorway_set": "0fe3a688cf84ece0000eb98153e4f32d579d34ccabaab23a6b4e47b4362fd6f1"
+  },
+  "doorways_total": 100,
+  "doorways_served": 100,
+  "regions_total": 675,
+  "regions_covered": 675,
+  "uncovered_regions": [],
+  "unserved_doorways": [],
+  "segment_components": 1,
+  "required_winding_rank": 15,
+  "measured_winding_rank": 15,
+  "lines_crossing_occupied": [],
+  "clearance_offenders": [],
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "feasible": true,
+  "settings": {
+   "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+   "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+   "connectivity_rule": "exact_axial._segment_graph connected",
+   "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+   "clearance": "LineClearance.permits_exact",
+   "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+   "line_order": "ascending"
+  }
+ },
+ "topology": {
+  "n_lines": 32,
+  "md_internal": 3.1995967741935485,
+  "md_doorway": 1.681010101010101,
+  "md_doorway_median": 2,
+  "md_doorway_max": 6,
+  "md_doorway_pairs": 4950,
+  "md_doorway_unreachable": 0,
+  "md_doorway_distribution": {
+   "0": 1237,
+   "1": 1033,
+   "2": 1303,
+   "3": 921,
+   "4": 370,
+   "5": 77,
+   "6": 9
+  },
+  "mean_axial_degree": 3.75,
+  "graph_diameter": 7,
+  "components": 1,
+  "unordered_pairs": 4950,
+  "zero_depth_pairs": 1237,
+  "zero_depth_proportion": 0.2498989898989899
+ },
+ "optimality": "best-found (deletion-minimal; bounded two-for-one). No global lower bound certified.",
+ "build_seconds": 63.6
+}

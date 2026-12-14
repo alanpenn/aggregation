@@ -1,0 +1,198 @@
+{
+ "terrain": "shoulder",
+ "seed": 7,
+ "stage": "A",
+ "inputs": {
+  "cover_key": "5523cda1ae5f136059d8f032c2a552e02df312e09f7c5b90e5d27fb0613f3682",
+  "provenance": {
+   "source": "regenerated-from-frozen-config",
+   "configuration": {
+    "aggregation_params": {
+     "building_slope_preference": 0.95,
+     "contour_preference": 0.95,
+     "max_dyads": 100,
+     "stagnation_limit": 1000
+    },
+    "aggregation_strategy": "slope_preference_facewise_v1",
+    "canvas_size": 100.0,
+    "grid_generator": "voronoi",
+    "grid_params": {
+     "jitter_ratio": 1.0,
+     "num_points": 500
+    },
+    "measure_params": {},
+    "metadata": {
+     "description": null,
+     "tags": [],
+     "timestamp": null,
+     "version": "1.0"
+    },
+    "representation": "cell_graph",
+    "seed": 7,
+    "space_syntax_measure": "mean_depth",
+    "terrain_params": {
+     "asymmetry": 0.7,
+     "peak_height": 1.0
+    },
+    "terrain_provider": "shoulder",
+    "urban_form": {
+     "description": "Simple building-open-space dyad",
+     "elements": [
+      {
+       "description": "Single building unit",
+       "name": "building",
+       "parameters": {}
+      },
+      {
+       "description": "Public open space",
+       "name": "open_space",
+       "parameters": {}
+      }
+     ],
+     "metadata": {},
+     "name": "simple_dyad",
+     "version": "1.0"
+    },
+    "version": "1.0"
+   },
+   "persisted": "regenerated-inputs",
+   "terrain": "shoulder",
+   "seed": 7
+  }
+ },
+ "problem": {
+  "regions": 523,
+  "candidates": 1467,
+  "doors": 100,
+  "required_rank": 4,
+  "missing_regions": 0
+ },
+ "fps": {
+  "settlement_fp": "e25d43c686139ce9eccc5459f469a24702b944ab41a14b9c2e6a8b9c4812a0f5",
+  "candidate_fp": "ce41b6b9fe6a1d3910174b6f25aeabff62aa509c01cb6fc85e881c1768ebc825"
+ },
+ "selection": [
+  0,
+  65,
+  97,
+  110,
+  181,
+  395,
+  545,
+  553,
+  605,
+  611,
+  673,
+  697,
+  733,
+  761,
+  1004,
+  1137,
+  1147,
+  1290,
+  1338,
+  1400,
+  1436
+ ],
+ "cardinality": 21,
+ "search": {
+  "greedy_seed": 16,
+  "deletion_removed": 0,
+  "two_for_one_tested": 80000,
+  "two_for_one_accepted": 0,
+  "re_deletion_removed": 0,
+  "seconds": 5.4
+ },
+ "budgets": {
+  "two_for_one": 80000
+ },
+ "deletion_minimal": true,
+ "deletion_minimal_failures": [],
+ "certificate": {
+  "validator_version": "canonical-f1f5-certifier-1.0.0",
+  "selected_ids": [
+   0,
+   65,
+   97,
+   110,
+   181,
+   395,
+   545,
+   553,
+   605,
+   611,
+   673,
+   697,
+   733,
+   761,
+   1004,
+   1137,
+   1147,
+   1290,
+   1338,
+   1400,
+   1436
+  ],
+  "n_selected": 21,
+  "fingerprints": {
+   "settlement_geometry": "e25d43c686139ce9eccc5459f469a24702b944ab41a14b9c2e6a8b9c4812a0f5",
+   "candidate_pool": "ce41b6b9fe6a1d3910174b6f25aeabff62aa509c01cb6fc85e881c1768ebc825",
+   "exact_convex_region_set": "223fc4c9df3b958137f5671f2ec83298438c7570dea1e2329f32ae0b0cd4c9ea",
+   "doorway_set": "ce0ac865f928f3294363622fdd06e953aaff85bbf60aa425c794156bdf868405"
+  },
+  "doorways_total": 100,
+  "doorways_served": 100,
+  "regions_total": 523,
+  "regions_covered": 523,
+  "uncovered_regions": [],
+  "unserved_doorways": [],
+  "segment_components": 1,
+  "required_winding_rank": 4,
+  "measured_winding_rank": 4,
+  "lines_crossing_occupied": [],
+  "clearance_offenders": [],
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "feasible": true,
+  "settings": {
+   "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+   "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+   "connectivity_rule": "exact_axial._segment_graph connected",
+   "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+   "clearance": "LineClearance.permits_exact",
+   "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+   "line_order": "ascending"
+  }
+ },
+ "topology": {
+  "n_lines": 21,
+  "md_internal": 3.280952380952381,
+  "md_doorway": 1.402020202020202,
+  "md_doorway_median": 1,
+  "md_doorway_max": 6,
+  "md_doorway_pairs": 4950,
+  "md_doorway_unreachable": 0,
+  "md_doorway_distribution": {
+   "0": 1679,
+   "1": 999,
+   "2": 1313,
+   "3": 572,
+   "4": 340,
+   "5": 43,
+   "6": 4
+  },
+  "mean_axial_degree": 2.6666666666666665,
+  "graph_diameter": 7,
+  "components": 1,
+  "unordered_pairs": 4950,
+  "zero_depth_pairs": 1679,
+  "zero_depth_proportion": 0.3391919191919192
+ },
+ "optimality": "best-found (deletion-minimal; bounded two-for-one). No global lower bound certified.",
+ "build_seconds": 51.4
+}

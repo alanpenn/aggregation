@@ -1,0 +1,14 @@
+{
+ "terrain": "flat",
+ "seed": 101,
+ "key": "614f6ebcc71f9aa016f7498f5cc4d0fa0ad47a88bbed8bef1b17bc66199615cd",
+ "enumeration_complete": true,
+ "regions": 547,
+ "coverage": 100.0,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "maximum_overlap": 38,
+ "rejected_transitions": 3060523,
+ "ready": true,
+ "provenance": "regenerated-from-frozen-config"
+}

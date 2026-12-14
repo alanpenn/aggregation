@@ -1,0 +1,236 @@
+{
+ "terrain": "converging_valleys",
+ "seed": 7,
+ "start": {
+  "cardinality": 20,
+  "topology": {
+   "n_lines": 20,
+   "md_internal": 2.794736842105263,
+   "md_doorway": 1.186060606060606,
+   "md_doorway_median": 1,
+   "md_doorway_max": 5,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1729,
+    "1": 1445,
+    "2": 1005,
+    "3": 702,
+    "4": 35,
+    "5": 34
+   },
+   "mean_axial_degree": 3.1,
+   "graph_diameter": 6,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1729,
+   "zero_depth_proportion": 0.34929292929292927
+  }
+ },
+ "optimised": {
+  "selection": [
+   361,
+   395,
+   417,
+   447,
+   524,
+   608,
+   633,
+   749,
+   820,
+   850,
+   859,
+   1020,
+   1077,
+   1082,
+   1130,
+   1204,
+   1335,
+   1345,
+   1348,
+   1424
+  ],
+  "cardinality": 20,
+  "topology": {
+   "n_lines": 20,
+   "md_internal": 2.542105263157895,
+   "md_doorway": 1.0749494949494949,
+   "md_doorway_median": 1,
+   "md_doorway_max": 4,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1894,
+    "1": 1452,
+    "2": 983,
+    "3": 581,
+    "4": 40
+   },
+   "mean_axial_degree": 3.6,
+   "graph_diameter": 5,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1894,
+   "zero_depth_proportion": 0.38262626262626265
+  },
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    361,
+    395,
+    417,
+    447,
+    524,
+    608,
+    633,
+    749,
+    820,
+    850,
+    859,
+    1020,
+    1077,
+    1082,
+    1130,
+    1204,
+    1335,
+    1345,
+    1348,
+    1424
+   ],
+   "n_selected": 20,
+   "fingerprints": {
+    "settlement_geometry": "e25d43c686139ce9eccc5459f469a24702b944ab41a14b9c2e6a8b9c4812a0f5",
+    "candidate_pool": "ac8d1a258223bd0fd66adb6fc6f91de6b6f9cf03dd1e5bb321a8bcab9dcff864",
+    "exact_convex_region_set": "c298a445e89bcaa3a13649b36a7441a4bf37fbaf32cc29f4f53418d2299af2b3",
+    "doorway_set": "a8c5f0dee79ea3853fb6bce75c229ce6ead5756b7b9efdf985073d116689b673"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 605,
+   "regions_covered": 605,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 7,
+   "measured_winding_rank": 7,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  }
+ },
+ "exchanges_accepted": [
+  {
+   "out": 30,
+   "in": 633,
+   "md": 1.165455
+  },
+  {
+   "out": 106,
+   "in": 1369,
+   "md": 1.152121
+  },
+  {
+   "out": 144,
+   "in": 1022,
+   "md": 1.147475
+  },
+  {
+   "out": 174,
+   "in": 395,
+   "md": 1.147273
+  },
+  {
+   "out": 202,
+   "in": 1074,
+   "md": 1.109697
+  },
+  {
+   "out": 413,
+   "in": 417,
+   "md": 1.095354
+  },
+  {
+   "out": 759,
+   "in": 850,
+   "md": 1.092323
+  },
+  {
+   "out": 1317,
+   "in": 1335,
+   "md": 1.089697
+  },
+  {
+   "out": 1022,
+   "in": 1069,
+   "md": 1.089293
+  },
+  {
+   "out": 1074,
+   "in": 1077,
+   "md": 1.088889
+  },
+  {
+   "out": 1369,
+   "in": 1345,
+   "md": 1.076162
+  },
+  {
+   "out": 1069,
+   "in": 1020,
+   "md": 1.074949
+  }
+ ],
+ "budget_b": 80000,
+ "md_doorway_improvement": 0.111111,
+ "md_doorway_improvement_pct": 9.37,
+ "lines_out": [
+  30,
+  106,
+  144,
+  174,
+  202,
+  413,
+  759,
+  1317
+ ],
+ "lines_in": [
+  395,
+  417,
+  633,
+  850,
+  1020,
+  1077,
+  1335,
+  1345
+ ],
+ "lines_kept": [
+  361,
+  447,
+  524,
+  608,
+  749,
+  820,
+  859,
+  1082,
+  1130,
+  1204,
+  1348,
+  1424
+ ]
+}

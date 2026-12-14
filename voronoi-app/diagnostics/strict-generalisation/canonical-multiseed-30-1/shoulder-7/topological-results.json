@@ -1,0 +1,225 @@
+{
+ "terrain": "shoulder",
+ "seed": 7,
+ "start": {
+  "cardinality": 21,
+  "topology": {
+   "n_lines": 21,
+   "md_internal": 3.280952380952381,
+   "md_doorway": 1.402020202020202,
+   "md_doorway_median": 1,
+   "md_doorway_max": 6,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1679,
+    "1": 999,
+    "2": 1313,
+    "3": 572,
+    "4": 340,
+    "5": 43,
+    "6": 4
+   },
+   "mean_axial_degree": 2.6666666666666665,
+   "graph_diameter": 7,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1679,
+   "zero_depth_proportion": 0.3391919191919192
+  }
+ },
+ "optimised": {
+  "selection": [
+   110,
+   395,
+   491,
+   528,
+   535,
+   545,
+   553,
+   611,
+   656,
+   673,
+   697,
+   765,
+   781,
+   1004,
+   1022,
+   1137,
+   1147,
+   1290,
+   1338,
+   1340,
+   1400
+  ],
+  "cardinality": 21,
+  "topology": {
+   "n_lines": 21,
+   "md_internal": 3.1333333333333333,
+   "md_doorway": 1.2672727272727273,
+   "md_doorway_median": 1,
+   "md_doorway_max": 4,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1707,
+    "1": 1134,
+    "2": 1344,
+    "3": 609,
+    "4": 156
+   },
+   "mean_axial_degree": 3.142857142857143,
+   "graph_diameter": 7,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1707,
+   "zero_depth_proportion": 0.34484848484848485
+  },
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    110,
+    395,
+    491,
+    528,
+    535,
+    545,
+    553,
+    611,
+    656,
+    673,
+    697,
+    765,
+    781,
+    1004,
+    1022,
+    1137,
+    1147,
+    1290,
+    1338,
+    1340,
+    1400
+   ],
+   "n_selected": 21,
+   "fingerprints": {
+    "settlement_geometry": "e25d43c686139ce9eccc5459f469a24702b944ab41a14b9c2e6a8b9c4812a0f5",
+    "candidate_pool": "ce41b6b9fe6a1d3910174b6f25aeabff62aa509c01cb6fc85e881c1768ebc825",
+    "exact_convex_region_set": "223fc4c9df3b958137f5671f2ec83298438c7570dea1e2329f32ae0b0cd4c9ea",
+    "doorway_set": "ce0ac865f928f3294363622fdd06e953aaff85bbf60aa425c794156bdf868405"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 523,
+   "regions_covered": 523,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 4,
+   "measured_winding_rank": 4,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  }
+ },
+ "exchanges_accepted": [
+  {
+   "out": 0,
+   "in": 535,
+   "md": 1.341818
+  },
+  {
+   "out": 65,
+   "in": 491,
+   "md": 1.334545
+  },
+  {
+   "out": 97,
+   "in": 781,
+   "md": 1.321414
+  },
+  {
+   "out": 181,
+   "in": 768,
+   "md": 1.301616
+  },
+  {
+   "out": 605,
+   "in": 528,
+   "md": 1.288889
+  },
+  {
+   "out": 733,
+   "in": 656,
+   "md": 1.288687
+  },
+  {
+   "out": 761,
+   "in": 1022,
+   "md": 1.288283
+  },
+  {
+   "out": 1436,
+   "in": 1340,
+   "md": 1.269697
+  },
+  {
+   "out": 768,
+   "in": 765,
+   "md": 1.267273
+  }
+ ],
+ "budget_b": 80000,
+ "md_doorway_improvement": 0.134747,
+ "md_doorway_improvement_pct": 9.61,
+ "lines_out": [
+  0,
+  65,
+  97,
+  181,
+  605,
+  733,
+  761,
+  1436
+ ],
+ "lines_in": [
+  491,
+  528,
+  535,
+  656,
+  765,
+  781,
+  1022,
+  1340
+ ],
+ "lines_kept": [
+  110,
+  395,
+  545,
+  553,
+  611,
+  673,
+  697,
+  1004,
+  1137,
+  1147,
+  1290,
+  1338,
+  1400
+ ]
+}

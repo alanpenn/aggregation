@@ -1,0 +1,14 @@
+{
+ "terrain": "hill",
+ "seed": 42,
+ "key": "a3b0dae517648a9cd20f3b9d16c95c808c5f8b7eb7f522044bfedb74d4e0e2ef",
+ "enumeration_complete": true,
+ "regions": 694,
+ "coverage": 100.0,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "maximum_overlap": 85,
+ "rejected_transitions": 4226105,
+ "ready": true,
+ "provenance": "frozen-archive"
+}

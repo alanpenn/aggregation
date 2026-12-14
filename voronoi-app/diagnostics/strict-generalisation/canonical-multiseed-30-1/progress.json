@@ -1,0 +1,197 @@
+{
+ "experiment": "canonical-multiseed-30-1",
+ "seeds": [
+  7,
+  42,
+  101,
+  202
+ ],
+ "n_new_cases": 24,
+ "n_total_cases_including_seed40": 30,
+ "all_feasible": true,
+ "all_replay_ok": true,
+ "frozen_seed40_refs_unchanged": true,
+ "committed": false,
+ "cases": {
+  "converging_valleys-7": {
+   "lines": 20,
+   "md_after": "1.0749494949494949",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "converging_valleys-40": {
+   "lines": 18,
+   "md_after": "0.804040404040404",
+   "feasible": "True",
+   "source": "seed40-reference"
+  },
+  "converging_valleys-42": {
+   "lines": 20,
+   "md_after": "0.7286868686868687",
+   "feasible": "True",
+   "source": "frozen-archive"
+  },
+  "converging_valleys-101": {
+   "lines": 10,
+   "md_after": "0.4682098765432099",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "converging_valleys-202": {
+   "lines": 13,
+   "md_after": "0.9050505050505051",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "flat-7": {
+   "lines": 29,
+   "md_after": "1.4193939393939394",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "flat-40": {
+   "lines": 28,
+   "md_after": "",
+   "feasible": "True",
+   "source": "seed40-reference"
+  },
+  "flat-42": {
+   "lines": 31,
+   "md_after": "0.8614141414141414",
+   "feasible": "True",
+   "source": "frozen-archive"
+  },
+  "flat-101": {
+   "lines": 36,
+   "md_after": "1.093939393939394",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "flat-202": {
+   "lines": 24,
+   "md_after": "0.9753535353535353",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "hill-7": {
+   "lines": 37,
+   "md_after": "1.0634343434343434",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "hill-40": {
+   "lines": 32,
+   "md_after": "1.1214141414141414",
+   "feasible": "True",
+   "source": "seed40-reference"
+  },
+  "hill-42": {
+   "lines": 30,
+   "md_after": "1.0529292929292928",
+   "feasible": "True",
+   "source": "frozen-archive"
+  },
+  "hill-101": {
+   "lines": 33,
+   "md_after": "0.8767676767676768",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "hill-202": {
+   "lines": 32,
+   "md_after": "1.504040404040404",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "ridge-7": {
+   "lines": 23,
+   "md_after": "1.513939393939394",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "ridge-40": {
+   "lines": 24,
+   "md_after": "1.0428282828282829",
+   "feasible": "True",
+   "source": "seed40-reference"
+  },
+  "ridge-42": {
+   "lines": 23,
+   "md_after": "2.053737373737374",
+   "feasible": "True",
+   "source": "frozen-archive"
+  },
+  "ridge-101": {
+   "lines": 20,
+   "md_after": "1.0278787878787878",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "ridge-202": {
+   "lines": 16,
+   "md_after": "1.2452525252525253",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "shoulder-7": {
+   "lines": 21,
+   "md_after": "1.2672727272727273",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "shoulder-40": {
+   "lines": 26,
+   "md_after": "0.9307070707070707",
+   "feasible": "True",
+   "source": "seed40-reference"
+  },
+  "shoulder-42": {
+   "lines": 17,
+   "md_after": "0.9080694586312564",
+   "feasible": "True",
+   "source": "frozen-archive"
+  },
+  "shoulder-101": {
+   "lines": 17,
+   "md_after": "1.062828282828283",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "shoulder-202": {
+   "lines": 28,
+   "md_after": "0.8850505050505051",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "twin_peaks-7": {
+   "lines": 28,
+   "md_after": "0.955959595959596",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "twin_peaks-40": {
+   "lines": 23,
+   "md_after": "0.7517171717171717",
+   "feasible": "True",
+   "source": "seed40-reference"
+  },
+  "twin_peaks-42": {
+   "lines": 26,
+   "md_after": "0.6810101010101011",
+   "feasible": "True",
+   "source": "frozen-archive"
+  },
+  "twin_peaks-101": {
+   "lines": 26,
+   "md_after": "0.8593939393939394",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  },
+  "twin_peaks-202": {
+   "lines": 25,
+   "md_after": "0.7537373737373737",
+   "feasible": "True",
+   "source": "regenerated-from-frozen-config"
+  }
+ }
+}

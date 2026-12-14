@@ -1,0 +1,213 @@
+{
+ "terrain": "shoulder",
+ "seed": 101,
+ "start": {
+  "cardinality": 17,
+  "topology": {
+   "n_lines": 17,
+   "md_internal": 3.3308823529411766,
+   "md_doorway": 1.3937373737373737,
+   "md_doorway_median": 1,
+   "md_doorway_max": 6,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1689,
+    "1": 1182,
+    "2": 1052,
+    "3": 577,
+    "4": 372,
+    "5": 74,
+    "6": 4
+   },
+   "mean_axial_degree": 2.7058823529411766,
+   "graph_diameter": 9,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1689,
+   "zero_depth_proportion": 0.3412121212121212
+  }
+ },
+ "optimised": {
+  "selection": [
+   409,
+   439,
+   449,
+   531,
+   633,
+   705,
+   738,
+   755,
+   759,
+   806,
+   893,
+   1062,
+   1160,
+   1211,
+   1318,
+   1530,
+   1582
+  ],
+  "cardinality": 17,
+  "topology": {
+   "n_lines": 17,
+   "md_internal": 2.963235294117647,
+   "md_doorway": 1.062828282828283,
+   "md_doorway_median": 1,
+   "md_doorway_max": 5,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1923,
+    "1": 1478,
+    "2": 962,
+    "3": 493,
+    "4": 90,
+    "5": 4
+   },
+   "mean_axial_degree": 3.176470588235294,
+   "graph_diameter": 8,
+   "components": 1,
+   "unordered_pairs": 4950,
+   "zero_depth_pairs": 1923,
+   "zero_depth_proportion": 0.3884848484848485
+  },
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    409,
+    439,
+    449,
+    531,
+    633,
+    705,
+    738,
+    755,
+    759,
+    806,
+    893,
+    1062,
+    1160,
+    1211,
+    1318,
+    1530,
+    1582
+   ],
+   "n_selected": 17,
+   "fingerprints": {
+    "settlement_geometry": "07ba29371c918017e969f9febedac2c2b9df3d1b588ed47b951d4e77d53358ce",
+    "candidate_pool": "9cd12e1c3901bf21e1d6d6cbcc6fa145a007c9ae905dd490d8a569d3d9c9caa8",
+    "exact_convex_region_set": "f39607f170f6b5a4fec678ea22e7662d9acc16ce849f07e8547497b33bec9f21",
+    "doorway_set": "d797ece2070869cab70a264352d5f2e1594ddca59cf1a4ccd4fba6c6c7939f95"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 678,
+   "regions_covered": 678,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 4,
+   "measured_winding_rank": 4,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  }
+ },
+ "exchanges_accepted": [
+  {
+   "out": 57,
+   "in": 862,
+   "md": 1.389293
+  },
+  {
+   "out": 83,
+   "in": 806,
+   "md": 1.383838
+  },
+  {
+   "out": 256,
+   "in": 893,
+   "md": 1.376162
+  },
+  {
+   "out": 917,
+   "in": 738,
+   "md": 1.375354
+  },
+  {
+   "out": 1288,
+   "in": 1159,
+   "md": 1.072323
+  },
+  {
+   "out": 1290,
+   "in": 1211,
+   "md": 1.070303
+  },
+  {
+   "out": 1566,
+   "in": 1582,
+   "md": 1.069899
+  },
+  {
+   "out": 862,
+   "in": 755,
+   "md": 1.067879
+  },
+  {
+   "out": 1159,
+   "in": 1160,
+   "md": 1.062828
+  }
+ ],
+ "budget_b": 80000,
+ "md_doorway_improvement": 0.330909,
+ "md_doorway_improvement_pct": 23.74,
+ "lines_out": [
+  57,
+  83,
+  256,
+  917,
+  1288,
+  1290,
+  1566
+ ],
+ "lines_in": [
+  738,
+  755,
+  806,
+  893,
+  1160,
+  1211,
+  1582
+ ],
+ "lines_kept": [
+  409,
+  439,
+  449,
+  531,
+  633,
+  705,
+  759,
+  1062,
+  1318,
+  1530
+ ]
+}

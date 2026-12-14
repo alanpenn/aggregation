@@ -1,0 +1,28 @@
+{
+ "selection-results.json": {
+  "replay_feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "fingerprints_match": true,
+  "rank": 5,
+  "required": 5
+ },
+ "topological-results.json": {
+  "replay_feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "fingerprints_match": true,
+  "rank": 5,
+  "required": 5
+ }
+}

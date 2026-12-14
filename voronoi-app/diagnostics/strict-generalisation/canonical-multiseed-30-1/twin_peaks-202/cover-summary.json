@@ -1,0 +1,14 @@
+{
+ "terrain": "twin_peaks",
+ "seed": 202,
+ "key": "1134621cf2f49d8de8d2944ddac49a2921ae584ed7b56fb3e2dfeaab945ac082",
+ "enumeration_complete": true,
+ "regions": 617,
+ "coverage": 100.0,
+ "unresolved": 0,
+ "nonmaximal": 0,
+ "maximum_overlap": 64,
+ "rejected_transitions": 3448157,
+ "ready": true,
+ "provenance": "regenerated-from-frozen-config"
+}
