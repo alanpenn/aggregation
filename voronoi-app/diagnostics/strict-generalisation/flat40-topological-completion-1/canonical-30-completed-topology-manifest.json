@@ -24,7 +24,8 @@
   },
   "frozen_seed40_reference": {
     "manifest": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/canonical-seed40-reference-manifest.json",
-    "manifest_sha256": "97d8282db3774fdafd44078625b54c1ebc5fc7aae0264970c32f90c682bfc5c6",
+    "manifest_sha256": "6695cd59810dccb9d3dbf055fbd22c88e7fee33508b02d7e6b97aa2e3a1849fb",
+    "synthesis_path": "diagnostics/strict-generalisation/canonical-six-terrain-seed40-1/synthesis.json",
     "synthesis_sha256": "97d8282db3774fdafd44078625b54c1ebc5fc7aae0264970c32f90c682bfc5c6"
   },
 
