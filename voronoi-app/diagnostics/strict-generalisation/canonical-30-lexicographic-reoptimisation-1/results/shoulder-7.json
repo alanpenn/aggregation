@@ -1,0 +1,295 @@
+{
+ "terrain": "shoulder",
+ "seed": 7,
+ "key": "shoulder-7",
+ "algorithm_version": "canonical-lexicographic-optimizer-1.0.0",
+ "config": {
+  "budget_two_for_one": 80000,
+  "budget_one_for_one": 80000,
+  "budget_deletion": null,
+  "tolerance": 1e-12,
+  "candidate_order": "descending line length then id",
+  "max_rounds": 100
+ },
+ "problem": {
+  "regions": 523,
+  "candidates": 1467,
+  "doorways": 100,
+  "required_rank": 4,
+  "settlement_fp": "e25d43c686139ce9eccc5459f469a24702b944ab41a14b9c2e6a8b9c4812a0f5",
+  "candidate_fp": "ce41b6b9fe6a1d3910174b6f25aeabff62aa509c01cb6fc85e881c1768ebc825"
+ },
+ "provenance": {
+  "source": "multiseed-regenerated-from-frozen-config",
+  "cover": "diagnostics/strict-generalisation/canonical-multiseed-30-1/shoulder-7/work/cover/5523cda1ae5f136059d8f032c2a552e02df312e09f7c5b90e5d27fb0613f3682/cover.json",
+  "cover_sha256": "998c7b54de5ee3f6dee02abfc22196daa16cf6214a41d8b75318385b1d9cdf92",
+  "reference_file": "diagnostics/strict-generalisation/canonical-multiseed-30-1/shoulder-7/topological-results.json"
+ },
+ "start": {
+  "selection": [
+   110,
+   395,
+   491,
+   528,
+   535,
+   545,
+   553,
+   611,
+   656,
+   673,
+   697,
+   765,
+   781,
+   1004,
+   1022,
+   1137,
+   1147,
+   1290,
+   1338,
+   1340,
+   1400
+  ],
+  "cardinality": 21,
+  "feasible": true,
+  "measured_rank": 4,
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    110,
+    395,
+    491,
+    528,
+    535,
+    545,
+    553,
+    611,
+    656,
+    673,
+    697,
+    765,
+    781,
+    1004,
+    1022,
+    1137,
+    1147,
+    1290,
+    1338,
+    1340,
+    1400
+   ],
+   "n_selected": 21,
+   "fingerprints": {
+    "settlement_geometry": "e25d43c686139ce9eccc5459f469a24702b944ab41a14b9c2e6a8b9c4812a0f5",
+    "candidate_pool": "ce41b6b9fe6a1d3910174b6f25aeabff62aa509c01cb6fc85e881c1768ebc825",
+    "exact_convex_region_set": "223fc4c9df3b958137f5671f2ec83298438c7570dea1e2329f32ae0b0cd4c9ea",
+    "doorway_set": "ce0ac865f928f3294363622fdd06e953aaff85bbf60aa425c794156bdf868405"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 523,
+   "regions_covered": 523,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 4,
+   "measured_winding_rank": 4,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  },
+  "metrics": {
+   "selected_line_count": 21,
+   "md_doorway": 1.2672727272727273,
+   "md_internal": 3.1333333333333333,
+   "mean_axial_degree": 3.142857142857143,
+   "graph_diameter": 7,
+   "components": 1,
+   "md_doorway_max": 4,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "zero_depth_pairs": 1707,
+   "zero_depth_proportion": 0.34484848484848485,
+   "doorway_pair_distribution": {
+    "0": 1707,
+    "1": 1134,
+    "2": 1344,
+    "3": 609,
+    "4": 156
+   }
+  }
+ },
+ "final": {
+  "selection": [
+   110,
+   395,
+   491,
+   528,
+   535,
+   545,
+   553,
+   611,
+   656,
+   673,
+   697,
+   765,
+   781,
+   1004,
+   1022,
+   1137,
+   1147,
+   1290,
+   1338,
+   1340,
+   1400
+  ],
+  "cardinality": 21,
+  "md_doorway": 1.2672727272727273,
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    110,
+    395,
+    491,
+    528,
+    535,
+    545,
+    553,
+    611,
+    656,
+    673,
+    697,
+    765,
+    781,
+    1004,
+    1022,
+    1137,
+    1147,
+    1290,
+    1338,
+    1340,
+    1400
+   ],
+   "n_selected": 21,
+   "fingerprints": {
+    "settlement_geometry": "e25d43c686139ce9eccc5459f469a24702b944ab41a14b9c2e6a8b9c4812a0f5",
+    "candidate_pool": "ce41b6b9fe6a1d3910174b6f25aeabff62aa509c01cb6fc85e881c1768ebc825",
+    "exact_convex_region_set": "223fc4c9df3b958137f5671f2ec83298438c7570dea1e2329f32ae0b0cd4c9ea",
+    "doorway_set": "ce0ac865f928f3294363622fdd06e953aaff85bbf60aa425c794156bdf868405"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 523,
+   "regions_covered": 523,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 4,
+   "measured_winding_rank": 4,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  },
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "measured_rank": 4,
+  "required_rank": 4,
+  "metrics": {
+   "selected_line_count": 21,
+   "md_doorway": 1.2672727272727273,
+   "md_internal": 3.1333333333333333,
+   "mean_axial_degree": 3.142857142857143,
+   "graph_diameter": 7,
+   "components": 1,
+   "md_doorway_max": 4,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "zero_depth_pairs": 1707,
+   "zero_depth_proportion": 0.34484848484848485,
+   "doorway_pair_distribution": {
+    "0": 1707,
+    "1": 1134,
+    "2": 1344,
+    "3": 609,
+    "4": 156
+   }
+  }
+ },
+ "history": [
+  {
+   "kind": "start_closure",
+   "cardinality": 21,
+   "md_doorway": 1.2672727272727273,
+   "state_key": "ecd283bb4fee0ad8be4299a4b54b64bbaa69684707f73da2ed6d7459eca45ec5",
+   "status": {
+    "deletion_complete": true,
+    "two_for_one_complete": true,
+    "two_for_one_budget_limited": false
+   }
+  }
+ ],
+ "stats": {
+  "transformations_enumerated": 63712,
+  "fast_evaluations": 63671,
+  "full_evaluations": 1,
+  "topology_evaluations": 276,
+  "accepted": 0,
+  "passes_completed": 1,
+  "budget_exhausted": false,
+  "termination_reason": "converged",
+  "accepted_deletions": 0,
+  "accepted_two_for_one": 0,
+  "accepted_one_for_one": 0,
+  "cardinality_closure_restarts": 0,
+  "visited_states": 0,
+  "best_found": true,
+  "globally_optimal": false,
+  "restarts": []
+ },
+ "replay": {
+  "feasible": true,
+  "measured_rank": 4,
+  "fingerprints_match": true,
+  "replay_ok": true
+ },
+ "performance": {
+  "runtime_seconds": 535.5,
+  "peak_rss_mib": 484336.0
+ }
+}

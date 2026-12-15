@@ -1,0 +1,72 @@
+{
+ "dataset": "canonical-30-lexicographic-reoptimisation-1",
+ "version": "1.0.0",
+ "created": "2026-12-15",
+ "algorithm_version": "canonical-lexicographic-optimizer-1.0.0",
+ "algorithm_commit": "8ca2ef9a3d5167794b4d43ab7d786c7c41cf0988",
+ "algorithm_module_sha256": "8a8860080dc445fd768215bb6acff76ee42b05c844cfa8aed736ae84aface84f",
+ "status": "separately versioned comparative dataset; does NOT replace the original 30-case dataset",
+ "original_dataset": {
+  "path": "diagnostics/strict-generalisation/canonical-multiseed-30-1/master-results.csv",
+  "sha256": "8a1d57c7738fdc2ecd61ad9ec1ce6e987436c831bf9a84fe008639f1025998c2",
+  "unchanged": true
+ },
+ "per_case_results_dir": "results/",
+ "n_cases": 30,
+ "budgets": {
+  "two_for_one": 80000,
+  "one_for_one": 80000,
+  "deletion": "complete"
+ },
+ "all_feasible": true,
+ "all_replay_ok": true,
+ "summary": {
+  "n_cases": 30,
+  "cases_with_reduced_cardinality": 15,
+  "total_lines_removed": 38,
+  "mean_percentage_reduction": 4.6282,
+  "median_percentage_reduction": 1.3889,
+  "max_reduction": 5,
+  "cardinality_improvement_by_terrain": {
+   "flat": {
+    "total_removed": 5,
+    "cases_reduced": 3
+   },
+   "hill": {
+    "total_removed": 16,
+    "cases_reduced": 5
+   },
+   "ridge": {
+    "total_removed": 2,
+    "cases_reduced": 2
+   },
+   "shoulder": {
+    "total_removed": 5,
+    "cases_reduced": 1
+   },
+   "converging_valleys": {
+    "total_removed": 4,
+    "cases_reduced": 2
+   },
+   "twin_peaks": {
+    "total_removed": 6,
+    "cases_reduced": 2
+   }
+  },
+  "mean_depth_change": 0.020768,
+  "cases_depth_improved": 4,
+  "cases_depth_worsened": 12,
+  "correlation_required_rank_vs_revised_lines": 0.8440570013405486,
+  "correlation_regions_vs_revised_lines": 0.5900012641655697,
+  "correlation_note": "Correlations are descriptive only; not causal relationships."
+ },
+ "files_sha256": {
+  "canonical-30-lexicographic-comparison.csv": "76f8aba00a7f61f2b0bab96d455d95e511bd337e1825c0df32a288fd580df4cf",
+  "canonical-30-lexicographic-summary.csv": "ba56096b11dad1877d0a76008baa6dfa6c5743abde01748c2508ba6dfaec6d1f",
+  "README.md": "833cd20890275bc39b4fb7ad5e6b67a2d85dc6c84358a304027015ff543c29a3",
+  "scripts/resolve30.py": "114169da2a673e809a5672da786aa97bd4374150b211dfb26bd732b9e991512f",
+  "scripts/run30.py": "2f5cd75f2233b1d5b2d34ee54c9a78180f4ef3a20bc5e974588a174a156b1b9d",
+  "scripts/build_comparison.py": "e97603006948fd4080aa1da38a12b1dcc9acf8b38b8ffa2caac8a8f589cbe022",
+  "report.md": "c43734154991dd71bf724f55665b0d501870599652ff85e00238ec6b3c9284a4"
+ }
+}

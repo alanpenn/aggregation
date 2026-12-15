@@ -1,0 +1,40 @@
+{
+ "n_cases": 30,
+ "cases_with_reduced_cardinality": 15,
+ "total_lines_removed": 38,
+ "mean_percentage_reduction": 4.6282,
+ "median_percentage_reduction": 1.3889,
+ "max_reduction": 5,
+ "cardinality_improvement_by_terrain": {
+  "flat": {
+   "total_removed": 5,
+   "cases_reduced": 3
+  },
+  "hill": {
+   "total_removed": 16,
+   "cases_reduced": 5
+  },
+  "ridge": {
+   "total_removed": 2,
+   "cases_reduced": 2
+  },
+  "shoulder": {
+   "total_removed": 5,
+   "cases_reduced": 1
+  },
+  "converging_valleys": {
+   "total_removed": 4,
+   "cases_reduced": 2
+  },
+  "twin_peaks": {
+   "total_removed": 6,
+   "cases_reduced": 2
+  }
+ },
+ "mean_depth_change": 0.020768,
+ "cases_depth_improved": 4,
+ "cases_depth_worsened": 12,
+ "correlation_required_rank_vs_revised_lines": 0.8440570013405486,
+ "correlation_regions_vs_revised_lines": 0.5900012641655697,
+ "correlation_note": "Correlations are descriptive only; not causal relationships."
+}
