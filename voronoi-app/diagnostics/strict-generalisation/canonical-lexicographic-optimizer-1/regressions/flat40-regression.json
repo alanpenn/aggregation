@@ -1,0 +1,96 @@
+{
+ "label": "flat-40",
+ "start": {
+  "cardinality": 28,
+  "md_doorway": 1.0236363636363637,
+  "feasible": true,
+  "measured_rank": 24,
+  "required_rank": 24
+ },
+ "final": {
+  "selection": [
+   293,
+   491,
+   510,
+   514,
+   595,
+   640,
+   714,
+   720,
+   781,
+   824,
+   844,
+   864,
+   979,
+   1012,
+   1064,
+   1137,
+   1147,
+   1195,
+   1226,
+   1244,
+   1256,
+   1278,
+   1405,
+   1436,
+   1453,
+   1470,
+   1504,
+   1532
+  ],
+  "cardinality": 28,
+  "md_doorway": 1.0236363636363637,
+  "feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "measured_rank": 24,
+  "required_rank": 24
+ },
+ "history": [
+  {
+   "kind": "start_closure",
+   "cardinality": 28,
+   "md_doorway": 1.0236363636363637,
+   "state_key": "1132d3c60317aaa6a31e7104864d9ce45f57267baced7168b56e9b3bdd70349f",
+   "status": {
+    "deletion_complete": true,
+    "two_for_one_complete": false,
+    "two_for_one_budget_limited": true
+   }
+  }
+ ],
+ "stats": {
+  "transformations_enumerated": 122252,
+  "fast_evaluations": 122197,
+  "full_evaluations": 1,
+  "topology_evaluations": 212,
+  "accepted": 0,
+  "passes_completed": 1,
+  "budget_exhausted": true,
+  "termination_reason": "converged",
+  "accepted_deletions": 0,
+  "accepted_two_for_one": 0,
+  "accepted_one_for_one": 0,
+  "cardinality_closure_restarts": 0,
+  "visited_states": 0,
+  "best_found": true,
+  "globally_optimal": false,
+  "restarts": []
+ },
+ "algorithm_version": "canonical-lexicographic-optimizer-1.0.0",
+ "problem": {
+  "regions": 596,
+  "candidates": 1534,
+  "doors": 100,
+  "required_rank": 24,
+  "fps": {
+   "settlement_fp": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "candidate_fp": "78eb65a158a7c72f1eee2aa66f40ac373298e3edcab6cfbb4f6febe1454621d8"
+  }
+ }
+}

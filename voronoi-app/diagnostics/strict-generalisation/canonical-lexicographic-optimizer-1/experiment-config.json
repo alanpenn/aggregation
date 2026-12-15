@@ -1,0 +1,52 @@
+{
+ "algorithm_version": "canonical-lexicographic-optimizer-1.0.0",
+ "objective": "lexicographic (selected_line_count, doorway_mean_depth); no angular criterion",
+ "config_schema": {
+  "budget_two_for_one": "int - transformations in the two-for-one neighbourhood per closure (restricted candidates)",
+  "budget_one_for_one": "int - one-for-one depth trials per optimisation loop",
+  "budget_deletion": "null (complete) or int cap",
+  "tolerance": "float - strict depth-improvement tolerance (default 1e-12)",
+  "candidate_order": "deterministic; default descending line length then id",
+  "max_rounds": "int - outer depth/cardinality loop cap"
+ },
+ "defaults": {
+  "budget_two_for_one": 80000,
+  "budget_one_for_one": 80000,
+  "budget_deletion": null,
+  "tolerance": 1e-12,
+  "max_rounds": 100
+ },
+ "module_sha256": "8a8860080dc445fd768215bb6acff76ee42b05c844cfa8aed736ae84aface84f",
+ "config_fingerprint": "8a8860080dc445fd768215bb6acff76ee42b05c844cfa8aed736ae84aface84f",
+ "source_fingerprints": {
+  "canonical_core_restored.py": "34d30a46ab5bd95fd33fb652ee98a7ebd20de955e4b496282fd616e4d713be19",
+  "certifier.py": "3f404e022e47aee5c288f494d92e80c4523f30267f9785360a0938ab5bb749d6",
+  "topological_eval.py": "c4c4ce9c3ec09f9d7fc9b401507e718e8b1a25dc2a2dd8596dfcf9228719b8b4",
+  "terrain_run.py": "f5d049c6a36731452b8555ffeb44fd77044efa5186b5328f29d499f8501cdbf9",
+  "hill40_restoration.py": "d603b1a98a102b0a09d67feedd8a5dd72a3ffe770d75dedb470cb74be71741db",
+  "ms_select.py": "1c9471334af309080a7f7431c646e4b859faf1a7f0925f35deda3017190e7cb8"
+ },
+ "hill40_acceptance": {
+  "regions": 592,
+  "candidates": 1492,
+  "required_rank": 17,
+  "start_lines": 32,
+  "final_lines": 28,
+  "deleted": [
+   1400,
+   1417,
+   1439,
+   1486
+  ],
+  "md_start": 1.1214141414141414,
+  "md_final": 1.152121212121212
+ },
+ "flat40_acceptance": {
+  "regions": 596,
+  "candidates": 1534,
+  "required_rank": 24,
+  "start_lines": 28,
+  "final_lines": 28,
+  "md": 1.0236363636363637
+ }
+}

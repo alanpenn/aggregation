@@ -1,0 +1,149 @@
+{
+ "label": "hill-40",
+ "start": {
+  "cardinality": 32,
+  "md_doorway": 1.1214141414141414,
+  "feasible": true,
+  "measured_rank": 17,
+  "required_rank": 17
+ },
+ "final": {
+  "selection": [
+   206,
+   207,
+   376,
+   420,
+   435,
+   461,
+   471,
+   543,
+   591,
+   615,
+   633,
+   732,
+   777,
+   828,
+   873,
+   921,
+   1028,
+   1037,
+   1049,
+   1072,
+   1077,
+   1195,
+   1263,
+   1288,
+   1342,
+   1362,
+   1382,
+   1490
+  ],
+  "cardinality": 28,
+  "md_doorway": 1.152121212121212,
+  "feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "measured_rank": 17,
+  "required_rank": 17
+ },
+ "history": [
+  {
+   "kind": "start_closure",
+   "cardinality": 28,
+   "md_doorway": 1.157171717171717,
+   "state_key": "76d86e942bb5b98b3df9c36f247deff59cfdd7eb112ac53054b939487c648ff9",
+   "status": {
+    "deletion_complete": true,
+    "two_for_one_complete": false,
+    "two_for_one_budget_limited": true
+   }
+  },
+  {
+   "kind": "one_for_one",
+   "cardinality": 28,
+   "md_doorway": 1.1535353535353536,
+   "state_key": "69b397f7ac15ecfc9fb66bf959bc3e42f332bf9a748caf0ead3e572054201628",
+   "status": {
+    "deletion_complete": true,
+    "two_for_one_complete": false,
+    "two_for_one_budget_limited": true
+   }
+  },
+  {
+   "kind": "one_for_one",
+   "cardinality": 28,
+   "md_doorway": 1.1523232323232324,
+   "state_key": "4e730cdb7abe075ced923a88bf5156db619606b9089a663edf43a118a9cb5a78",
+   "status": {
+    "deletion_complete": true,
+    "two_for_one_complete": false,
+    "two_for_one_budget_limited": true
+   }
+  },
+  {
+   "kind": "one_for_one",
+   "cardinality": 28,
+   "md_doorway": 1.152121212121212,
+   "state_key": "051531bfa5fced9b5a8ea2d267bc1c19b0d941506ff6b2d5deec8338f9b037ac",
+   "status": {
+    "deletion_complete": true,
+    "two_for_one_complete": false,
+    "two_for_one_budget_limited": true
+   }
+  }
+ ],
+ "stats": {
+  "transformations_enumerated": 601440,
+  "fast_evaluations": 569664,
+  "full_evaluations": 8,
+  "topology_evaluations": 1149,
+  "accepted": 7,
+  "passes_completed": 4,
+  "budget_exhausted": true,
+  "termination_reason": "one_for_one_budget",
+  "accepted_deletions": 4,
+  "accepted_two_for_one": 0,
+  "accepted_one_for_one": 3,
+  "cardinality_closure_restarts": 3,
+  "visited_states": 0,
+  "best_found": true,
+  "globally_optimal": false,
+  "restarts": [
+   {
+    "after": "one_for_one",
+    "cardinality": 28
+   },
+   {
+    "after": "one_for_one",
+    "cardinality": 28
+   },
+   {
+    "after": "one_for_one",
+    "cardinality": 28
+   }
+  ]
+ },
+ "algorithm_version": "canonical-lexicographic-optimizer-1.0.0",
+ "deletable_1400_1417_1439_1486": {
+  "1400": true,
+  "1417": true,
+  "1439": true,
+  "1486": true
+ },
+ "problem": {
+  "regions": 592,
+  "candidates": 1492,
+  "doors": 100,
+  "required_rank": 17,
+  "served_any": 100,
+  "fps": {
+   "settlement_fp": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+   "candidate_fp": "e26158d0a2b65cd5e4d25a61f4c91da40726b2222dfc711de3d59422715b5039"
+  }
+ }
+}
