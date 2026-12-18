@@ -1,0 +1,28 @@
+{
+ "exact_cover": {
+  "path": "diagnostics/strict-generalisation/canonical-axial-restoration-1/work/hill40-cover/a30e073331c3b3d636d325e22ee1fec0b15858c0b67b5e90fc27629e011a44b2/cover.json",
+  "sha256": "651d6592fa2d1334df36683c047cce6132ecab6f7d436ed3d139fbdcbc848c57",
+  "regions": 592,
+  "enumeration_complete": true
+ },
+ "frozen_records": {
+  "analysis": "b2bcc6d4c0bd4cbcbd8a9998d64ff277",
+  "candidates": "fd8f4b7725de42488f544a13c3a23e70",
+  "physical_screen": "441c668a466e41e284ca57db946ad912",
+  "selection": "5672b663ddbd4f12984675aac349aab5",
+  "settlement": "d788c865abf545f1a3cbfb3bf017d905",
+  "topology": "b3d98a11259a423b9730a9ccde2503b1"
+ },
+ "settlement_fingerprint": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+ "candidate_pool_fingerprint": "e26158d0a2b65cd5e4d25a61f4c91da40726b2222dfc711de3d59422715b5039",
+ "candidates": 1492,
+ "doorways": 100,
+ "required_rank": 17,
+ "source_files_sha256": {
+  "hill40_restoration.py": "d603b1a98a102b0a09d67feedd8a5dd72a3ffe770d75dedb470cb74be71741db",
+  "certifier.py": "3f404e022e47aee5c288f494d92e80c4523f30267f9785360a0938ab5bb749d6",
+  "topological_eval.py": "c4c4ce9c3ec09f9d7fc9b401507e718e8b1a25dc2a2dd8596dfcf9228719b8b4",
+  "canonical_core_restored.py": "34d30a46ab5bd95fd33fb652ee98a7ebd20de955e4b496282fd616e4d713be19",
+  "terrain_run.py": "f5d049c6a36731452b8555ffeb44fd77044efa5186b5328f29d499f8501cdbf9"
+ }
+}

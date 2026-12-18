@@ -1,0 +1,17 @@
+step,cardinality,md_doorway,one_for_one_accepted,accepted_deletions,accepted_two_for_one
+start,32,1.1214141414141414,
+after deletion,28,1.157171717171717,
+after two-for-one+delete,28,1.157171717171717,
+depth-opt round 1,28,1.152121212121212,3
+cardinality round 1,28,1.152121212121212,
+depth-opt round 2,28,1.152121212121212,0
+cardinality round 2,28,1.152121212121212,
+
+move,kind,out,in,md,cardinality
+,delete,[1400],[],,31
+,delete,[1417],[],,30
+,delete,[1439],[],,29
+,delete,[1486],[],,28
+,one_for_one,[564],[461],1.1535353535353536,28
+,one_for_one,[1039],[1037],1.1523232323232324,28
+,one_for_one,[1075],[1077],1.152121212121212,28

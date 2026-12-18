@@ -1,0 +1,8 @@
+{
+ "per_neighbour_cap": 3000,
+ "neighbours": 308,
+ "total_tested": 924000,
+ "escapes": [],
+ "runtime_seconds": 472.4,
+ "note": "Bounded per-neighbour two-for-one; not a complete two-for-one enumeration of every neighbour."
+}

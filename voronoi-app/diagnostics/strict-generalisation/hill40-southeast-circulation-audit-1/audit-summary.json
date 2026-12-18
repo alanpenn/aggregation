@@ -1,0 +1,56 @@
+{
+  "experiment": "hill40-southeast-circulation-audit-1",
+  "date": "2026-12-17",
+  "source_map": "diagnostics/strict-generalisation/canonical-30-lexicographic-reoptimisation-1/results/hill-40.json",
+  "final_selection_cardinality": 28,
+  "required_rank": 17,
+  "measured_rank": 17,
+  "verdict": "A. rendering artefact",
+  "lines": {
+    "east_near_vertical": {"candidate_id": 1490, "start": [85.91, 82.19], "end": [98.26, 0.00], "angle_deg": 98.5},
+    "south_near_horizontal": {"candidate_id": 207, "start": [0.00, 7.99], "end": [100.00, 11.92], "angle_deg": 2.3}
+  },
+  "intersection": {
+    "exact_verdict": "proper interior intersection",
+    "parametric_t": 0.8566108742,
+    "parametric_u": 0.9648849125,
+    "point": [96.4884912545, 11.7854103076],
+    "on_both_lines_exact": true,
+    "edge_in_candidate_graph": true,
+    "touch_endpoint": false,
+    "extend_only": false,
+    "disjoint": false,
+    "clipping_or_tolerance": false
+  },
+  "southeast_block": {
+    "block_id": "internal-1",
+    "ncells": 17,
+    "kind": "buildings",
+    "bounds": [44.1, 9.8, 90.7, 51.4],
+    "centroid": [67.0, 32.1],
+    "buildings_80_and_96_in_block": true,
+    "circulation_hole": "hole-6",
+    "hole_area": 370.8,
+    "genuine_accessible_circulation_route": true
+  },
+  "f4": {
+    "independent_circulation_rank": 17,
+    "required_circulation_rank": 17,
+    "missing_independent_circulation_classes": 0,
+    "circulation_constraints_satisfied": true,
+    "missing_axial_rings": [],
+    "bounded_axial_faces": 32,
+    "circulation_cycles": 17,
+    "each_block_enclosed_by_a_face": true,
+    "rank_implies_subspace_implies_each_class_here": true,
+    "se_class_enclosing_face": 2,
+    "face2_corner_is_1490x207_intersection": true
+  },
+  "candidate_correction": {
+    "correction_needed": false,
+    "nearest_unselected_candidates": [1491, 1486, 1487],
+    "adding_any_gives_cardinality": 29,
+    "adding_any_keeps_rank": 17,
+    "accepted_or_saved": false
+  }
+}

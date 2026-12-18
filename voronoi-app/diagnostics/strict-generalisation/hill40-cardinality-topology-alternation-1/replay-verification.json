@@ -1,0 +1,49 @@
+{
+ "A_final": {
+  "feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "required_rank": 17,
+  "measured_rank": 17,
+  "md_doorway": 1.157171717171717,
+  "pairs": 4950,
+  "unreachable": 0
+ },
+ "B_final": {
+  "feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "required_rank": 17,
+  "measured_rank": 17,
+  "md_doorway": 1.152121212121212,
+  "pairs": 4950,
+  "unreachable": 0
+ },
+ "depth_opt_28_final": {
+  "feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "required_rank": 17,
+  "measured_rank": 17,
+  "md_doorway": 1.152121212121212,
+  "pairs": 4950,
+  "unreachable": 0
+ },
+ "fingerprint_stable": true,
+ "note": "Independent rebuild (fresh problem load) and re-certification of every saved final map."
+}

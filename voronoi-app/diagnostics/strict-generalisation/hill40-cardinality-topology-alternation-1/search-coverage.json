@@ -1,0 +1,24 @@
+{
+ "A": {
+  "deletion": "complete (32->28, 4 accepted)",
+  "two_for_one_restricted": "COMPLETE (121403 tested, 0 budget exhaustion, 0 accepted)",
+  "two_for_one_unrestricted": "bounded 200000 (budget hit), 0 accepted"
+ },
+ "B": {
+  "depth_one_for_one": "complete-ish passes until stationary; round 2 accepted 0 with complete pass",
+  "cardinality": "deletion complete, two-for-one bounded"
+ },
+ "C": {
+  "feasible_one_for_one_neighbours": 308,
+  "deletion_escape": "COMPLETE (0 accepted)",
+  "two_for_one_escape": "bounded 3000/neighbour, 924000 tested, 0 accepted"
+ },
+ "three_for_two": {
+  "tested": 6000000,
+  "triples_fully_tested": 204,
+  "triples_total": 3276,
+  "accepted": 0,
+  "budget_hit": true,
+  "status": "priority-ordered, budget-limited diagnostic (NOT exhaustive)"
+ }
+}

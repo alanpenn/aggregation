@@ -1,0 +1,7 @@
+Method,Starting lines,Final lines,Final doorway MD,F1-F5,Search status
+Original compact map,32,32,1.2167676767676767,PASS,Historical
+Original topological map,32,32,1.1214141414141414,PASS,Historical
+A - Direct reduction,32,28,1.157171717171717,PASS,"deletion-complete + two-for-one-complete (restricted, 121403 tested); two-for-one: 0 accepted"
+B - Alternating,32,28,1.152121212121212,PASS,depth-opt stationary at 28 lines; no further cardinality reduction
+C - Cardinality escape,32,28,1.152121212121212,PASS,"308 feasible 1-for-1 neighbours; deletion-complete (0), two-for-one bounded (0 escapes)"
+B depth-optimised 28 (best-found),32,28,1.152121212121212,PASS,complete one-for-one depth descent at 28 lines

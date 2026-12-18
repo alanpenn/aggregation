@@ -1,0 +1,19 @@
+{
+ "algorithm": {
+  "A": 97.4,
+  "B": 242.3,
+  "C": null,
+  "depth_opt_28": 112.6,
+  "three_for_two": 38.7
+ },
+ "peak_rss_mib": {
+  "A": 277744.0,
+  "B": 463984.0
+ },
+ "stages_seconds": {
+  "deletion": "<0.1 s per pass",
+  "two_for_one_complete_restricted_A": "~97 s",
+  "one_for_one_depth_full_sweep": "~26 s per sweep (40992 trials)"
+ },
+ "note": "Wall-clock measured on the experiment host; fast prefilter ~1672 trials/s; one full certifier call ~1.4 s (used only on fast-True)."
+}

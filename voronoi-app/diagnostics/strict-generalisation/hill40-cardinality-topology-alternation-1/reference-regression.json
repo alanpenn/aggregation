@@ -1,0 +1,37 @@
+{
+ "compact32": {
+  "feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "required_rank": 17,
+  "measured_rank": 17,
+  "md_doorway": 1.2167676767676767,
+  "pairs": 4950,
+  "unreachable": 0
+ },
+ "optimised32": {
+  "feasible": true,
+  "verdicts": {
+   "F1": true,
+   "F2": true,
+   "F3": true,
+   "F4": true,
+   "F5": true
+  },
+  "required_rank": 17,
+  "measured_rank": 17,
+  "md_doorway": 1.1214141414141414,
+  "pairs": 4950,
+  "unreachable": 0
+ },
+ "files_sha256": {
+  "hill40-selection-results.json": "85db1c16639766f898d48643582d1768f97fd34f5a885bfddb1c0614dc8178de",
+  "hill40-topological-results.json": "aa7868fec6883801f02010e29f39b277f4091f5d9c13a57c53cd3dbfac66ea32"
+ },
+ "verdict": "PASS"
+}

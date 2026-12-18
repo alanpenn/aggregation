@@ -1,0 +1,54 @@
+{
+ "algorithm": "C_cardinality_escape",
+ "control_start": "original 32-line topologically optimised map (identical to B start); reduced to the 28-line deletion core first",
+ "core": {
+  "cardinality": 28,
+  "selection": [
+   206,
+   207,
+   376,
+   420,
+   435,
+   471,
+   543,
+   564,
+   591,
+   615,
+   633,
+   732,
+   777,
+   828,
+   873,
+   921,
+   1028,
+   1039,
+   1049,
+   1072,
+   1075,
+   1195,
+   1263,
+   1288,
+   1342,
+   1362,
+   1382,
+   1490
+  ]
+ },
+ "feasible_one_for_one_neighbours": 308,
+ "deletion_escape": {
+  "status": "COMPLETE (all 308 neighbours, all single deletions tested)",
+  "escapes": []
+ },
+ "two_for_one_escape": {
+  "status": "BOUNDED per neighbour (priority-ordered restricted candidates, cap 3000/neighbour; full neighbourhood ~121k/neighbour)",
+  "neighbours_tested": 308,
+  "total_tested": 924000,
+  "escapes": [],
+  "completeness_note": "NOT a complete two-for-one enumeration of every neighbour; each neighbour's restricted candidate space averages ~121,403."
+ },
+ "final": {
+  "cardinality": 28,
+  "note": "No cardinality-reducing escape found; C does not reduce below the 28-line deletion core within the explored budget."
+ },
+ "answer": "An initially depth-worsening one-for-one exchange did NOT unlock a cardinality reduction in the explored (deletion-complete, two-for-one-bounded) neighbourhood."
+}

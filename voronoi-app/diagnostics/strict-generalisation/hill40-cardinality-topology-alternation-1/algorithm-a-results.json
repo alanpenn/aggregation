@@ -1,0 +1,319 @@
+{
+ "algorithm": "A_direct_reduction",
+ "start": {
+  "label": "optimised-32 start",
+  "selection": [
+   206,
+   207,
+   376,
+   420,
+   435,
+   471,
+   543,
+   564,
+   591,
+   615,
+   633,
+   732,
+   777,
+   828,
+   873,
+   921,
+   1028,
+   1039,
+   1049,
+   1072,
+   1075,
+   1195,
+   1263,
+   1288,
+   1342,
+   1362,
+   1382,
+   1400,
+   1417,
+   1439,
+   1486,
+   1490
+  ],
+  "cardinality": 32,
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    206,
+    207,
+    376,
+    420,
+    435,
+    471,
+    543,
+    564,
+    591,
+    615,
+    633,
+    732,
+    777,
+    828,
+    873,
+    921,
+    1028,
+    1039,
+    1049,
+    1072,
+    1075,
+    1195,
+    1263,
+    1288,
+    1342,
+    1362,
+    1382,
+    1400,
+    1417,
+    1439,
+    1486,
+    1490
+   ],
+   "n_selected": 32,
+   "fingerprints": {
+    "settlement_geometry": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "candidate_pool": "e26158d0a2b65cd5e4d25a61f4c91da40726b2222dfc711de3d59422715b5039",
+    "exact_convex_region_set": "57c64a46280c49c78127ecdffe99472d481898eb849fb94b7674f0c6657f5ef6",
+    "doorway_set": "13db55a97d90bd368b86fd72ae01ae506b3d6f44cc944cc0d316e9d8fd16ef79"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 592,
+   "regions_covered": 592,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 17,
+   "measured_winding_rank": 17,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  },
+  "topology": {
+   "n_lines": 32,
+   "md_internal": 2.5846774193548385,
+   "md_doorway": 1.1214141414141414,
+   "md_doorway_median": 1,
+   "md_doorway_max": 4,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1633,
+    "1": 1456,
+    "2": 1497,
+    "3": 355,
+    "4": 9
+   }
+  },
+  "feasible": true,
+  "measured_winding_rank": 17,
+  "md_doorway": 1.1214141414141414,
+  "md_internal": 2.5846774193548385
+ },
+ "after_deletion_cardinality": 28,
+ "final": {
+  "label": "A final",
+  "selection": [
+   206,
+   207,
+   376,
+   420,
+   435,
+   471,
+   543,
+   564,
+   591,
+   615,
+   633,
+   732,
+   777,
+   828,
+   873,
+   921,
+   1028,
+   1039,
+   1049,
+   1072,
+   1075,
+   1195,
+   1263,
+   1288,
+   1342,
+   1362,
+   1382,
+   1490
+  ],
+  "cardinality": 28,
+  "certificate": {
+   "validator_version": "canonical-f1f5-certifier-1.0.0",
+   "selected_ids": [
+    206,
+    207,
+    376,
+    420,
+    435,
+    471,
+    543,
+    564,
+    591,
+    615,
+    633,
+    732,
+    777,
+    828,
+    873,
+    921,
+    1028,
+    1039,
+    1049,
+    1072,
+    1075,
+    1195,
+    1263,
+    1288,
+    1342,
+    1362,
+    1382,
+    1490
+   ],
+   "n_selected": 28,
+   "fingerprints": {
+    "settlement_geometry": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+    "candidate_pool": "e26158d0a2b65cd5e4d25a61f4c91da40726b2222dfc711de3d59422715b5039",
+    "exact_convex_region_set": "57c64a46280c49c78127ecdffe99472d481898eb849fb94b7674f0c6657f5ef6",
+    "doorway_set": "13db55a97d90bd368b86fd72ae01ae506b3d6f44cc944cc0d316e9d8fd16ef79"
+   },
+   "doorways_total": 100,
+   "doorways_served": 100,
+   "regions_total": 592,
+   "regions_covered": 592,
+   "uncovered_regions": [],
+   "unserved_doorways": [],
+   "segment_components": 1,
+   "required_winding_rank": 17,
+   "measured_winding_rank": 17,
+   "lines_crossing_occupied": [],
+   "clearance_offenders": [],
+   "verdicts": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+   },
+   "feasible": true,
+   "settings": {
+    "coverage_rule": "positive-length interior crossing (exact_axial.region_coverage)",
+    "doorway_rule": "positive_interior incidence (config_aware_core.cand_doors)",
+    "connectivity_rule": "exact_axial._segment_graph connected",
+    "circulation": "evaluate_circulation_lines exact GF(2) winding rank == required",
+    "clearance": "LineClearance.permits_exact",
+    "rank_prefilter": "dynamic_winding.CycleSignatures (equal to full validator)",
+    "line_order": "ascending"
+   }
+  },
+  "topology": {
+   "n_lines": 28,
+   "md_internal": 2.6507936507936507,
+   "md_doorway": 1.157171717171717,
+   "md_doorway_median": 1,
+   "md_doorway_max": 4,
+   "md_doorway_pairs": 4950,
+   "md_doorway_unreachable": 0,
+   "md_doorway_distribution": {
+    "0": 1633,
+    "1": 1402,
+    "2": 1449,
+    "3": 436,
+    "4": 30
+   }
+  },
+  "feasible": true,
+  "measured_winding_rank": 17,
+  "md_doorway": 1.157171717171717,
+  "md_internal": 2.6507936507936507
+ },
+ "stats": {
+  "attempts": 60168,
+  "trials_distinct": 60167,
+  "accepted_deletions": 4,
+  "accepted_two_for_one": 0,
+  "accepted_one_for_one": 0,
+  "accepted_three_for_two": 0,
+  "two_for_one_tested": 60000,
+  "one_for_one_tested": 0,
+  "two_for_one_budget_hit": true
+ },
+ "accepted": [
+  {
+   "kind": "delete",
+   "out": [
+    1400
+   ],
+   "in": [],
+   "cardinality": 31
+  },
+  {
+   "kind": "delete",
+   "out": [
+    1417
+   ],
+   "in": [],
+   "cardinality": 30
+  },
+  {
+   "kind": "delete",
+   "out": [
+    1439
+   ],
+   "in": [],
+   "cardinality": 29
+  },
+  {
+   "kind": "delete",
+   "out": [
+    1486
+   ],
+   "in": [],
+   "cardinality": 28
+  }
+ ],
+ "neighbourhood_complete": false,
+ "budget_per_round": 60000,
+ "rounds": 1,
+ "fps": {
+  "settlement_fp": "8baa692e8c45b17c5b4ace21c4b3ad8cde2026cb48f7c5afd151815ff3d7eeea",
+  "candidate_fp": "e26158d0a2b65cd5e4d25a61f4c91da40726b2222dfc711de3d59422715b5039"
+ },
+ "runtime_seconds": 97.4,
+ "peak_rss_mib": 277744.0,
+ "deletion_finding": "The historical optimised 32-line map was NOT deletion-minimal: lines 1400,1417,1439,1486 can each be deleted while preserving F1-F5 (32->28). The saved deletion_minimal=True applied to the compact stage-A map, not the optimised map.",
+ "result_28": "Direct deletion gives a certified 28-line map (F1-F5, rank 17), deletion-minimal, irreducible under a COMPLETE restricted two-for-one enumeration (121,403 tested, no budget exhaustion) and under a 200,000-trial unrestricted two-for-one sample.",
+ "md_32_to_28": {
+  "md_32": 1.1214141414141414,
+  "md_28": 1.157171717171717,
+  "note": "cardinality reduced 32->28; doorway md WORSE (1.1214->1.1572) - a cardinality gain, NOT a depth improvement"
+ },
+ "two_for_one_restricted_complete": true,
+ "two_for_one_restricted_tested": 121403
+}

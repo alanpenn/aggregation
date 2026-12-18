@@ -1,0 +1,7 @@
+stage,cpu_seconds,description
+A_start_build,,
+A_deletion,97.4,fast 0.02s/pass
+A_two_for_one_complete,97.4,121403 tested complete
+B_alternating,242.3,includes depth-opt
+depth_opt_28_full,26.2,"40992 tested, 3 accepted"
+three_for_two,38.7,"6000000 tested, budget hit"
