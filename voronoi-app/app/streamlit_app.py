@@ -23,6 +23,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "app"))
 
 from complementary_ui import METHOD as COMPLEMENTARY_METHOD, display_complementary
+from canonical_axial_ui import METHOD as CANONICAL_METHOD, run_canonical_mode
 from maximal_cover_ui import cover_controls, saved_flat40
 from experiments.live_maximal_cover import METHOD as MAXIMAL_COVER, LEGACY as LEGACY_COVER, CELLS
 from voronoi_app.complementary_axial import settlement_snapshot
@@ -670,16 +671,22 @@ with st.sidebar:
     )
     chosen_selector = st.selectbox(
         "Axial-map selection",
-        [COMPLEMENTARY_METHOD, "Greedy (baseline)", "Fewest lines, then angular (experimental)",
+        [CANONICAL_METHOD, COMPLEMENTARY_METHOD, "Greedy (baseline)",
+         "Fewest lines, then angular (experimental)",
          "Angular depth + line penalty (experimental)"],
-        format_func=lambda value: "Complementary tangents and unrestricted reduction" if
-                                  value == COMPLEMENTARY_METHOD else value,
+        format_func=lambda value:
+            "Canonical axial map – lexicographic optimiser v1.0.0 (recommended, exact certified)"
+            if value == CANONICAL_METHOD else
+            "Complementary tangents and unrestricted reduction" if value == COMPLEMENTARY_METHOD
+            else value,
         key="axial_selection_method", persist_state="session",
     )
     axial_coverage = chosen_cover if axial_display != ENTRANCE_DISPLAY else LEGACY_COVER
     selection_method = chosen_selector if axial_display != ENTRANCE_DISPLAY else "Greedy (baseline)"
     coverage_model = "cells" if axial_coverage == CELLS else "convex"
-    incompatible = axial_coverage == MAXIMAL_COVER and selection_method != COMPLEMENTARY_METHOD
+    canonical = selection_method == CANONICAL_METHOD
+    incompatible = axial_coverage == MAXIMAL_COVER and selection_method not in (
+        COMPLEMENTARY_METHOD, CANONICAL_METHOD)
     if incompatible:
         st.warning("Choose a legacy cover for this selector, or use complementary axial selection.")
     angular_mode = "penalty" if selection_method.startswith("Angular depth") else "fewest"
@@ -695,7 +702,8 @@ with st.sidebar:
         )
         st.caption("This exact experiment uses convex visibility coverage and may take several minutes.")
     complementary = selection_method == COMPLEMENTARY_METHOD
-    angular_selection = selection_method not in ("Greedy (baseline)", COMPLEMENTARY_METHOD)
+    angular_selection = selection_method not in (
+        "Greedy (baseline)", COMPLEMENTARY_METHOD, CANONICAL_METHOD)
     if chosen_selector == COMPLEMENTARY_METHOD:
         complementary_order = st.selectbox(
             "Reduction order", ["sheaf", "shortest"],
@@ -841,7 +849,10 @@ if run_clicked:
             st.subheader("Digital Elevation Model")
             display_figure(fig_elevation(result))
 
-        if complementary and axial_display != "Existing sightlines":
+        if canonical and axial_display != "Existing sightlines":
+            st.caption("Use the canonical axial-map controls below to select the certified "
+                       "lexicographic map for a saved exact configuration.")
+        elif complementary and axial_display != "Existing sightlines":
             st.caption("Use the complementary map controls below to select certified axial lines.")
         elif axial_display in ("Axial Map", "All axial candidates", "Axial candidate audit"):
             st.subheader(axial_display)
@@ -1156,7 +1167,7 @@ if run_clicked:
         import traceback
         st.text(traceback.format_exc())
 
-elif not complementary and (axial_display != ENTRANCE_DISPLAY or "entrance_axial_result" not in st.session_state) and (
+elif not complementary and not canonical and (axial_display != ENTRANCE_DISPLAY or "entrance_axial_result" not in st.session_state) and (
     axial_display != "Exact axial candidates" or "current_exact_experiment" not in st.session_state
 ):
     st.info(
@@ -1169,6 +1180,9 @@ elif not complementary and (axial_display != ENTRANCE_DISPLAY or "entrance_axial
 
 if axial_display == ENTRANCE_DISPLAY and "entrance_axial_result" in st.session_state:
     display_entrance_map(*st.session_state["entrance_axial_result"])
+
+if canonical:
+    run_canonical_mode()
 
 if complementary:
     experiment = st.session_state.get("current_exact_experiment")
